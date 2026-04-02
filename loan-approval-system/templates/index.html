@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Credit Risk Prediction & Fraud Alertment System for Smart Loan Approval</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-brand">AI <span class="accent-text">LOAN</span></div>
+        <div class="nav-links">
+            <a href="#" class="nav-link" data-target="home">Home</a>
+            <a href="#" class="nav-link" data-target="form">Apply</a>
+            <a href="#" class="nav-link" data-target="history">History</a>
+        </div>
+    </nav>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden"></div>
+
+    <main class="app-container">
+        
+        <!-- =======================
+             PAGE 1: HOME
+        ======================== -->
+        <section id="home-page" class="view-section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="bounce-in" style="font-size: 3rem;">AI Credit Risk Prediction & <span class="accent-text">Fraud Alertment System</span> <br/><span style="font-size: 0.7em;">for Smart Loan Approval</span></h1>
+                    <p class="fade-in-up">Instant machine-learning powered decisions for your loan applications. Enter your details and get an AI analysis within seconds.</p>
+                    <button id="btn-start-apply" class="primary-btn pulse">Apply for Loan</button>
+                </div>
+                
+                <!-- History on Front Page is now moving to the History Page, but we'll leave a small peek or just remove it to favor the dedicated page -->
+                <!-- Removed front page history to respect the dedicated History Page requirement -->
+                
+                <!-- Decorative Elements -->
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+        </section>
+
+        <!-- =======================
+             PAGE 4: HISTORY (New Section)
+        ======================== -->
+        <section id="history-page" class="view-section hidden">
+            <div class="form-card" style="max-width: 800px; width: 100%;">
+                <h2>Your Application <span class="accent-text">History</span></h2>
+                <p class="text-secondary" style="text-align: center; margin-bottom: 2rem;">Locally stored predictions.</p>
+                <div id="dedicated-history-list" class="history-list">
+                    <!-- History items populated here by JS -->
+                </div>
+                <p id="dedicated-no-history" class="text-secondary hidden" style="text-align: center;">No history saved yet.</p>
+            </div>
+            <!-- Decorative Elements -->
+            <div class="glow-orb orb-3"></div>
+        </section>
+
+        <!-- =======================
+             PAGE 2: FORM
+        ======================== -->
+        <section id="form-page" class="view-section hidden">
+            <div class="form-card">
+                <h2>Application Form</h2>
+                <div class="stepper">
+                    <div class="step step-1 active">1. Personal</div>
+                    <div class="step step-2">2. Financial</div>
+                    <div class="step step-3">3. Loan</div>
+                </div>
+
+                <form id="loan-form">
+                    <!-- SECTION 1: Personal Details -->
+                    <div class="form-section active" id="sec-personal">
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <input type="text" id="FullName" name="FullName" required placeholder="John Doe">
+                        </div>
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label>Age</label>
+                                <input type="number" id="Age" name="Age" min="18" max="70" required placeholder="18 - 70">
+                            </div>
+                            <div class="input-group">
+                                <label>Gender</label>
+                                <select id="Gender" name="Gender" required>
+                                    <option value="" disabled selected>Select</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label>Marital Status</label>
+                                <select id="MaritalStatus" name="MaritalStatus" required>
+                                    <option value="" disabled selected>Select</option>
+                                    <option value="Single">Single</option>
+                                    <option value="Married">Married</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Education</label>
+                                <select id="Education" name="Education" required>
+                                    <option value="" disabled selected>Select</option>
+                                    <option value="Graduate">Graduate</option>
+                                    <option value="Not Graduate">Not Graduate</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="button" class="next-btn" data-next="sec-financial">Next ➔</button>
+                    </div>
+
+                    <!-- SECTION 2: Financial Details -->
+                    <div class="form-section hidden" id="sec-financial">
+                        <div class="input-group">
+                            <label>Employment Type</label>
+                            <select id="EmploymentType" name="EmploymentType" required>
+                                <option value="" disabled selected>Select</option>
+                                <option value="Salaried">Salaried</option>
+                                <option value="Self-Employed">Self-Employed</option>
+                                <option value="Business">Business</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Annual Income (₹)</label>
+                            <input type="number" id="AnnualIncome" name="AnnualIncome" min="0" required placeholder="Ex: 500000">
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="prev-btn" data-prev="sec-personal">⬅ Back</button>
+                            <button type="button" class="next-btn" data-next="sec-loan">Next ➔</button>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 3: Loan Details -->
+                    <div class="form-section hidden" id="sec-loan">
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label>Loan Amount (₹)</label>
+                                <input type="number" id="LoanAmount" name="LoanAmount" min="50000" required placeholder="Ex: 1000000">
+                            </div>
+                            <div class="input-group">
+                                <label>Loan Term</label>
+                                <select id="LoanTerm" name="LoanTerm" required>
+                                    <option value="" disabled selected>Select</option>
+                                    <option value="12">12 Months (1 yr)</option>
+                                    <option value="24">24 Months (2 yrs)</option>
+                                    <option value="36">36 Months (3 yrs)</option>
+                                    <option value="60">60 Months (5 yrs)</option>
+                                    <option value="120">120 Months (10 yrs)</option>
+                                    <option value="180">180 Months (15 yrs)</option>
+                                    <option value="240">240 Months (20 yrs)</option>
+                                    <option value="360">360 Months (30 yrs)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label>Credit Score (300-900)</label>
+                                <input type="number" id="CreditScore" name="CreditScore" min="300" max="900" required placeholder="Ex: 750">
+                            </div>
+                            <div class="input-group">
+                                <label>Property Area</label>
+                                <select id="PropertyArea" name="PropertyArea" required>
+                                    <option value="" disabled selected>Select</option>
+                                    <option value="Urban">Urban</option>
+                                    <option value="Semi-Urban">Semi-Urban</option>
+                                    <option value="Rural">Rural</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Loan Purpose</label>
+                            <select id="LoanPurpose" name="LoanPurpose" required>
+                                <option value="" disabled selected>Select</option>
+                                <option value="Home">Home</option>
+                                <option value="Education">Education</option>
+                                <option value="Business">Business</option>
+                                <option value="Personal">Personal</option>
+                                <option value="Vehicle">Vehicle</option>
+                            </select>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="prev-btn" data-prev="sec-financial">⬅ Back</button>
+                            <button type="submit" id="btn-submit" class="submit-btn">Evaluate Application</button>
+                        </div>
+                    </div>
+                </form>
+                
+                <!-- Loading Spinner -->
+                <div id="loading-spinner" class="spinner-overlay hidden">
+                    <div class="spinner"></div>
+                    <p>AI is analyzing application...</p>
+                </div>
+            </div>
+            <!-- Decorative Elements -->
+            <div class="glow-orb orb-3"></div>
+        </section>
+
+        <!-- =======================
+             PAGE 3: RESULT
+        ======================== -->
+        <section id="result-page" class="view-section hidden">
+            <div class="layout-grid">
+                <!-- Main Result Panel -->
+                <div class="result-card" id="main-result-card">
+                    <div id="fraud-warning" class="warning-badge hidden">⚠️ Suspicious Application Detected</div>
+                    
+                    <div class="result-header">
+                        <h2 id="result-title">Approved</h2>
+                        <h1 id="result-probability">87%</h1>
+                        <p class="subtitle">Approval Probability</p>
+                    </div>
+
+                    <div class="gauge-container">
+                        <canvas id="riskGauge"></canvas>
+                        <div class="gauge-label">Risk Meter</div>
+                    </div>
+
+                    <div class="breakdown-table">
+                        <div class="table-row">
+                            <span>Applicant</span>
+                            <span id="res-name" class="font-bold"></span>
+                        </div>
+                        <div class="table-row">
+                            <span>Loan Amount</span>
+                            <span id="res-amount" class="font-bold"></span>
+                        </div>
+                        <div class="table-row">
+                            <span>Risk Level</span>
+                            <span id="res-risk" class="font-bold"></span>
+                        </div>
+                        <div class="table-row">
+                            <span>Debt-To-Income</span>
+                            <span id="res-dti" class="font-bold"></span>
+                        </div>
+                    </div>
+
+                    <!-- Suggestions Panel (Only shown if rejected/high risk) -->
+                    <div id="suggestions-box" class="suggestions hidden">
+                        <h3>💡 Suggestions for Approval</h3>
+                        <ul id="suggestion-list"></ul>
+                    </div>
+                    
+                    <button id="btn-apply-again" class="secondary-btn">Apply Again</button>
+                </div>
+
+                <!-- Sidebar for Session History -->
+                <div class="sidebar">
+                    <h3>Recent Checks</h3>
+                    <p class="sidebar-info">Session only - deleted on refresh</p>
+                    <div id="history-list" class="history-list">
+                        <!-- Items appended here by JS -->
+                    </div>
+                </div>
+            </div>
+             <!-- Decorative Elements -->
+             <div class="glow-orb orb-1"></div>
+        </section>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

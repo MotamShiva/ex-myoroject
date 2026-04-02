@@ -1,0 +1,2001 @@
+FullName,Age,Gender,MaritalStatus,Education,EmploymentType,AnnualIncome,LoanAmount,LoanTerm,CreditScore,PropertyArea,LoanPurpose,Loan_Status
+Applicant_0,56,Male,Married,Not Graduate,Self-Employed,929211,2509622,360,472,Urban,Home,1
+Applicant_1,69,Female,Single,Not Graduate,Salaried,2173384,1947459,360,571,Urban,Vehicle,0
+Applicant_2,46,Female,Single,Not Graduate,Self-Employed,1324634,4290012,240,767,Urban,Education,0
+Applicant_3,32,Female,Married,Not Graduate,Salaried,2365028,3999842,180,568,Urban,Business,0
+Applicant_4,60,Female,Married,Graduate,Business,789654,1265442,24,319,Urban,Home,0
+Applicant_5,25,Male,Single,Not Graduate,Business,717691,4167095,180,877,Semi-Urban,Education,1
+Applicant_6,38,Male,Married,Graduate,Self-Employed,952838,2630309,120,802,Urban,Vehicle,1
+Applicant_7,56,Male,Single,Not Graduate,Business,441420,3365537,60,446,Urban,Personal,0
+Applicant_8,36,Female,Married,Graduate,Business,657843,2641318,240,728,Urban,Home,1
+Applicant_9,40,Male,Single,Not Graduate,Business,515639,4297328,36,464,Urban,Personal,1
+Applicant_10,28,Male,Married,Not Graduate,Business,2440156,1501469,12,609,Semi-Urban,Education,0
+Applicant_11,28,Female,Married,Graduate,Salaried,538234,3350874,240,817,Rural,Business,1
+Applicant_12,41,Female,Single,Not Graduate,Salaried,1527421,4786416,24,313,Rural,Education,0
+Applicant_13,70,Male,Married,Not Graduate,Self-Employed,576601,4113997,12,431,Rural,Business,0
+Applicant_14,53,Male,Single,Not Graduate,Self-Employed,2005260,4762838,36,738,Rural,Education,0
+Applicant_15,57,Male,Single,Graduate,Self-Employed,2245306,98926,120,562,Urban,Home,1
+Applicant_16,41,Male,Single,Not Graduate,Business,761529,3801387,120,524,Rural,Home,0
+Applicant_17,20,Male,Single,Graduate,Business,2342182,2829060,36,557,Rural,Personal,0
+Applicant_18,39,Male,Single,Not Graduate,Salaried,1392980,4607418,180,533,Semi-Urban,Education,1
+Applicant_19,70,Female,Married,Not Graduate,Salaried,1435973,533791,36,635,Semi-Urban,Education,1
+Applicant_20,19,Female,Married,Graduate,Self-Employed,285185,1720930,360,708,Semi-Urban,Personal,1
+Applicant_21,41,Female,Single,Not Graduate,Salaried,235182,2208714,360,323,Urban,Vehicle,1
+Applicant_22,61,Male,Married,Not Graduate,Salaried,1857465,3498281,240,570,Urban,Education,0
+Applicant_23,47,Female,Single,Graduate,Salaried,883023,2100181,24,394,Urban,Education,0
+Applicant_24,55,Male,Married,Not Graduate,Salaried,1032318,846266,360,441,Semi-Urban,Education,1
+Applicant_25,19,Male,Married,Graduate,Salaried,2052508,2672280,60,380,Rural,Vehicle,0
+Applicant_26,38,Female,Married,Graduate,Self-Employed,788434,4979073,240,573,Semi-Urban,Home,0
+Applicant_27,50,Male,Married,Graduate,Self-Employed,1186630,4275872,240,575,Urban,Personal,1
+Applicant_28,29,Male,Single,Not Graduate,Salaried,752285,711259,240,764,Semi-Urban,Vehicle,1
+Applicant_29,39,Female,Single,Graduate,Self-Employed,324375,660326,12,507,Rural,Business,0
+Applicant_30,61,Female,Married,Graduate,Business,1699644,1295749,12,595,Urban,Business,1
+Applicant_31,42,Female,Married,Not Graduate,Salaried,215187,1006277,120,338,Rural,Vehicle,1
+Applicant_32,66,Male,Single,Graduate,Business,1169280,2276941,240,587,Rural,Vehicle,0
+Applicant_33,44,Female,Married,Not Graduate,Self-Employed,837253,1468180,180,423,Urban,Home,0
+Applicant_34,59,Female,Single,Not Graduate,Self-Employed,1897689,4746298,360,582,Rural,Business,1
+Applicant_35,45,Male,Single,Not Graduate,Business,1698560,124723,120,479,Semi-Urban,Personal,1
+Applicant_36,33,Female,Single,Not Graduate,Self-Employed,2074420,3068967,24,396,Rural,Education,0
+Applicant_37,32,Female,Married,Graduate,Salaried,721797,3776904,36,490,Rural,Education,0
+Applicant_38,64,Female,Single,Graduate,Business,248653,1583017,12,373,Rural,Home,0
+Applicant_39,68,Male,Married,Graduate,Salaried,872289,842515,240,746,Semi-Urban,Home,0
+Applicant_40,61,Male,Single,Graduate,Business,1422222,1443196,24,796,Rural,Business,0
+Applicant_41,69,Male,Married,Graduate,Self-Employed,1976218,1085211,120,860,Rural,Personal,0
+Applicant_42,20,Male,Married,Not Graduate,Business,1984898,2239568,120,783,Semi-Urban,Personal,0
+Applicant_43,54,Female,Married,Graduate,Business,732226,3984740,12,415,Urban,Vehicle,0
+Applicant_44,68,Male,Single,Graduate,Salaried,1084603,697122,120,834,Urban,Home,1
+Applicant_45,24,Male,Single,Graduate,Self-Employed,440710,3832164,180,397,Urban,Education,1
+Applicant_46,38,Female,Married,Not Graduate,Salaried,1460896,1811331,120,627,Rural,Education,0
+Applicant_47,26,Female,Married,Not Graduate,Self-Employed,2220403,1927329,60,706,Urban,Business,1
+Applicant_48,56,Female,Married,Graduate,Salaried,1633953,2942970,360,612,Semi-Urban,Education,1
+Applicant_49,35,Male,Single,Not Graduate,Business,1118193,365315,36,447,Rural,Personal,1
+Applicant_50,21,Male,Single,Graduate,Salaried,1585419,200594,120,641,Rural,Personal,1
+Applicant_51,42,Male,Single,Graduate,Self-Employed,1723103,770892,360,794,Rural,Home,1
+Applicant_52,31,Female,Single,Not Graduate,Self-Employed,1958244,4113903,360,322,Urban,Business,1
+Applicant_53,67,Female,Married,Not Graduate,Business,768033,4429455,60,404,Urban,Education,0
+Applicant_54,26,Male,Married,Graduate,Self-Employed,1360859,4009015,24,878,Urban,Home,1
+Applicant_55,43,Female,Single,Graduate,Salaried,573445,2182942,120,857,Rural,Vehicle,0
+Applicant_56,70,Female,Single,Not Graduate,Business,2160425,2722452,180,892,Semi-Urban,Vehicle,1
+Applicant_57,19,Female,Married,Graduate,Self-Employed,736107,2264979,24,521,Rural,Education,0
+Applicant_58,37,Male,Single,Not Graduate,Self-Employed,2324931,3455851,360,314,Semi-Urban,Education,0
+Applicant_59,45,Female,Single,Graduate,Salaried,1641742,246211,360,377,Rural,Education,1
+Applicant_60,64,Female,Single,Not Graduate,Salaried,1589993,1886082,240,621,Semi-Urban,Personal,0
+Applicant_61,24,Male,Single,Graduate,Business,2258937,2287699,120,540,Rural,Education,1
+Applicant_62,61,Male,Single,Graduate,Self-Employed,2422516,4390496,12,317,Rural,Vehicle,1
+Applicant_63,25,Female,Single,Not Graduate,Salaried,707340,4508434,60,753,Semi-Urban,Education,0
+Applicant_64,64,Female,Married,Graduate,Business,1535097,1863065,60,742,Semi-Urban,Business,1
+Applicant_65,52,Male,Single,Graduate,Self-Employed,2235397,4637281,12,576,Semi-Urban,Vehicle,0
+Applicant_66,31,Male,Single,Not Graduate,Self-Employed,1427486,4852850,36,723,Semi-Urban,Business,0
+Applicant_67,34,Female,Married,Graduate,Business,2128697,427332,360,775,Semi-Urban,Vehicle,0
+Applicant_68,53,Female,Married,Graduate,Business,1205607,134153,240,326,Semi-Urban,Home,1
+Applicant_69,67,Female,Married,Graduate,Salaried,1375268,1176018,180,813,Semi-Urban,Vehicle,0
+Applicant_70,57,Female,Single,Not Graduate,Self-Employed,1259037,4022162,60,763,Semi-Urban,Vehicle,0
+Applicant_71,21,Male,Married,Not Graduate,Self-Employed,1195930,4222060,24,662,Rural,Business,0
+Applicant_72,19,Female,Single,Not Graduate,Self-Employed,1035695,1358064,360,682,Semi-Urban,Business,1
+Applicant_73,23,Female,Single,Graduate,Business,292036,128947,180,824,Semi-Urban,Vehicle,1
+Applicant_74,59,Male,Single,Graduate,Salaried,368674,2003980,60,681,Rural,Vehicle,0
+Applicant_75,21,Female,Married,Graduate,Self-Employed,1069694,2588361,240,483,Rural,Personal,0
+Applicant_76,46,Male,Married,Graduate,Business,770348,4019411,36,493,Urban,Home,0
+Applicant_77,35,Female,Married,Not Graduate,Self-Employed,1551446,1018410,240,761,Urban,Home,1
+Applicant_78,43,Female,Married,Graduate,Salaried,1089121,2460912,24,355,Semi-Urban,Education,0
+Applicant_79,61,Male,Married,Graduate,Self-Employed,2320314,2649087,240,529,Semi-Urban,Vehicle,0
+Applicant_80,51,Male,Single,Graduate,Salaried,453497,3986642,180,788,Urban,Vehicle,1
+Applicant_81,27,Female,Single,Not Graduate,Salaried,2389465,2517286,360,327,Urban,Vehicle,0
+Applicant_82,53,Female,Single,Graduate,Self-Employed,2305629,3417764,24,882,Semi-Urban,Vehicle,1
+Applicant_83,31,Female,Single,Graduate,Self-Employed,1908506,3661880,360,483,Urban,Home,0
+Applicant_84,48,Male,Married,Graduate,Salaried,2363525,744934,12,724,Semi-Urban,Business,1
+Applicant_85,65,Female,Married,Graduate,Business,873464,1090835,120,674,Rural,Personal,1
+Applicant_86,32,Male,Single,Graduate,Salaried,898730,1928292,12,340,Rural,Business,0
+Applicant_87,25,Male,Married,Not Graduate,Self-Employed,1757415,4513786,180,783,Urban,Business,1
+Applicant_88,31,Female,Married,Graduate,Self-Employed,248359,192617,120,559,Rural,Home,1
+Applicant_89,40,Male,Single,Graduate,Business,653919,1318962,12,740,Rural,Personal,1
+Applicant_90,57,Female,Single,Graduate,Salaried,1538356,2151847,120,383,Rural,Vehicle,0
+Applicant_91,38,Female,Married,Graduate,Salaried,1695719,4976730,60,345,Rural,Home,0
+Applicant_92,33,Female,Married,Graduate,Salaried,996117,1080120,240,739,Semi-Urban,Home,0
+Applicant_93,62,Female,Single,Graduate,Self-Employed,1017566,1084780,24,818,Semi-Urban,Personal,1
+Applicant_94,35,Female,Single,Graduate,Salaried,1336543,3734334,120,737,Urban,Education,0
+Applicant_95,64,Male,Single,Graduate,Business,274455,1514123,60,435,Rural,Home,0
+Applicant_96,70,Male,Married,Graduate,Self-Employed,1689639,1806608,240,482,Rural,Business,0
+Applicant_97,41,Female,Single,Graduate,Self-Employed,1403981,2617228,240,471,Rural,Business,1
+Applicant_98,43,Female,Single,Not Graduate,Salaried,369937,799045,36,889,Urban,Vehicle,0
+Applicant_99,42,Male,Married,Not Graduate,Business,2338344,922109,360,838,Semi-Urban,Home,1
+Applicant_100,62,Male,Married,Not Graduate,Self-Employed,2468910,4084480,12,419,Rural,Vehicle,0
+Applicant_101,58,Male,Married,Not Graduate,Self-Employed,1015165,437405,36,580,Semi-Urban,Home,0
+Applicant_102,46,Male,Married,Graduate,Salaried,992425,4611786,360,607,Urban,Personal,1
+Applicant_103,32,Female,Married,Not Graduate,Salaried,1914428,4808669,360,576,Semi-Urban,Home,0
+Applicant_104,62,Female,Single,Not Graduate,Business,466287,4586363,180,829,Rural,Education,1
+Applicant_105,18,Male,Single,Graduate,Salaried,2223683,1758175,60,594,Semi-Urban,Business,1
+Applicant_106,42,Female,Married,Not Graduate,Business,1733749,3437232,36,352,Semi-Urban,Personal,0
+Applicant_107,24,Male,Married,Not Graduate,Self-Employed,2458214,3151004,36,731,Urban,Business,1
+Applicant_108,26,Female,Married,Graduate,Business,636104,2982208,360,351,Urban,Vehicle,1
+Applicant_109,41,Male,Married,Graduate,Business,2346503,1960155,240,371,Urban,Personal,0
+Applicant_110,18,Female,Married,Graduate,Business,414085,1758086,60,327,Urban,Education,1
+Applicant_111,61,Male,Single,Not Graduate,Self-Employed,938171,4237442,240,768,Semi-Urban,Business,1
+Applicant_112,25,Male,Single,Not Graduate,Salaried,678095,3862197,24,846,Semi-Urban,Home,1
+Applicant_113,41,Female,Single,Graduate,Self-Employed,2347461,3950838,120,700,Urban,Home,1
+Applicant_114,28,Male,Single,Graduate,Salaried,866093,731376,180,500,Urban,Home,0
+Applicant_115,68,Female,Married,Not Graduate,Business,1347732,1765872,180,765,Rural,Personal,0
+Applicant_116,34,Female,Single,Graduate,Business,1670424,1006740,12,894,Rural,Education,1
+Applicant_117,25,Male,Married,Not Graduate,Business,201576,2260846,240,859,Urban,Education,0
+Applicant_118,52,Female,Married,Graduate,Business,1215865,4478760,120,678,Semi-Urban,Education,1
+Applicant_119,52,Female,Married,Graduate,Business,1508668,2359231,360,476,Urban,Business,1
+Applicant_120,50,Female,Single,Not Graduate,Salaried,2366203,4660764,12,351,Semi-Urban,Personal,0
+Applicant_121,22,Female,Married,Graduate,Salaried,2212342,1554819,180,378,Semi-Urban,Home,1
+Applicant_122,59,Female,Single,Graduate,Business,1975292,4545433,120,684,Rural,Business,1
+Applicant_123,56,Male,Single,Graduate,Self-Employed,2010276,2017582,36,875,Urban,Education,1
+Applicant_124,58,Female,Married,Not Graduate,Self-Employed,2480457,890268,24,307,Urban,Home,1
+Applicant_125,45,Female,Married,Graduate,Business,753722,3780864,360,513,Semi-Urban,Personal,0
+Applicant_126,24,Female,Married,Graduate,Salaried,2343769,102635,36,324,Urban,Vehicle,1
+Applicant_127,26,Female,Single,Graduate,Self-Employed,821857,4265250,24,749,Rural,Education,0
+Applicant_128,25,Female,Married,Graduate,Self-Employed,1960248,1033638,360,756,Rural,Education,1
+Applicant_129,29,Male,Single,Graduate,Self-Employed,2112360,4025904,240,760,Urban,Education,1
+Applicant_130,51,Female,Married,Graduate,Business,1046164,3313457,60,497,Urban,Education,0
+Applicant_131,50,Male,Married,Not Graduate,Self-Employed,1310070,4236080,12,393,Rural,Home,0
+Applicant_132,65,Male,Single,Not Graduate,Self-Employed,1972841,2841671,12,736,Urban,Personal,0
+Applicant_133,40,Male,Single,Graduate,Self-Employed,781513,2111892,60,826,Semi-Urban,Business,0
+Applicant_134,41,Male,Single,Not Graduate,Self-Employed,2360019,3481543,120,677,Urban,Home,0
+Applicant_135,54,Female,Single,Not Graduate,Salaried,2445752,4128140,60,886,Semi-Urban,Personal,1
+Applicant_136,52,Male,Single,Graduate,Business,959957,3646219,240,403,Urban,Business,0
+Applicant_137,61,Male,Single,Not Graduate,Business,2093980,3515685,180,338,Urban,Education,1
+Applicant_138,57,Female,Married,Not Graduate,Salaried,1687394,146748,60,757,Rural,Personal,1
+Applicant_139,39,Female,Married,Not Graduate,Salaried,434265,3959308,24,663,Semi-Urban,Education,0
+Applicant_140,44,Female,Single,Not Graduate,Business,699493,1498598,180,434,Rural,Personal,1
+Applicant_141,52,Male,Married,Not Graduate,Self-Employed,2441556,4873325,60,673,Urban,Vehicle,1
+Applicant_142,18,Female,Single,Not Graduate,Self-Employed,1090913,1008395,12,531,Rural,Education,0
+Applicant_143,52,Female,Married,Not Graduate,Business,2237017,965767,36,338,Urban,Education,0
+Applicant_144,54,Male,Married,Not Graduate,Self-Employed,833817,351364,24,346,Urban,Education,0
+Applicant_145,64,Female,Single,Graduate,Salaried,1176433,1377878,240,335,Urban,Home,1
+Applicant_146,31,Female,Single,Graduate,Self-Employed,2215286,3092244,24,394,Semi-Urban,Business,0
+Applicant_147,20,Female,Single,Not Graduate,Self-Employed,2114116,3419415,360,660,Semi-Urban,Education,1
+Applicant_148,18,Female,Married,Not Graduate,Self-Employed,862387,2468126,120,824,Semi-Urban,Education,0
+Applicant_149,22,Male,Single,Graduate,Business,1325958,2159571,36,445,Rural,Home,1
+Applicant_150,43,Female,Married,Not Graduate,Salaried,659767,3753713,24,667,Urban,Home,1
+Applicant_151,31,Female,Single,Not Graduate,Self-Employed,189583,3542804,360,364,Rural,Vehicle,0
+Applicant_152,56,Male,Married,Graduate,Business,754675,431856,60,527,Rural,Personal,0
+Applicant_153,44,Female,Married,Graduate,Self-Employed,1677850,3693512,24,819,Urban,Education,0
+Applicant_154,26,Male,Single,Graduate,Salaried,1126803,3815444,24,854,Rural,Personal,1
+Applicant_155,32,Female,Married,Not Graduate,Self-Employed,2275598,813361,24,480,Urban,Home,0
+Applicant_156,32,Male,Married,Not Graduate,Salaried,1494861,2758089,120,800,Urban,Home,1
+Applicant_157,43,Male,Single,Graduate,Self-Employed,858710,4629097,24,896,Urban,Vehicle,1
+Applicant_158,59,Male,Married,Graduate,Salaried,648298,4066899,24,454,Urban,Business,0
+Applicant_159,30,Male,Single,Not Graduate,Self-Employed,316149,3358085,120,834,Rural,Home,0
+Applicant_160,68,Female,Single,Graduate,Salaried,750303,4005199,360,734,Rural,Education,1
+Applicant_161,49,Male,Single,Not Graduate,Self-Employed,1168651,4048880,180,398,Rural,Vehicle,0
+Applicant_162,56,Female,Single,Not Graduate,Self-Employed,1156684,3318896,36,671,Semi-Urban,Business,0
+Applicant_163,66,Male,Married,Graduate,Business,936556,1711127,360,862,Rural,Vehicle,1
+Applicant_164,69,Male,Married,Graduate,Business,1234153,4303459,240,661,Rural,Home,0
+Applicant_165,49,Male,Married,Not Graduate,Salaried,986434,4706630,180,411,Semi-Urban,Business,1
+Applicant_166,21,Female,Single,Graduate,Self-Employed,2327863,2904135,12,752,Urban,Personal,1
+Applicant_167,47,Male,Married,Graduate,Salaried,601863,526377,120,468,Urban,Business,0
+Applicant_168,54,Female,Married,Graduate,Business,739119,448422,120,883,Urban,Education,1
+Applicant_169,40,Female,Single,Graduate,Salaried,1984240,171937,24,438,Semi-Urban,Personal,0
+Applicant_170,56,Female,Single,Not Graduate,Salaried,2111506,1183629,24,530,Rural,Personal,0
+Applicant_171,62,Female,Married,Not Graduate,Business,2143957,428355,240,538,Rural,Education,0
+Applicant_172,32,Female,Single,Not Graduate,Self-Employed,2372271,1941369,12,552,Rural,Personal,0
+Applicant_173,60,Female,Single,Not Graduate,Salaried,1003265,4043611,24,735,Rural,Home,0
+Applicant_174,46,Female,Single,Graduate,Business,1222137,1398416,60,860,Semi-Urban,Business,1
+Applicant_175,53,Female,Single,Graduate,Self-Employed,2327907,3165848,24,721,Rural,Business,0
+Applicant_176,30,Female,Married,Not Graduate,Business,1381988,1725259,24,602,Urban,Education,1
+Applicant_177,49,Male,Single,Not Graduate,Salaried,1031426,1089474,60,371,Semi-Urban,Home,0
+Applicant_178,24,Male,Single,Graduate,Self-Employed,1816748,2009129,12,562,Semi-Urban,Personal,0
+Applicant_179,68,Male,Single,Not Graduate,Self-Employed,1770346,599391,60,521,Urban,Business,0
+Applicant_180,39,Male,Single,Not Graduate,Business,1282801,477479,120,376,Urban,Business,1
+Applicant_181,45,Male,Single,Graduate,Business,2467073,1410764,60,361,Rural,Business,1
+Applicant_182,19,Female,Single,Not Graduate,Business,420617,3221553,36,770,Urban,Business,1
+Applicant_183,59,Female,Single,Graduate,Self-Employed,785398,2644545,120,456,Semi-Urban,Vehicle,0
+Applicant_184,62,Female,Single,Graduate,Self-Employed,293606,3232999,24,424,Semi-Urban,Education,0
+Applicant_185,70,Female,Married,Not Graduate,Salaried,1767514,1175832,240,460,Semi-Urban,Personal,0
+Applicant_186,23,Female,Single,Graduate,Self-Employed,1257506,3297727,120,840,Rural,Personal,0
+Applicant_187,45,Female,Married,Not Graduate,Salaried,921067,2903502,12,890,Rural,Education,0
+Applicant_188,45,Female,Single,Graduate,Business,440102,612834,12,834,Urban,Home,1
+Applicant_189,61,Male,Single,Not Graduate,Business,1502521,890597,60,405,Rural,Education,0
+Applicant_190,61,Male,Single,Not Graduate,Self-Employed,1804224,900122,120,430,Rural,Business,0
+Applicant_191,37,Male,Single,Not Graduate,Business,327631,4691184,24,656,Semi-Urban,Business,0
+Applicant_192,47,Male,Married,Graduate,Business,1523054,2622703,12,301,Semi-Urban,Education,0
+Applicant_193,28,Female,Single,Graduate,Self-Employed,1906334,780559,180,532,Urban,Education,0
+Applicant_194,45,Female,Single,Not Graduate,Salaried,2027199,571727,24,668,Semi-Urban,Personal,1
+Applicant_195,42,Female,Married,Graduate,Self-Employed,1818004,1912015,180,550,Rural,Personal,1
+Applicant_196,56,Male,Married,Not Graduate,Salaried,1909187,2500503,36,407,Urban,Vehicle,1
+Applicant_197,50,Female,Single,Not Graduate,Self-Employed,447291,1582713,180,575,Urban,Vehicle,1
+Applicant_198,18,Female,Married,Graduate,Self-Employed,1803372,3010356,360,479,Semi-Urban,Business,0
+Applicant_199,44,Female,Married,Not Graduate,Business,1510363,4790616,12,592,Semi-Urban,Vehicle,0
+Applicant_200,69,Male,Married,Graduate,Self-Employed,283535,2055464,60,883,Semi-Urban,Vehicle,1
+Applicant_201,30,Female,Single,Not Graduate,Self-Employed,1227861,2926673,36,474,Urban,Home,0
+Applicant_202,58,Male,Single,Graduate,Salaried,1525528,1332322,120,422,Semi-Urban,Education,0
+Applicant_203,20,Male,Single,Not Graduate,Business,1741014,4655677,24,526,Rural,Personal,0
+Applicant_204,56,Male,Married,Not Graduate,Salaried,902648,4067641,12,743,Urban,Vehicle,0
+Applicant_205,23,Male,Single,Graduate,Salaried,763247,1593912,36,727,Semi-Urban,Personal,1
+Applicant_206,25,Female,Married,Not Graduate,Business,575065,3546425,36,382,Rural,Vehicle,0
+Applicant_207,44,Male,Single,Not Graduate,Business,2059573,1755692,360,364,Rural,Vehicle,0
+Applicant_208,26,Male,Single,Graduate,Business,1117687,1058507,12,580,Semi-Urban,Business,0
+Applicant_209,54,Female,Married,Not Graduate,Self-Employed,1229708,676776,120,690,Rural,Home,1
+Applicant_210,50,Female,Single,Graduate,Business,931972,2768181,120,727,Urban,Education,1
+Applicant_211,68,Male,Married,Not Graduate,Business,439427,1811987,60,406,Urban,Education,0
+Applicant_212,59,Female,Married,Graduate,Business,2419155,1032099,240,847,Rural,Business,1
+Applicant_213,61,Male,Single,Not Graduate,Salaried,962516,3536082,180,561,Urban,Business,0
+Applicant_214,41,Male,Married,Not Graduate,Salaried,894261,1600642,120,458,Semi-Urban,Education,0
+Applicant_215,32,Male,Single,Not Graduate,Self-Employed,1753908,1841825,360,564,Rural,Education,1
+Applicant_216,49,Male,Single,Graduate,Salaried,2454915,3160041,60,767,Urban,Home,0
+Applicant_217,49,Female,Married,Graduate,Self-Employed,411807,2544903,180,501,Semi-Urban,Vehicle,1
+Applicant_218,41,Male,Single,Graduate,Salaried,204363,566031,36,454,Semi-Urban,Home,0
+Applicant_219,58,Female,Married,Graduate,Business,574798,97367,12,312,Urban,Education,0
+Applicant_220,69,Female,Single,Not Graduate,Salaried,2225990,1682748,120,596,Rural,Vehicle,0
+Applicant_221,66,Female,Single,Not Graduate,Self-Employed,1164348,4912944,60,797,Semi-Urban,Education,1
+Applicant_222,66,Female,Single,Graduate,Salaried,1565049,414716,36,896,Semi-Urban,Home,0
+Applicant_223,69,Male,Single,Graduate,Business,2278772,2724691,120,544,Semi-Urban,Home,0
+Applicant_224,29,Female,Single,Graduate,Self-Employed,1552944,294697,24,599,Semi-Urban,Home,0
+Applicant_225,56,Male,Married,Not Graduate,Business,1678447,4970791,240,661,Rural,Vehicle,0
+Applicant_226,19,Female,Married,Graduate,Business,872894,504623,36,653,Urban,Personal,1
+Applicant_227,20,Female,Married,Graduate,Self-Employed,1725288,1360646,360,820,Urban,Personal,1
+Applicant_228,66,Male,Married,Not Graduate,Business,1955565,91340,360,685,Urban,Education,1
+Applicant_229,54,Male,Married,Not Graduate,Business,2457476,1019738,120,611,Semi-Urban,Vehicle,0
+Applicant_230,66,Male,Married,Graduate,Salaried,1775123,942743,360,713,Rural,Business,0
+Applicant_231,34,Female,Single,Not Graduate,Business,200655,2064751,36,577,Urban,Personal,0
+Applicant_232,66,Female,Single,Graduate,Business,2179085,1463285,12,892,Rural,Vehicle,1
+Applicant_233,19,Male,Married,Not Graduate,Business,1129133,3190283,12,655,Urban,Vehicle,0
+Applicant_234,19,Male,Married,Graduate,Business,2169690,2575525,240,824,Semi-Urban,Personal,1
+Applicant_235,45,Male,Single,Graduate,Self-Employed,630400,1380657,12,315,Urban,Vehicle,0
+Applicant_236,40,Male,Single,Graduate,Salaried,1250178,1014211,180,344,Semi-Urban,Vehicle,0
+Applicant_237,54,Female,Single,Graduate,Business,846470,995161,24,620,Semi-Urban,Personal,1
+Applicant_238,49,Male,Married,Not Graduate,Business,2115854,2378767,12,625,Urban,Home,1
+Applicant_239,50,Male,Married,Not Graduate,Self-Employed,1571538,2757133,360,447,Rural,Education,1
+Applicant_240,18,Male,Married,Not Graduate,Business,2009074,4869523,24,654,Semi-Urban,Business,0
+Applicant_241,36,Male,Single,Not Graduate,Self-Employed,351236,3136810,12,535,Rural,Education,0
+Applicant_242,19,Female,Single,Graduate,Salaried,269743,3895979,180,404,Urban,Home,1
+Applicant_243,70,Male,Married,Graduate,Salaried,627875,2744991,360,773,Semi-Urban,Home,1
+Applicant_244,61,Female,Married,Not Graduate,Business,2135206,1847555,36,695,Rural,Vehicle,0
+Applicant_245,43,Male,Single,Not Graduate,Business,1318422,103010,120,745,Semi-Urban,Education,1
+Applicant_246,49,Male,Single,Not Graduate,Business,938795,957272,120,519,Urban,Home,1
+Applicant_247,23,Female,Single,Not Graduate,Self-Employed,994468,4424984,12,741,Semi-Urban,Education,1
+Applicant_248,49,Male,Single,Not Graduate,Business,1944688,2546282,120,327,Urban,Home,1
+Applicant_249,21,Female,Married,Graduate,Business,419647,4124411,12,774,Rural,Business,0
+Applicant_250,28,Female,Single,Graduate,Salaried,1559401,586364,12,604,Semi-Urban,Home,0
+Applicant_251,34,Male,Single,Graduate,Business,469962,953057,360,704,Rural,Education,1
+Applicant_252,55,Female,Single,Not Graduate,Salaried,499849,1800652,240,812,Urban,Vehicle,1
+Applicant_253,41,Female,Married,Not Graduate,Business,724392,1673162,60,801,Urban,Education,1
+Applicant_254,22,Female,Married,Not Graduate,Salaried,566480,4036464,60,647,Rural,Personal,1
+Applicant_255,69,Female,Single,Not Graduate,Business,2084611,4314139,240,539,Rural,Education,1
+Applicant_256,51,Female,Single,Graduate,Salaried,1980200,2669909,60,869,Urban,Business,1
+Applicant_257,23,Female,Single,Graduate,Self-Employed,604632,2783864,24,636,Rural,Business,0
+Applicant_258,39,Female,Married,Not Graduate,Salaried,1752732,713478,60,325,Urban,Business,1
+Applicant_259,28,Female,Married,Graduate,Salaried,2120593,4189524,12,708,Rural,Home,0
+Applicant_260,65,Male,Married,Graduate,Salaried,1689837,1352970,180,376,Urban,Business,0
+Applicant_261,33,Male,Single,Not Graduate,Business,1538990,2466207,180,516,Urban,Education,1
+Applicant_262,50,Female,Married,Not Graduate,Business,1431717,1040993,36,627,Semi-Urban,Vehicle,1
+Applicant_263,26,Male,Single,Not Graduate,Business,1671625,1638049,360,322,Urban,Business,0
+Applicant_264,23,Female,Single,Not Graduate,Self-Employed,1560188,1009296,60,609,Urban,Education,1
+Applicant_265,33,Female,Single,Not Graduate,Self-Employed,1517218,1863948,180,898,Semi-Urban,Home,1
+Applicant_266,46,Male,Married,Not Graduate,Salaried,1849745,312530,60,566,Semi-Urban,Home,0
+Applicant_267,20,Female,Single,Graduate,Self-Employed,1642333,3681097,360,714,Rural,Vehicle,1
+Applicant_268,37,Female,Married,Graduate,Salaried,750217,2092361,36,566,Rural,Vehicle,0
+Applicant_269,53,Female,Married,Not Graduate,Salaried,303199,267767,180,632,Urban,Education,1
+Applicant_270,36,Female,Single,Graduate,Salaried,1460101,1159970,12,749,Rural,Vehicle,0
+Applicant_271,43,Male,Single,Not Graduate,Self-Employed,1516748,3920033,24,864,Rural,Vehicle,0
+Applicant_272,20,Female,Married,Not Graduate,Business,2306697,696004,240,546,Urban,Home,1
+Applicant_273,36,Female,Single,Not Graduate,Self-Employed,1832433,237486,240,335,Semi-Urban,Education,0
+Applicant_274,37,Female,Married,Not Graduate,Salaried,2308825,1678782,240,700,Semi-Urban,Vehicle,0
+Applicant_275,49,Male,Single,Graduate,Salaried,604190,3438284,60,327,Urban,Education,1
+Applicant_276,24,Female,Married,Not Graduate,Self-Employed,1644889,1476360,180,519,Urban,Business,0
+Applicant_277,69,Male,Married,Graduate,Salaried,1068943,1783391,360,705,Urban,Home,0
+Applicant_278,58,Male,Married,Not Graduate,Salaried,1583864,416590,360,570,Urban,Home,0
+Applicant_279,50,Female,Married,Not Graduate,Self-Employed,2300677,144702,180,810,Urban,Home,1
+Applicant_280,57,Female,Single,Not Graduate,Self-Employed,2423267,2252661,36,585,Urban,Personal,0
+Applicant_281,56,Male,Single,Graduate,Self-Employed,937600,4600056,12,753,Rural,Education,0
+Applicant_282,35,Female,Married,Not Graduate,Salaried,2196307,1212886,120,616,Rural,Business,1
+Applicant_283,57,Male,Married,Not Graduate,Salaried,2284417,4125341,180,889,Rural,Vehicle,0
+Applicant_284,18,Male,Single,Not Graduate,Business,989195,2979386,24,596,Semi-Urban,Business,0
+Applicant_285,28,Female,Single,Graduate,Business,1435300,3919108,36,637,Urban,Education,1
+Applicant_286,45,Female,Single,Graduate,Self-Employed,195733,4803214,180,606,Urban,Home,0
+Applicant_287,42,Male,Single,Graduate,Business,1078628,3313647,180,727,Rural,Personal,0
+Applicant_288,67,Male,Single,Not Graduate,Salaried,2267560,3067253,36,650,Semi-Urban,Education,0
+Applicant_289,40,Male,Single,Graduate,Business,1206281,1008101,36,810,Rural,Education,1
+Applicant_290,48,Male,Married,Not Graduate,Salaried,1249634,4940618,60,824,Urban,Vehicle,1
+Applicant_291,47,Female,Single,Graduate,Self-Employed,1525649,119519,180,791,Urban,Business,0
+Applicant_292,59,Female,Single,Graduate,Self-Employed,1181675,4955779,120,893,Rural,Business,1
+Applicant_293,52,Female,Married,Not Graduate,Salaried,2237244,1010655,24,308,Rural,Vehicle,1
+Applicant_294,24,Female,Single,Graduate,Business,2439586,1246688,12,796,Urban,Personal,1
+Applicant_295,33,Female,Single,Not Graduate,Self-Employed,1837528,2191924,12,859,Rural,Home,1
+Applicant_296,43,Male,Single,Not Graduate,Self-Employed,2354749,2269583,120,860,Urban,Home,1
+Applicant_297,65,Female,Single,Graduate,Business,2021049,3029674,360,739,Rural,Personal,1
+Applicant_298,69,Female,Single,Not Graduate,Business,258209,2342056,36,851,Semi-Urban,Vehicle,1
+Applicant_299,66,Female,Married,Not Graduate,Salaried,804152,208988,36,407,Urban,Education,0
+Applicant_300,19,Female,Single,Graduate,Business,2425772,2661895,360,544,Semi-Urban,Business,0
+Applicant_301,18,Female,Married,Graduate,Business,346562,2077787,36,554,Rural,Education,0
+Applicant_302,65,Male,Married,Not Graduate,Business,2484310,4283384,360,332,Semi-Urban,Business,0
+Applicant_303,29,Male,Single,Graduate,Salaried,1156264,4350546,180,322,Rural,Education,1
+Applicant_304,22,Male,Married,Not Graduate,Salaried,466453,977281,360,865,Semi-Urban,Vehicle,1
+Applicant_305,54,Female,Single,Not Graduate,Self-Employed,1300831,4411707,36,348,Semi-Urban,Vehicle,0
+Applicant_306,49,Male,Married,Graduate,Salaried,1781582,4500696,36,761,Semi-Urban,Personal,1
+Applicant_307,26,Male,Married,Graduate,Self-Employed,405409,4265272,180,889,Urban,Education,1
+Applicant_308,58,Female,Single,Graduate,Business,1171052,3430145,360,635,Semi-Urban,Education,1
+Applicant_309,52,Female,Single,Graduate,Self-Employed,918925,2923382,180,657,Rural,Personal,1
+Applicant_310,36,Female,Single,Not Graduate,Self-Employed,2015775,3105450,120,421,Rural,Personal,1
+Applicant_311,65,Male,Single,Not Graduate,Business,1625687,1440179,60,743,Urban,Vehicle,0
+Applicant_312,33,Male,Single,Graduate,Self-Employed,762314,3821414,180,658,Urban,Vehicle,1
+Applicant_313,20,Female,Married,Graduate,Salaried,2133150,796470,24,645,Rural,Education,0
+Applicant_314,37,Female,Married,Not Graduate,Salaried,325693,1982893,36,492,Semi-Urban,Vehicle,0
+Applicant_315,41,Male,Married,Not Graduate,Salaried,1829734,4397633,60,715,Rural,Vehicle,1
+Applicant_316,50,Male,Married,Not Graduate,Salaried,1090789,1199164,12,676,Urban,Education,0
+Applicant_317,41,Female,Married,Not Graduate,Self-Employed,1065621,1622762,120,762,Urban,Personal,1
+Applicant_318,69,Female,Married,Graduate,Self-Employed,478818,1968517,360,445,Rural,Education,0
+Applicant_319,28,Male,Married,Not Graduate,Business,741548,3509544,60,777,Semi-Urban,Home,0
+Applicant_320,66,Female,Single,Not Graduate,Self-Employed,1140002,2880095,180,707,Semi-Urban,Education,1
+Applicant_321,25,Male,Single,Graduate,Self-Employed,884824,3479985,36,585,Urban,Home,0
+Applicant_322,53,Male,Married,Not Graduate,Self-Employed,2473143,1361414,36,410,Rural,Education,0
+Applicant_323,55,Male,Married,Not Graduate,Business,2012500,4235727,36,349,Rural,Home,0
+Applicant_324,57,Male,Single,Graduate,Salaried,365541,65588,60,313,Urban,Home,0
+Applicant_325,37,Female,Single,Graduate,Self-Employed,2294346,2864268,36,433,Rural,Education,1
+Applicant_326,52,Female,Single,Graduate,Business,1883728,507301,180,887,Urban,Vehicle,1
+Applicant_327,65,Male,Single,Not Graduate,Business,748011,3912230,360,895,Semi-Urban,Business,1
+Applicant_328,42,Male,Married,Not Graduate,Business,648451,3260101,60,642,Semi-Urban,Vehicle,0
+Applicant_329,52,Male,Single,Graduate,Salaried,763526,4067763,36,585,Rural,Home,1
+Applicant_330,42,Male,Married,Graduate,Self-Employed,439425,4775296,12,613,Semi-Urban,Education,1
+Applicant_331,46,Male,Married,Not Graduate,Business,1858297,97361,12,596,Semi-Urban,Education,0
+Applicant_332,35,Female,Married,Graduate,Salaried,690609,2289665,24,868,Urban,Education,0
+Applicant_333,63,Female,Single,Graduate,Business,2245331,4210244,36,463,Urban,Education,0
+Applicant_334,35,Female,Single,Graduate,Business,480589,4258981,36,796,Rural,Business,0
+Applicant_335,19,Female,Married,Not Graduate,Business,889163,4009978,60,315,Urban,Personal,0
+Applicant_336,52,Male,Married,Not Graduate,Business,2273333,2008970,60,643,Rural,Home,1
+Applicant_337,33,Male,Married,Not Graduate,Business,810458,1765979,240,377,Rural,Business,0
+Applicant_338,58,Male,Single,Not Graduate,Salaried,2148093,3473604,360,645,Urban,Vehicle,1
+Applicant_339,53,Male,Married,Not Graduate,Self-Employed,2490634,2558894,36,371,Semi-Urban,Personal,0
+Applicant_340,50,Male,Single,Not Graduate,Self-Employed,975911,1894348,24,569,Semi-Urban,Personal,0
+Applicant_341,21,Female,Married,Graduate,Self-Employed,779649,809848,360,586,Semi-Urban,Education,0
+Applicant_342,50,Male,Married,Not Graduate,Self-Employed,1905240,1459277,36,365,Semi-Urban,Business,0
+Applicant_343,31,Female,Married,Not Graduate,Salaried,608910,1642023,360,367,Rural,Vehicle,0
+Applicant_344,38,Female,Single,Graduate,Salaried,261171,172366,180,492,Semi-Urban,Education,0
+Applicant_345,65,Female,Single,Not Graduate,Salaried,2363448,2343316,60,354,Rural,Education,0
+Applicant_346,37,Female,Married,Not Graduate,Business,1369138,842644,36,678,Urban,Home,0
+Applicant_347,25,Male,Single,Graduate,Business,2429476,1589152,360,467,Urban,Personal,0
+Applicant_348,24,Female,Married,Graduate,Business,1560679,873837,60,708,Rural,Vehicle,1
+Applicant_349,20,Female,Single,Graduate,Self-Employed,1632242,442776,36,807,Semi-Urban,Personal,1
+Applicant_350,34,Female,Single,Not Graduate,Business,963258,406440,120,836,Rural,Business,1
+Applicant_351,50,Male,Single,Graduate,Self-Employed,2076999,891618,60,401,Semi-Urban,Home,1
+Applicant_352,65,Male,Married,Not Graduate,Business,1400575,1011743,360,721,Semi-Urban,Education,1
+Applicant_353,29,Male,Single,Not Graduate,Self-Employed,1540573,4779124,24,777,Rural,Home,0
+Applicant_354,68,Female,Single,Not Graduate,Business,2057887,2357278,120,419,Rural,Education,0
+Applicant_355,39,Female,Married,Not Graduate,Business,1941201,1085340,180,590,Semi-Urban,Home,0
+Applicant_356,39,Male,Married,Graduate,Salaried,1580507,3412079,36,787,Rural,Education,1
+Applicant_357,63,Female,Married,Graduate,Business,1445832,3524412,240,460,Semi-Urban,Personal,1
+Applicant_358,47,Male,Married,Not Graduate,Business,220736,153021,180,377,Rural,Personal,1
+Applicant_359,55,Male,Single,Graduate,Salaried,1515250,2061562,60,337,Urban,Personal,0
+Applicant_360,55,Female,Single,Not Graduate,Self-Employed,389124,50209,120,693,Semi-Urban,Personal,1
+Applicant_361,62,Female,Single,Not Graduate,Salaried,568742,272071,180,740,Urban,Home,1
+Applicant_362,68,Female,Single,Not Graduate,Salaried,822911,3856627,24,839,Rural,Education,0
+Applicant_363,25,Female,Single,Graduate,Self-Employed,856935,2953561,240,761,Urban,Personal,1
+Applicant_364,44,Male,Married,Not Graduate,Business,1865124,2508884,60,593,Rural,Home,1
+Applicant_365,44,Male,Single,Not Graduate,Self-Employed,612859,3057446,120,699,Semi-Urban,Education,1
+Applicant_366,51,Male,Single,Graduate,Business,581072,266194,180,391,Rural,Home,0
+Applicant_367,38,Male,Single,Graduate,Business,2275637,2504082,120,305,Rural,Personal,0
+Applicant_368,47,Male,Married,Graduate,Self-Employed,1567168,2535702,120,570,Semi-Urban,Business,1
+Applicant_369,50,Female,Married,Graduate,Salaried,1136010,3647326,180,858,Rural,Home,1
+Applicant_370,45,Male,Single,Not Graduate,Self-Employed,923264,57399,12,398,Semi-Urban,Personal,1
+Applicant_371,64,Male,Married,Graduate,Business,845329,2245814,36,825,Rural,Vehicle,0
+Applicant_372,50,Male,Married,Not Graduate,Self-Employed,454548,3491489,360,493,Semi-Urban,Education,1
+Applicant_373,22,Female,Married,Graduate,Self-Employed,1657775,4907162,60,456,Urban,Personal,0
+Applicant_374,65,Female,Married,Graduate,Business,2447686,1084023,60,414,Rural,Vehicle,0
+Applicant_375,36,Female,Married,Graduate,Salaried,599503,443545,240,695,Rural,Home,0
+Applicant_376,21,Female,Married,Graduate,Self-Employed,2473696,350763,240,821,Rural,Home,1
+Applicant_377,52,Male,Married,Graduate,Business,1992901,1105608,240,513,Semi-Urban,Vehicle,1
+Applicant_378,66,Male,Single,Graduate,Business,338253,3899182,60,832,Rural,Vehicle,1
+Applicant_379,34,Female,Single,Not Graduate,Self-Employed,849745,3495906,120,314,Semi-Urban,Education,0
+Applicant_380,61,Female,Married,Graduate,Salaried,1839537,1614458,240,718,Rural,Home,1
+Applicant_381,45,Male,Single,Graduate,Self-Employed,1459898,1971166,180,667,Urban,Vehicle,1
+Applicant_382,47,Male,Single,Graduate,Salaried,951143,1716984,36,512,Rural,Business,0
+Applicant_383,46,Female,Married,Graduate,Salaried,476694,4292154,24,304,Urban,Business,0
+Applicant_384,63,Female,Single,Not Graduate,Salaried,1641433,1627586,60,530,Semi-Urban,Vehicle,0
+Applicant_385,70,Female,Married,Graduate,Salaried,2095029,4524220,180,500,Urban,Education,0
+Applicant_386,23,Female,Married,Graduate,Self-Employed,1506325,398249,36,701,Rural,Home,1
+Applicant_387,52,Male,Married,Graduate,Business,676389,4679199,36,448,Rural,Business,0
+Applicant_388,58,Male,Single,Graduate,Business,2327865,1036275,12,883,Semi-Urban,Vehicle,0
+Applicant_389,54,Male,Single,Not Graduate,Business,1566123,4248880,360,791,Rural,Vehicle,1
+Applicant_390,41,Female,Single,Graduate,Business,1756845,1460124,180,525,Rural,Personal,0
+Applicant_391,46,Female,Single,Not Graduate,Business,1168722,2582000,60,885,Semi-Urban,Vehicle,0
+Applicant_392,66,Male,Married,Graduate,Business,2217398,1664340,240,468,Semi-Urban,Education,1
+Applicant_393,63,Male,Married,Not Graduate,Self-Employed,2130639,3444020,120,451,Urban,Business,0
+Applicant_394,70,Male,Single,Not Graduate,Salaried,275335,1522077,240,523,Semi-Urban,Personal,1
+Applicant_395,48,Male,Married,Graduate,Business,2384593,860586,36,803,Rural,Business,1
+Applicant_396,52,Female,Married,Graduate,Self-Employed,1245560,1478931,36,849,Semi-Urban,Business,1
+Applicant_397,50,Male,Single,Not Graduate,Business,271656,3764534,24,343,Rural,Education,0
+Applicant_398,69,Male,Married,Not Graduate,Business,2342766,1649826,240,803,Urban,Vehicle,1
+Applicant_399,38,Male,Single,Graduate,Salaried,2444115,2910597,360,540,Semi-Urban,Education,1
+Applicant_400,49,Male,Married,Not Graduate,Salaried,533153,1398483,360,650,Rural,Vehicle,0
+Applicant_401,40,Male,Single,Not Graduate,Salaried,2159442,4360493,12,322,Semi-Urban,Personal,1
+Applicant_402,50,Male,Married,Not Graduate,Business,1167938,1208866,360,897,Semi-Urban,Education,1
+Applicant_403,20,Male,Married,Graduate,Business,1116066,1031598,36,342,Semi-Urban,Education,0
+Applicant_404,35,Female,Single,Not Graduate,Business,1162014,4092974,36,765,Semi-Urban,Home,1
+Applicant_405,42,Female,Single,Not Graduate,Salaried,1042839,855896,360,339,Urban,Education,1
+Applicant_406,59,Female,Single,Not Graduate,Self-Employed,1862245,1009540,120,602,Rural,Home,0
+Applicant_407,48,Female,Single,Graduate,Business,1714710,2271132,120,474,Semi-Urban,Vehicle,1
+Applicant_408,20,Male,Married,Graduate,Business,1244367,3238027,360,831,Rural,Vehicle,0
+Applicant_409,57,Female,Married,Not Graduate,Business,1286623,791165,24,760,Urban,Vehicle,1
+Applicant_410,63,Female,Single,Graduate,Self-Employed,414898,81541,180,492,Rural,Home,1
+Applicant_411,41,Male,Married,Not Graduate,Business,641122,525759,24,543,Rural,Vehicle,1
+Applicant_412,67,Male,Single,Graduate,Self-Employed,855025,2894510,24,579,Urban,Business,1
+Applicant_413,49,Female,Single,Graduate,Business,250246,4373492,360,335,Semi-Urban,Education,0
+Applicant_414,64,Female,Married,Not Graduate,Self-Employed,1463531,258150,120,856,Rural,Home,1
+Applicant_415,39,Male,Married,Graduate,Business,1628586,2623338,240,839,Rural,Vehicle,1
+Applicant_416,40,Female,Single,Graduate,Salaried,1785752,1908777,240,453,Semi-Urban,Business,0
+Applicant_417,19,Male,Single,Graduate,Salaried,750819,530620,360,322,Semi-Urban,Education,1
+Applicant_418,44,Male,Single,Not Graduate,Salaried,2130660,4788748,240,390,Rural,Education,0
+Applicant_419,59,Male,Married,Graduate,Salaried,987040,4985500,180,689,Urban,Vehicle,1
+Applicant_420,19,Male,Married,Graduate,Business,1217886,4913099,120,658,Semi-Urban,Business,1
+Applicant_421,43,Female,Married,Not Graduate,Salaried,2334828,4969314,360,849,Semi-Urban,Home,1
+Applicant_422,34,Male,Married,Graduate,Self-Employed,1764424,1172207,12,527,Urban,Vehicle,0
+Applicant_423,57,Male,Single,Graduate,Salaried,1279044,874341,60,501,Rural,Education,0
+Applicant_424,50,Female,Single,Graduate,Salaried,1213388,2740927,60,649,Semi-Urban,Education,1
+Applicant_425,26,Male,Single,Graduate,Salaried,631989,3086124,360,337,Rural,Education,0
+Applicant_426,60,Female,Single,Graduate,Business,999555,2632977,360,799,Rural,Vehicle,1
+Applicant_427,65,Female,Single,Not Graduate,Salaried,845078,4554103,12,342,Rural,Personal,0
+Applicant_428,56,Female,Single,Not Graduate,Self-Employed,897997,477557,240,816,Urban,Personal,1
+Applicant_429,46,Male,Married,Graduate,Salaried,2324751,1865599,60,367,Rural,Personal,1
+Applicant_430,59,Female,Married,Graduate,Salaried,328469,3247514,180,422,Rural,Business,0
+Applicant_431,43,Female,Single,Graduate,Salaried,1296136,2215456,360,635,Semi-Urban,Vehicle,1
+Applicant_432,52,Male,Single,Not Graduate,Self-Employed,696394,415750,120,452,Semi-Urban,Education,1
+Applicant_433,67,Female,Married,Not Graduate,Salaried,2270825,534103,60,461,Urban,Business,0
+Applicant_434,42,Female,Married,Graduate,Self-Employed,700112,2202259,180,513,Urban,Personal,1
+Applicant_435,41,Female,Married,Graduate,Self-Employed,1283519,2669210,120,675,Semi-Urban,Home,0
+Applicant_436,30,Female,Married,Not Graduate,Salaried,1478071,3440919,360,742,Semi-Urban,Business,1
+Applicant_437,24,Female,Single,Graduate,Self-Employed,1278966,1755096,180,722,Urban,Business,1
+Applicant_438,53,Male,Single,Not Graduate,Business,1230482,4505237,12,837,Rural,Vehicle,1
+Applicant_439,62,Female,Single,Not Graduate,Salaried,712249,2429220,360,529,Urban,Business,0
+Applicant_440,37,Female,Single,Graduate,Salaried,2270178,3569065,24,358,Rural,Vehicle,0
+Applicant_441,18,Male,Single,Not Graduate,Self-Employed,369773,1834210,12,395,Semi-Urban,Home,0
+Applicant_442,25,Male,Married,Graduate,Self-Employed,522808,2513501,60,561,Semi-Urban,Education,0
+Applicant_443,63,Male,Single,Graduate,Salaried,1309775,1794919,120,653,Semi-Urban,Education,1
+Applicant_444,33,Female,Married,Graduate,Business,2376916,1078719,180,611,Rural,Personal,1
+Applicant_445,31,Male,Single,Graduate,Self-Employed,2227298,1636987,60,435,Urban,Personal,1
+Applicant_446,29,Female,Single,Graduate,Self-Employed,1350933,2869127,60,772,Rural,Home,1
+Applicant_447,68,Female,Single,Graduate,Business,1571449,1982919,360,729,Urban,Education,1
+Applicant_448,40,Male,Single,Not Graduate,Business,1039734,2199151,24,836,Urban,Personal,0
+Applicant_449,32,Male,Single,Not Graduate,Salaried,1192884,1916161,240,445,Urban,Business,0
+Applicant_450,45,Female,Married,Not Graduate,Business,1847832,313356,60,823,Semi-Urban,Vehicle,0
+Applicant_451,51,Male,Married,Not Graduate,Salaried,2437728,1177360,24,386,Urban,Personal,0
+Applicant_452,19,Female,Married,Graduate,Business,2052154,393288,120,408,Semi-Urban,Home,0
+Applicant_453,49,Male,Single,Not Graduate,Self-Employed,1093605,2052507,120,722,Urban,Education,1
+Applicant_454,40,Male,Single,Not Graduate,Salaried,1690399,2702808,180,644,Urban,Home,1
+Applicant_455,39,Male,Married,Not Graduate,Salaried,196939,3921907,240,565,Semi-Urban,Vehicle,0
+Applicant_456,68,Female,Single,Graduate,Salaried,2236547,2828366,24,885,Semi-Urban,Vehicle,0
+Applicant_457,42,Male,Single,Not Graduate,Business,486604,4827376,12,793,Rural,Home,1
+Applicant_458,39,Female,Married,Graduate,Self-Employed,2212656,2538489,120,632,Urban,Personal,1
+Applicant_459,39,Female,Single,Not Graduate,Salaried,2476446,1460364,360,712,Semi-Urban,Personal,1
+Applicant_460,66,Female,Married,Graduate,Salaried,2339271,1408293,240,490,Rural,Education,1
+Applicant_461,69,Female,Single,Graduate,Salaried,1638251,1961128,180,441,Rural,Education,0
+Applicant_462,59,Male,Married,Not Graduate,Salaried,1183750,3734796,12,372,Semi-Urban,Business,0
+Applicant_463,23,Female,Single,Graduate,Self-Employed,1447403,4806497,120,466,Urban,Business,0
+Applicant_464,32,Female,Single,Graduate,Business,1495777,3836065,120,467,Rural,Education,0
+Applicant_465,60,Male,Married,Not Graduate,Self-Employed,329805,4898243,180,865,Urban,Business,0
+Applicant_466,54,Female,Single,Not Graduate,Salaried,2034165,3753375,180,558,Urban,Home,1
+Applicant_467,50,Male,Single,Not Graduate,Self-Employed,2050038,2475358,36,738,Rural,Personal,1
+Applicant_468,25,Female,Married,Graduate,Salaried,2427837,3793407,360,410,Semi-Urban,Business,0
+Applicant_469,70,Male,Single,Graduate,Business,1861476,4343900,60,830,Urban,Business,1
+Applicant_470,61,Female,Married,Graduate,Business,557224,3967430,60,589,Semi-Urban,Home,1
+Applicant_471,61,Male,Single,Not Graduate,Business,2098036,3028602,12,861,Rural,Vehicle,1
+Applicant_472,22,Female,Single,Graduate,Salaried,659498,1901579,60,809,Urban,Education,0
+Applicant_473,56,Female,Single,Graduate,Self-Employed,1364836,724502,12,474,Semi-Urban,Home,0
+Applicant_474,21,Male,Single,Graduate,Business,418178,2155777,240,601,Semi-Urban,Vehicle,1
+Applicant_475,23,Male,Married,Graduate,Salaried,439418,3578597,120,484,Urban,Home,0
+Applicant_476,62,Male,Single,Graduate,Salaried,2306832,4653446,36,638,Semi-Urban,Personal,1
+Applicant_477,49,Male,Married,Graduate,Self-Employed,414433,2440514,36,809,Semi-Urban,Home,1
+Applicant_478,69,Female,Single,Graduate,Business,2206199,1221758,360,609,Rural,Home,1
+Applicant_479,47,Female,Single,Not Graduate,Salaried,544446,3740582,360,806,Rural,Personal,1
+Applicant_480,64,Male,Single,Not Graduate,Self-Employed,628934,2176869,120,645,Semi-Urban,Education,0
+Applicant_481,52,Female,Single,Not Graduate,Business,1227725,3901072,180,380,Semi-Urban,Vehicle,1
+Applicant_482,57,Male,Married,Graduate,Self-Employed,1758660,992639,360,673,Urban,Business,0
+Applicant_483,69,Male,Married,Graduate,Self-Employed,2062226,1041993,360,455,Rural,Education,1
+Applicant_484,33,Female,Married,Not Graduate,Salaried,1923067,1560902,24,731,Urban,Home,0
+Applicant_485,30,Female,Married,Graduate,Salaried,1629915,2498966,24,799,Semi-Urban,Business,1
+Applicant_486,67,Female,Single,Not Graduate,Salaried,2258038,3546610,60,446,Urban,Personal,0
+Applicant_487,59,Female,Married,Graduate,Self-Employed,1651617,2799580,180,780,Semi-Urban,Education,1
+Applicant_488,47,Female,Married,Graduate,Salaried,1003271,4346841,12,734,Rural,Vehicle,1
+Applicant_489,36,Female,Single,Not Graduate,Self-Employed,2122120,1869201,240,818,Rural,Education,0
+Applicant_490,34,Female,Single,Not Graduate,Self-Employed,1862964,1330280,36,368,Semi-Urban,Education,0
+Applicant_491,36,Male,Single,Not Graduate,Salaried,1001939,2900310,60,485,Rural,Business,0
+Applicant_492,45,Male,Single,Not Graduate,Business,279244,4065789,360,503,Semi-Urban,Personal,1
+Applicant_493,43,Male,Married,Not Graduate,Business,1638835,641058,120,853,Urban,Personal,1
+Applicant_494,54,Male,Married,Graduate,Business,1428641,3777661,180,312,Semi-Urban,Education,0
+Applicant_495,43,Male,Single,Graduate,Self-Employed,2329279,1726373,360,573,Urban,Personal,0
+Applicant_496,70,Female,Single,Graduate,Self-Employed,1172281,1329372,36,597,Semi-Urban,Business,0
+Applicant_497,40,Male,Single,Not Graduate,Self-Employed,1041864,4145228,12,350,Rural,Business,0
+Applicant_498,26,Male,Married,Not Graduate,Salaried,1867040,498402,12,799,Semi-Urban,Vehicle,1
+Applicant_499,29,Male,Married,Not Graduate,Self-Employed,2376274,2499851,24,668,Semi-Urban,Personal,0
+Applicant_500,70,Male,Single,Not Graduate,Salaried,1572652,331833,60,656,Semi-Urban,Vehicle,0
+Applicant_501,18,Male,Single,Not Graduate,Salaried,801458,1585834,360,302,Rural,Home,0
+Applicant_502,18,Male,Married,Not Graduate,Business,1711439,2492547,120,553,Semi-Urban,Business,0
+Applicant_503,64,Male,Single,Graduate,Business,2001042,1286968,36,774,Rural,Education,0
+Applicant_504,51,Female,Single,Graduate,Business,2253890,3128882,360,805,Semi-Urban,Business,1
+Applicant_505,49,Female,Married,Graduate,Salaried,1336300,1810027,240,555,Urban,Home,0
+Applicant_506,65,Male,Single,Graduate,Salaried,578008,1571093,12,449,Semi-Urban,Education,1
+Applicant_507,42,Female,Married,Graduate,Salaried,1503957,2038022,360,787,Urban,Personal,1
+Applicant_508,57,Female,Single,Not Graduate,Self-Employed,2066594,4480806,36,578,Rural,Personal,0
+Applicant_509,62,Female,Single,Not Graduate,Salaried,1179291,3102687,120,358,Rural,Business,0
+Applicant_510,70,Female,Married,Not Graduate,Business,2034260,72551,36,745,Semi-Urban,Education,1
+Applicant_511,18,Male,Married,Not Graduate,Business,2240356,3243796,60,412,Rural,Education,0
+Applicant_512,33,Female,Single,Not Graduate,Salaried,1211328,143608,24,868,Semi-Urban,Vehicle,1
+Applicant_513,56,Female,Married,Not Graduate,Salaried,1787895,2707001,36,788,Rural,Home,0
+Applicant_514,22,Female,Single,Graduate,Business,354001,3329692,180,706,Urban,Personal,1
+Applicant_515,39,Male,Single,Not Graduate,Salaried,1556467,336539,360,666,Rural,Business,0
+Applicant_516,46,Male,Married,Not Graduate,Business,1679643,1641620,24,359,Urban,Education,1
+Applicant_517,20,Male,Single,Not Graduate,Self-Employed,245867,2103790,120,628,Semi-Urban,Personal,0
+Applicant_518,29,Male,Single,Not Graduate,Business,268780,3099307,24,768,Semi-Urban,Business,1
+Applicant_519,43,Male,Married,Graduate,Self-Employed,1054072,4572781,36,866,Semi-Urban,Personal,0
+Applicant_520,33,Male,Married,Graduate,Salaried,180727,2614113,36,362,Urban,Business,0
+Applicant_521,68,Male,Single,Not Graduate,Salaried,1199051,4744059,180,483,Semi-Urban,Personal,1
+Applicant_522,54,Female,Married,Graduate,Self-Employed,1594119,2851818,12,610,Semi-Urban,Vehicle,0
+Applicant_523,39,Female,Married,Graduate,Salaried,1340689,4095721,360,837,Urban,Home,1
+Applicant_524,46,Female,Married,Not Graduate,Self-Employed,1448182,1913032,180,476,Rural,Personal,1
+Applicant_525,31,Male,Married,Not Graduate,Salaried,570732,4994614,36,874,Semi-Urban,Home,0
+Applicant_526,45,Male,Single,Not Graduate,Business,2431743,3139809,240,728,Rural,Personal,1
+Applicant_527,22,Male,Single,Not Graduate,Salaried,2180398,2274344,24,372,Rural,Education,0
+Applicant_528,64,Male,Single,Not Graduate,Business,1434179,1428148,180,466,Semi-Urban,Vehicle,0
+Applicant_529,66,Male,Married,Graduate,Business,2456158,3094410,180,524,Semi-Urban,Vehicle,0
+Applicant_530,47,Female,Married,Not Graduate,Self-Employed,1601525,4706480,360,876,Urban,Home,1
+Applicant_531,63,Female,Married,Not Graduate,Salaried,2133097,4112118,240,880,Urban,Education,1
+Applicant_532,69,Male,Married,Not Graduate,Self-Employed,2290417,288826,240,308,Semi-Urban,Business,0
+Applicant_533,22,Male,Married,Graduate,Salaried,1642417,1767354,240,535,Rural,Vehicle,1
+Applicant_534,29,Male,Married,Not Graduate,Business,1832486,800782,360,327,Urban,Education,0
+Applicant_535,33,Male,Married,Not Graduate,Business,855899,3951407,12,326,Urban,Education,0
+Applicant_536,43,Female,Single,Not Graduate,Salaried,498774,531809,36,849,Semi-Urban,Home,1
+Applicant_537,43,Male,Single,Graduate,Salaried,666626,1284832,36,495,Semi-Urban,Education,0
+Applicant_538,65,Male,Married,Not Graduate,Self-Employed,835313,1868182,120,502,Semi-Urban,Education,0
+Applicant_539,38,Male,Married,Not Graduate,Salaried,791868,4417209,360,384,Semi-Urban,Business,1
+Applicant_540,56,Male,Married,Not Graduate,Salaried,519606,443781,12,329,Urban,Home,1
+Applicant_541,53,Female,Single,Graduate,Salaried,1587757,2056260,120,765,Urban,Home,0
+Applicant_542,50,Male,Single,Not Graduate,Self-Employed,1323886,3208562,120,398,Urban,Education,1
+Applicant_543,47,Male,Married,Not Graduate,Salaried,1384656,2739290,120,489,Rural,Business,0
+Applicant_544,54,Female,Married,Not Graduate,Business,918456,87180,360,311,Urban,Personal,0
+Applicant_545,40,Female,Single,Graduate,Self-Employed,1318452,683976,60,329,Urban,Vehicle,1
+Applicant_546,27,Female,Single,Not Graduate,Self-Employed,862986,3993855,120,337,Semi-Urban,Home,0
+Applicant_547,22,Male,Single,Not Graduate,Business,540400,2301347,180,871,Urban,Business,0
+Applicant_548,53,Male,Single,Not Graduate,Business,1591257,4842030,24,593,Urban,Business,0
+Applicant_549,51,Female,Married,Graduate,Business,2468013,4880083,180,659,Urban,Education,0
+Applicant_550,69,Female,Single,Graduate,Salaried,1947581,2669893,180,479,Semi-Urban,Vehicle,0
+Applicant_551,48,Female,Single,Not Graduate,Business,808151,3841860,36,411,Urban,Home,0
+Applicant_552,27,Female,Married,Graduate,Salaried,1137004,407054,60,743,Urban,Personal,0
+Applicant_553,36,Female,Single,Graduate,Self-Employed,515510,2552656,360,320,Rural,Education,1
+Applicant_554,49,Female,Single,Graduate,Self-Employed,632333,1931986,120,444,Rural,Home,0
+Applicant_555,18,Male,Single,Not Graduate,Business,2227463,1039924,36,798,Rural,Home,0
+Applicant_556,22,Male,Married,Not Graduate,Salaried,1037617,2015629,12,445,Rural,Business,1
+Applicant_557,62,Male,Single,Graduate,Business,230248,2878607,12,740,Semi-Urban,Vehicle,0
+Applicant_558,21,Female,Married,Graduate,Business,1434304,1153248,360,720,Rural,Personal,1
+Applicant_559,33,Female,Married,Graduate,Salaried,2221781,1684685,36,615,Urban,Vehicle,1
+Applicant_560,41,Female,Single,Not Graduate,Business,2357040,4313528,24,465,Rural,Business,1
+Applicant_561,33,Female,Single,Not Graduate,Self-Employed,420346,1079922,360,502,Semi-Urban,Personal,0
+Applicant_562,19,Female,Single,Graduate,Business,798821,284745,36,795,Rural,Personal,1
+Applicant_563,66,Female,Single,Graduate,Salaried,221954,3633650,36,767,Rural,Education,1
+Applicant_564,45,Male,Married,Graduate,Salaried,531863,3848570,60,684,Semi-Urban,Personal,1
+Applicant_565,49,Male,Single,Graduate,Self-Employed,844164,2413319,360,613,Semi-Urban,Home,1
+Applicant_566,44,Female,Single,Not Graduate,Salaried,1976641,1868222,12,554,Semi-Urban,Vehicle,0
+Applicant_567,37,Male,Single,Graduate,Salaried,442739,2885148,12,322,Semi-Urban,Vehicle,1
+Applicant_568,41,Female,Married,Not Graduate,Self-Employed,1793507,613506,120,638,Semi-Urban,Education,0
+Applicant_569,29,Male,Single,Graduate,Business,448116,565729,180,792,Semi-Urban,Personal,1
+Applicant_570,67,Female,Single,Graduate,Self-Employed,1950330,2962044,360,810,Urban,Business,0
+Applicant_571,52,Female,Married,Graduate,Business,644271,2133805,36,665,Rural,Home,1
+Applicant_572,50,Male,Married,Graduate,Self-Employed,544765,3163192,360,671,Rural,Education,1
+Applicant_573,50,Male,Single,Graduate,Business,2100382,404182,36,898,Semi-Urban,Personal,1
+Applicant_574,68,Female,Single,Not Graduate,Self-Employed,2322064,2690955,24,518,Semi-Urban,Business,0
+Applicant_575,60,Female,Single,Graduate,Business,192879,3618935,360,774,Urban,Personal,0
+Applicant_576,54,Male,Single,Graduate,Self-Employed,738086,2548002,240,722,Urban,Education,1
+Applicant_577,29,Male,Single,Graduate,Business,1711618,2092532,240,655,Semi-Urban,Business,1
+Applicant_578,20,Female,Married,Not Graduate,Self-Employed,881433,2966585,12,759,Urban,Business,1
+Applicant_579,18,Male,Married,Not Graduate,Salaried,1566511,1624255,24,802,Urban,Business,1
+Applicant_580,50,Female,Single,Not Graduate,Business,667947,3829404,60,326,Semi-Urban,Business,0
+Applicant_581,57,Female,Single,Not Graduate,Self-Employed,339472,4533562,120,522,Semi-Urban,Personal,0
+Applicant_582,27,Female,Married,Graduate,Business,2271028,2819785,24,447,Semi-Urban,Business,0
+Applicant_583,60,Female,Single,Graduate,Business,1878019,3564078,12,723,Semi-Urban,Personal,1
+Applicant_584,61,Male,Single,Graduate,Self-Employed,1959472,3765663,60,650,Rural,Business,1
+Applicant_585,46,Male,Single,Not Graduate,Business,1481288,3671609,36,485,Rural,Business,0
+Applicant_586,30,Male,Single,Graduate,Self-Employed,2096037,2714119,60,714,Semi-Urban,Education,1
+Applicant_587,29,Male,Single,Graduate,Salaried,2114984,1361147,180,728,Urban,Personal,1
+Applicant_588,48,Male,Married,Not Graduate,Business,1518971,2147951,360,340,Semi-Urban,Personal,1
+Applicant_589,63,Male,Single,Not Graduate,Salaried,1276613,1586201,24,692,Rural,Vehicle,0
+Applicant_590,19,Male,Single,Not Graduate,Business,272115,1629889,12,378,Urban,Education,0
+Applicant_591,68,Female,Single,Graduate,Business,2217701,588769,24,843,Rural,Personal,0
+Applicant_592,67,Male,Married,Graduate,Business,662870,337555,36,749,Semi-Urban,Education,1
+Applicant_593,52,Male,Married,Not Graduate,Self-Employed,1298976,1850830,240,773,Rural,Education,1
+Applicant_594,40,Female,Married,Graduate,Salaried,543308,3825944,36,441,Rural,Education,0
+Applicant_595,34,Male,Married,Not Graduate,Business,1977038,2794454,12,550,Rural,Home,0
+Applicant_596,43,Male,Single,Not Graduate,Self-Employed,2418926,458177,180,593,Urban,Personal,0
+Applicant_597,25,Female,Married,Graduate,Business,195385,4758415,120,435,Rural,Education,0
+Applicant_598,46,Male,Single,Not Graduate,Self-Employed,1788885,3247418,360,783,Urban,Home,1
+Applicant_599,43,Male,Single,Not Graduate,Business,297369,4821462,360,611,Semi-Urban,Home,0
+Applicant_600,27,Male,Married,Not Graduate,Salaried,924990,3171192,60,854,Semi-Urban,Business,1
+Applicant_601,43,Female,Married,Graduate,Salaried,2366554,2838647,60,345,Rural,Business,0
+Applicant_602,51,Male,Married,Not Graduate,Business,2411737,1620497,36,535,Urban,Personal,0
+Applicant_603,68,Male,Married,Not Graduate,Self-Employed,1928076,784158,24,347,Semi-Urban,Business,0
+Applicant_604,58,Female,Married,Not Graduate,Business,1332702,2742205,240,497,Urban,Personal,1
+Applicant_605,24,Male,Single,Not Graduate,Self-Employed,1830522,855231,24,383,Urban,Home,1
+Applicant_606,21,Female,Married,Not Graduate,Business,1394488,1472771,180,842,Rural,Home,1
+Applicant_607,70,Female,Married,Not Graduate,Self-Employed,1227738,3219283,120,460,Rural,Personal,0
+Applicant_608,67,Male,Married,Not Graduate,Salaried,2046015,2529129,360,727,Urban,Business,1
+Applicant_609,62,Female,Single,Graduate,Business,2203027,905434,24,370,Urban,Business,1
+Applicant_610,28,Female,Married,Graduate,Salaried,1347213,358697,360,819,Rural,Personal,1
+Applicant_611,46,Male,Single,Not Graduate,Salaried,1087153,3460960,60,351,Urban,Vehicle,0
+Applicant_612,53,Female,Married,Graduate,Business,1254969,3765799,360,344,Rural,Business,1
+Applicant_613,42,Female,Married,Graduate,Business,1810344,4769707,240,592,Urban,Education,1
+Applicant_614,38,Male,Single,Not Graduate,Self-Employed,2103298,4967790,360,764,Rural,Business,1
+Applicant_615,53,Male,Married,Graduate,Self-Employed,1893043,122908,24,849,Urban,Vehicle,1
+Applicant_616,27,Male,Single,Not Graduate,Salaried,701397,1691973,240,679,Rural,Home,1
+Applicant_617,54,Female,Single,Not Graduate,Self-Employed,972425,4615391,360,777,Urban,Home,0
+Applicant_618,26,Male,Single,Not Graduate,Self-Employed,1322226,4253726,120,561,Semi-Urban,Home,0
+Applicant_619,41,Female,Married,Not Graduate,Business,1746772,892606,60,879,Semi-Urban,Business,1
+Applicant_620,52,Female,Married,Not Graduate,Self-Employed,232066,3921549,360,478,Urban,Home,1
+Applicant_621,66,Female,Married,Graduate,Salaried,2057950,500415,240,656,Semi-Urban,Vehicle,1
+Applicant_622,52,Female,Single,Not Graduate,Self-Employed,1244714,3749446,24,718,Urban,Vehicle,0
+Applicant_623,65,Female,Married,Graduate,Salaried,2395710,4273138,60,500,Urban,Business,0
+Applicant_624,53,Female,Single,Not Graduate,Business,438480,598723,36,312,Semi-Urban,Education,1
+Applicant_625,35,Female,Married,Not Graduate,Salaried,1499910,3282940,36,742,Urban,Business,0
+Applicant_626,66,Male,Single,Not Graduate,Self-Employed,1306998,1678661,180,585,Rural,Home,1
+Applicant_627,56,Male,Single,Graduate,Business,1191214,2583922,36,557,Urban,Business,0
+Applicant_628,49,Female,Single,Not Graduate,Self-Employed,2306238,4823147,24,869,Urban,Vehicle,0
+Applicant_629,41,Female,Married,Not Graduate,Business,2402756,135350,120,847,Semi-Urban,Business,1
+Applicant_630,40,Male,Single,Not Graduate,Business,2115822,4259020,60,789,Rural,Business,1
+Applicant_631,49,Female,Single,Not Graduate,Self-Employed,1347900,1158837,240,797,Urban,Education,1
+Applicant_632,54,Male,Single,Graduate,Self-Employed,1619641,995032,12,632,Urban,Vehicle,1
+Applicant_633,29,Male,Single,Not Graduate,Business,183435,2935579,36,861,Urban,Personal,0
+Applicant_634,66,Male,Single,Graduate,Business,2116513,742019,36,331,Urban,Personal,0
+Applicant_635,30,Female,Single,Not Graduate,Self-Employed,2068339,3694393,12,342,Urban,Vehicle,0
+Applicant_636,40,Female,Married,Graduate,Salaried,1650851,1490352,240,650,Urban,Personal,0
+Applicant_637,42,Male,Married,Graduate,Self-Employed,892917,1959042,240,633,Rural,Home,0
+Applicant_638,52,Male,Single,Not Graduate,Business,472441,1927330,12,858,Rural,Personal,1
+Applicant_639,58,Male,Married,Not Graduate,Self-Employed,1631511,1762460,240,569,Urban,Home,0
+Applicant_640,47,Male,Married,Graduate,Salaried,188314,605134,24,712,Urban,Vehicle,1
+Applicant_641,34,Male,Single,Not Graduate,Self-Employed,798119,4197036,240,874,Semi-Urban,Personal,1
+Applicant_642,66,Female,Single,Not Graduate,Business,821462,4974824,60,318,Rural,Personal,0
+Applicant_643,37,Male,Single,Not Graduate,Self-Employed,2423581,2370886,240,646,Rural,Home,0
+Applicant_644,65,Female,Married,Graduate,Business,724653,1098278,360,336,Urban,Home,1
+Applicant_645,42,Male,Single,Not Graduate,Business,481173,173182,360,391,Rural,Business,1
+Applicant_646,39,Female,Married,Not Graduate,Self-Employed,1492457,4292895,36,484,Rural,Education,0
+Applicant_647,30,Female,Single,Not Graduate,Business,573186,3493749,120,327,Semi-Urban,Personal,0
+Applicant_648,36,Female,Married,Graduate,Business,1958568,134106,24,847,Semi-Urban,Education,1
+Applicant_649,66,Female,Single,Not Graduate,Salaried,520362,1700882,24,671,Rural,Education,1
+Applicant_650,53,Female,Single,Graduate,Salaried,945387,2509150,240,829,Rural,Personal,1
+Applicant_651,29,Female,Married,Not Graduate,Salaried,2405844,2075216,120,644,Rural,Home,0
+Applicant_652,58,Male,Married,Graduate,Salaried,942790,214486,120,718,Urban,Business,1
+Applicant_653,36,Female,Married,Not Graduate,Business,1930093,1743696,180,495,Semi-Urban,Vehicle,1
+Applicant_654,29,Male,Married,Not Graduate,Self-Employed,2202327,2881455,120,377,Urban,Personal,1
+Applicant_655,26,Female,Married,Graduate,Business,1400682,3896556,240,466,Semi-Urban,Personal,0
+Applicant_656,24,Female,Married,Graduate,Business,1228870,785062,240,389,Semi-Urban,Vehicle,0
+Applicant_657,45,Male,Single,Graduate,Business,991028,777468,12,563,Semi-Urban,Education,1
+Applicant_658,31,Female,Married,Not Graduate,Self-Employed,2375337,2114618,36,771,Rural,Business,1
+Applicant_659,48,Male,Single,Not Graduate,Salaried,2335534,4336812,360,507,Semi-Urban,Education,1
+Applicant_660,69,Male,Single,Not Graduate,Business,1528818,3504707,180,570,Urban,Vehicle,1
+Applicant_661,36,Male,Married,Not Graduate,Business,787317,2865845,240,562,Semi-Urban,Vehicle,0
+Applicant_662,64,Male,Single,Graduate,Salaried,1536948,3046038,12,805,Urban,Business,0
+Applicant_663,33,Female,Married,Not Graduate,Business,2280923,4922587,180,811,Semi-Urban,Vehicle,1
+Applicant_664,70,Female,Married,Not Graduate,Self-Employed,1564819,3126511,36,875,Semi-Urban,Vehicle,1
+Applicant_665,22,Male,Single,Not Graduate,Business,1873675,1952453,180,823,Rural,Business,1
+Applicant_666,52,Female,Single,Not Graduate,Business,1154303,4104066,12,611,Urban,Personal,1
+Applicant_667,29,Female,Married,Not Graduate,Salaried,2032566,3918707,60,473,Semi-Urban,Education,0
+Applicant_668,42,Male,Married,Not Graduate,Business,1196972,2848658,360,730,Semi-Urban,Personal,1
+Applicant_669,69,Female,Single,Not Graduate,Business,500580,1474241,240,762,Urban,Personal,1
+Applicant_670,38,Male,Single,Graduate,Self-Employed,829179,952810,360,400,Semi-Urban,Education,1
+Applicant_671,53,Male,Single,Not Graduate,Salaried,958760,4509118,36,315,Rural,Personal,0
+Applicant_672,70,Female,Single,Not Graduate,Salaried,1216658,3764528,24,557,Urban,Business,1
+Applicant_673,40,Female,Married,Not Graduate,Self-Employed,660674,4430268,36,543,Rural,Education,0
+Applicant_674,33,Female,Married,Not Graduate,Business,1306500,3745611,36,647,Urban,Home,1
+Applicant_675,56,Male,Married,Graduate,Salaried,733620,1096094,36,548,Urban,Personal,1
+Applicant_676,62,Male,Married,Graduate,Salaried,573056,3442389,60,404,Urban,Vehicle,0
+Applicant_677,70,Female,Single,Graduate,Business,269031,3466502,240,586,Semi-Urban,Education,0
+Applicant_678,59,Female,Single,Graduate,Business,363024,804108,12,468,Urban,Home,0
+Applicant_679,56,Female,Married,Graduate,Salaried,1256048,782878,240,719,Urban,Vehicle,1
+Applicant_680,31,Female,Married,Graduate,Business,2337098,3269919,24,346,Urban,Home,0
+Applicant_681,48,Male,Married,Not Graduate,Salaried,1727358,1051622,12,342,Rural,Personal,0
+Applicant_682,22,Female,Married,Graduate,Business,1124353,3296319,180,620,Urban,Vehicle,1
+Applicant_683,52,Male,Married,Graduate,Business,1231341,1686617,180,520,Semi-Urban,Personal,1
+Applicant_684,40,Male,Married,Not Graduate,Self-Employed,485218,3780536,180,812,Urban,Vehicle,0
+Applicant_685,46,Female,Married,Graduate,Business,1854251,2413304,12,740,Urban,Education,0
+Applicant_686,60,Female,Married,Not Graduate,Self-Employed,2003980,2516704,120,443,Rural,Business,1
+Applicant_687,28,Female,Married,Not Graduate,Business,2146849,2409792,60,327,Semi-Urban,Business,0
+Applicant_688,35,Male,Single,Graduate,Salaried,1901742,411911,120,852,Semi-Urban,Home,0
+Applicant_689,64,Female,Married,Not Graduate,Salaried,853616,1096251,240,466,Semi-Urban,Vehicle,0
+Applicant_690,29,Female,Single,Graduate,Business,546047,335356,180,885,Urban,Personal,1
+Applicant_691,26,Male,Single,Graduate,Business,698790,1574205,60,548,Urban,Education,1
+Applicant_692,27,Female,Married,Not Graduate,Salaried,1856443,3053337,12,656,Semi-Urban,Education,0
+Applicant_693,61,Male,Married,Not Graduate,Business,2316491,1218694,180,410,Semi-Urban,Education,1
+Applicant_694,34,Female,Single,Graduate,Self-Employed,484543,166481,12,533,Rural,Business,0
+Applicant_695,55,Male,Single,Not Graduate,Self-Employed,1636498,4312563,60,323,Semi-Urban,Personal,0
+Applicant_696,24,Female,Married,Not Graduate,Self-Employed,698993,3325654,12,325,Urban,Education,0
+Applicant_697,63,Female,Single,Graduate,Self-Employed,892932,3724777,12,680,Urban,Education,0
+Applicant_698,30,Male,Married,Graduate,Self-Employed,1707671,2163527,24,645,Urban,Home,1
+Applicant_699,57,Male,Married,Not Graduate,Business,1161271,1260213,240,677,Rural,Vehicle,1
+Applicant_700,59,Female,Married,Graduate,Business,2409537,2249806,120,821,Semi-Urban,Vehicle,0
+Applicant_701,26,Male,Single,Graduate,Self-Employed,1172206,4445102,360,316,Urban,Vehicle,0
+Applicant_702,67,Male,Single,Graduate,Business,2418154,2292019,120,544,Rural,Home,0
+Applicant_703,44,Male,Married,Graduate,Business,183285,2112044,120,838,Rural,Business,0
+Applicant_704,19,Male,Single,Graduate,Self-Employed,1376352,362051,36,882,Urban,Home,1
+Applicant_705,22,Female,Single,Graduate,Business,1884491,2841004,24,501,Rural,Education,0
+Applicant_706,46,Female,Single,Graduate,Business,1561688,3347334,360,547,Rural,Personal,0
+Applicant_707,54,Male,Single,Not Graduate,Business,1282491,3618125,180,417,Urban,Education,0
+Applicant_708,55,Male,Single,Graduate,Self-Employed,845979,2691436,180,308,Rural,Education,0
+Applicant_709,36,Male,Single,Not Graduate,Business,1432038,1826025,180,897,Urban,Personal,1
+Applicant_710,25,Male,Single,Not Graduate,Salaried,964278,1204258,120,322,Urban,Vehicle,0
+Applicant_711,65,Female,Married,Not Graduate,Salaried,2123508,2492905,240,539,Rural,Home,0
+Applicant_712,62,Female,Single,Graduate,Self-Employed,687553,1040170,120,884,Urban,Business,0
+Applicant_713,18,Male,Single,Graduate,Salaried,1156778,1783341,360,326,Urban,Education,0
+Applicant_714,39,Male,Single,Not Graduate,Self-Employed,1435802,1462210,240,380,Semi-Urban,Education,0
+Applicant_715,69,Male,Single,Graduate,Salaried,1461745,3213257,24,895,Urban,Business,1
+Applicant_716,34,Female,Single,Not Graduate,Salaried,711661,2724986,240,498,Semi-Urban,Home,1
+Applicant_717,24,Male,Single,Graduate,Salaried,2082871,3465814,360,854,Semi-Urban,Education,1
+Applicant_718,42,Female,Single,Graduate,Self-Employed,802215,2000256,12,391,Semi-Urban,Business,0
+Applicant_719,62,Male,Single,Not Graduate,Self-Employed,1991049,2853528,120,383,Semi-Urban,Education,0
+Applicant_720,21,Female,Married,Not Graduate,Business,526229,3458168,180,599,Rural,Vehicle,0
+Applicant_721,53,Male,Single,Not Graduate,Self-Employed,1346572,4304284,12,595,Rural,Vehicle,0
+Applicant_722,23,Female,Single,Graduate,Salaried,743508,893214,120,753,Urban,Education,1
+Applicant_723,48,Male,Single,Not Graduate,Salaried,1744547,215301,60,580,Urban,Education,0
+Applicant_724,36,Male,Single,Graduate,Self-Employed,711930,4864974,36,358,Urban,Vehicle,1
+Applicant_725,61,Male,Married,Graduate,Self-Employed,259971,1152020,120,641,Rural,Education,0
+Applicant_726,56,Female,Married,Graduate,Self-Employed,1808420,347180,60,764,Semi-Urban,Home,0
+Applicant_727,44,Male,Married,Not Graduate,Business,1655552,3455914,360,641,Rural,Home,0
+Applicant_728,27,Female,Married,Not Graduate,Salaried,2053200,4227927,24,361,Rural,Personal,0
+Applicant_729,43,Female,Married,Not Graduate,Business,1746049,4926831,60,728,Urban,Home,1
+Applicant_730,36,Male,Married,Graduate,Business,577597,1717391,24,555,Urban,Education,0
+Applicant_731,56,Male,Married,Graduate,Salaried,1641350,3279065,120,646,Urban,Education,0
+Applicant_732,20,Male,Married,Not Graduate,Salaried,1521502,3509340,24,825,Semi-Urban,Business,1
+Applicant_733,62,Female,Married,Graduate,Self-Employed,1495502,3268622,60,603,Semi-Urban,Home,1
+Applicant_734,30,Male,Married,Graduate,Self-Employed,365784,4690604,240,544,Rural,Vehicle,0
+Applicant_735,67,Female,Married,Not Graduate,Business,1465412,637426,36,711,Semi-Urban,Vehicle,1
+Applicant_736,45,Female,Married,Not Graduate,Self-Employed,1379110,3480460,12,516,Urban,Personal,0
+Applicant_737,37,Male,Married,Not Graduate,Self-Employed,1026462,3190380,12,815,Semi-Urban,Business,1
+Applicant_738,45,Male,Married,Graduate,Salaried,903879,1181614,36,773,Semi-Urban,Vehicle,0
+Applicant_739,25,Male,Married,Graduate,Salaried,2374621,2106744,180,335,Semi-Urban,Personal,0
+Applicant_740,58,Male,Married,Graduate,Self-Employed,1799814,2516507,12,477,Semi-Urban,Home,0
+Applicant_741,56,Male,Single,Graduate,Salaried,1624315,1716561,360,686,Urban,Business,1
+Applicant_742,18,Male,Married,Graduate,Self-Employed,1682718,826385,120,316,Urban,Business,1
+Applicant_743,20,Female,Single,Not Graduate,Salaried,1369325,1954514,180,347,Rural,Education,1
+Applicant_744,30,Female,Married,Graduate,Salaried,1374737,2347167,120,361,Rural,Home,1
+Applicant_745,45,Female,Married,Graduate,Salaried,578825,1126419,60,368,Rural,Business,1
+Applicant_746,66,Male,Single,Graduate,Salaried,1935089,1056840,360,665,Semi-Urban,Personal,0
+Applicant_747,42,Female,Married,Not Graduate,Self-Employed,2065547,1031489,60,461,Semi-Urban,Vehicle,0
+Applicant_748,50,Female,Single,Not Graduate,Business,1251512,4193315,180,787,Urban,Home,1
+Applicant_749,55,Female,Single,Not Graduate,Salaried,2065190,4609512,180,730,Rural,Home,0
+Applicant_750,70,Female,Single,Graduate,Self-Employed,681477,3322145,360,788,Urban,Business,1
+Applicant_751,23,Female,Married,Not Graduate,Self-Employed,1077691,269356,360,529,Rural,Business,0
+Applicant_752,61,Male,Married,Not Graduate,Salaried,410596,3581024,180,669,Rural,Business,1
+Applicant_753,62,Male,Married,Not Graduate,Business,1847906,3045353,180,477,Rural,Personal,0
+Applicant_754,49,Female,Single,Graduate,Salaried,979595,1725255,24,709,Semi-Urban,Education,0
+Applicant_755,62,Female,Single,Not Graduate,Self-Employed,1896473,534600,240,867,Rural,Business,0
+Applicant_756,64,Female,Married,Graduate,Business,1775283,1545318,180,889,Rural,Education,1
+Applicant_757,38,Male,Married,Graduate,Self-Employed,1613482,1958151,360,569,Semi-Urban,Education,0
+Applicant_758,33,Male,Married,Not Graduate,Salaried,2482823,2967167,240,505,Rural,Home,0
+Applicant_759,38,Female,Married,Graduate,Business,474358,3339363,180,381,Semi-Urban,Vehicle,1
+Applicant_760,28,Male,Married,Not Graduate,Self-Employed,1976870,2407761,60,492,Semi-Urban,Vehicle,1
+Applicant_761,54,Male,Single,Graduate,Self-Employed,706701,696231,120,488,Urban,Personal,1
+Applicant_762,53,Female,Single,Not Graduate,Self-Employed,1762369,819822,240,575,Semi-Urban,Personal,0
+Applicant_763,52,Male,Single,Not Graduate,Salaried,956041,2836202,60,373,Semi-Urban,Vehicle,1
+Applicant_764,36,Male,Married,Not Graduate,Business,1361753,4259229,12,309,Semi-Urban,Vehicle,0
+Applicant_765,37,Female,Single,Graduate,Salaried,1427752,3937875,360,515,Rural,Home,1
+Applicant_766,35,Male,Single,Not Graduate,Salaried,570447,1699379,24,589,Urban,Home,0
+Applicant_767,64,Male,Single,Graduate,Salaried,680850,2346482,24,744,Rural,Vehicle,0
+Applicant_768,58,Female,Single,Not Graduate,Business,1343473,2807867,120,851,Semi-Urban,Business,1
+Applicant_769,66,Male,Single,Graduate,Salaried,1286984,4993999,180,492,Semi-Urban,Business,0
+Applicant_770,31,Male,Married,Graduate,Salaried,296908,3296582,60,588,Urban,Home,0
+Applicant_771,32,Female,Single,Not Graduate,Salaried,1832595,2442001,12,882,Urban,Education,1
+Applicant_772,48,Female,Married,Not Graduate,Salaried,1031563,2322133,60,443,Semi-Urban,Vehicle,1
+Applicant_773,18,Female,Married,Not Graduate,Self-Employed,1030712,2366830,360,688,Semi-Urban,Personal,0
+Applicant_774,70,Male,Married,Not Graduate,Salaried,1346374,2275653,360,706,Rural,Business,1
+Applicant_775,20,Female,Married,Not Graduate,Self-Employed,821142,1283387,180,669,Semi-Urban,Education,1
+Applicant_776,33,Male,Married,Graduate,Salaried,417902,4855865,180,740,Rural,Business,0
+Applicant_777,40,Female,Single,Not Graduate,Business,2340231,100818,360,863,Urban,Education,1
+Applicant_778,28,Male,Single,Not Graduate,Self-Employed,1774441,2299119,36,828,Rural,Vehicle,1
+Applicant_779,29,Female,Married,Graduate,Self-Employed,490258,2501603,360,312,Semi-Urban,Vehicle,1
+Applicant_780,27,Female,Married,Not Graduate,Self-Employed,662450,1547116,60,639,Rural,Vehicle,0
+Applicant_781,49,Female,Married,Not Graduate,Self-Employed,2078238,4362946,120,611,Rural,Home,0
+Applicant_782,33,Female,Single,Graduate,Business,1916916,2956273,60,403,Urban,Education,0
+Applicant_783,25,Male,Married,Not Graduate,Salaried,1295770,245428,24,638,Rural,Personal,0
+Applicant_784,55,Female,Single,Not Graduate,Self-Employed,1699598,3944099,12,497,Semi-Urban,Personal,0
+Applicant_785,29,Female,Married,Not Graduate,Business,2389485,4645772,240,599,Rural,Vehicle,0
+Applicant_786,41,Male,Single,Graduate,Self-Employed,225807,4339991,120,743,Rural,Personal,1
+Applicant_787,45,Female,Married,Not Graduate,Salaried,1746089,3857114,36,658,Rural,Business,1
+Applicant_788,70,Male,Single,Graduate,Self-Employed,1615986,4031048,12,667,Semi-Urban,Education,0
+Applicant_789,25,Female,Married,Not Graduate,Business,840501,3340633,12,468,Rural,Education,0
+Applicant_790,45,Female,Single,Graduate,Salaried,1738274,1232618,240,448,Semi-Urban,Education,0
+Applicant_791,53,Female,Single,Not Graduate,Business,808580,1721179,24,341,Rural,Business,0
+Applicant_792,43,Male,Single,Graduate,Salaried,827272,145494,24,501,Urban,Home,1
+Applicant_793,25,Female,Single,Graduate,Salaried,718065,3047439,24,543,Urban,Business,0
+Applicant_794,67,Female,Single,Graduate,Salaried,489963,3278409,120,763,Urban,Education,1
+Applicant_795,45,Female,Single,Graduate,Self-Employed,1363493,4948841,60,748,Semi-Urban,Education,1
+Applicant_796,45,Male,Single,Graduate,Business,727578,3064130,12,736,Semi-Urban,Education,0
+Applicant_797,54,Male,Married,Graduate,Business,1603271,4961165,60,830,Semi-Urban,Personal,0
+Applicant_798,58,Female,Married,Not Graduate,Business,603915,4797492,60,864,Rural,Home,1
+Applicant_799,53,Male,Married,Not Graduate,Salaried,2452476,2161278,24,896,Semi-Urban,Business,1
+Applicant_800,44,Female,Married,Graduate,Self-Employed,2113690,3938832,60,572,Semi-Urban,Education,0
+Applicant_801,34,Female,Married,Graduate,Salaried,1887229,4585751,12,729,Semi-Urban,Vehicle,0
+Applicant_802,26,Female,Single,Graduate,Business,1731726,266651,12,512,Semi-Urban,Home,0
+Applicant_803,50,Female,Single,Graduate,Self-Employed,1023521,1590856,180,403,Urban,Vehicle,1
+Applicant_804,70,Female,Single,Not Graduate,Self-Employed,377345,3504520,36,491,Rural,Home,0
+Applicant_805,37,Female,Single,Graduate,Self-Employed,1830870,655502,120,679,Urban,Education,0
+Applicant_806,30,Female,Single,Not Graduate,Business,1505499,2585244,60,380,Rural,Home,1
+Applicant_807,45,Male,Married,Not Graduate,Self-Employed,1672832,1610155,120,848,Rural,Home,1
+Applicant_808,65,Male,Married,Graduate,Self-Employed,988062,4991824,120,676,Urban,Education,1
+Applicant_809,46,Male,Married,Graduate,Salaried,819724,4090114,120,453,Semi-Urban,Vehicle,1
+Applicant_810,30,Male,Married,Not Graduate,Salaried,847538,1661589,240,870,Urban,Vehicle,1
+Applicant_811,63,Male,Single,Not Graduate,Self-Employed,593151,518163,360,539,Rural,Personal,0
+Applicant_812,52,Male,Single,Graduate,Self-Employed,2193338,889812,180,673,Rural,Vehicle,1
+Applicant_813,23,Male,Single,Graduate,Salaried,858387,820008,120,503,Semi-Urban,Vehicle,0
+Applicant_814,35,Female,Married,Graduate,Salaried,2242624,4548907,360,649,Urban,Home,1
+Applicant_815,68,Female,Single,Not Graduate,Salaried,631069,3050102,360,442,Rural,Personal,1
+Applicant_816,22,Female,Married,Not Graduate,Business,2127175,3981926,180,488,Urban,Education,1
+Applicant_817,64,Female,Single,Graduate,Business,247359,1094654,12,571,Semi-Urban,Education,1
+Applicant_818,42,Male,Single,Not Graduate,Salaried,2480612,2428772,240,831,Semi-Urban,Business,0
+Applicant_819,19,Male,Married,Not Graduate,Self-Employed,2222749,3526452,60,599,Rural,Personal,1
+Applicant_820,27,Female,Single,Graduate,Salaried,1505831,3447559,180,725,Semi-Urban,Home,1
+Applicant_821,47,Female,Single,Graduate,Business,964681,398737,36,345,Rural,Business,0
+Applicant_822,67,Male,Married,Not Graduate,Self-Employed,466305,2871562,360,394,Rural,Business,1
+Applicant_823,62,Female,Single,Not Graduate,Business,1085352,1499299,120,363,Semi-Urban,Education,0
+Applicant_824,22,Female,Married,Graduate,Self-Employed,1071255,1562185,360,712,Semi-Urban,Vehicle,1
+Applicant_825,50,Female,Single,Graduate,Business,2140022,2814630,240,308,Urban,Home,0
+Applicant_826,18,Female,Single,Graduate,Self-Employed,2458598,231601,36,758,Urban,Personal,1
+Applicant_827,35,Male,Single,Graduate,Self-Employed,597230,4312986,12,708,Rural,Business,0
+Applicant_828,49,Female,Single,Graduate,Self-Employed,1833172,3418737,12,769,Urban,Home,1
+Applicant_829,64,Female,Single,Not Graduate,Self-Employed,2061397,2594544,24,805,Rural,Education,0
+Applicant_830,66,Male,Single,Not Graduate,Business,591377,1345129,120,372,Semi-Urban,Business,1
+Applicant_831,28,Male,Single,Not Graduate,Business,1860664,3549585,24,383,Semi-Urban,Business,0
+Applicant_832,38,Female,Single,Not Graduate,Self-Employed,942557,1464780,240,358,Urban,Education,1
+Applicant_833,43,Male,Married,Graduate,Self-Employed,1253078,4904078,36,320,Rural,Education,0
+Applicant_834,42,Female,Married,Graduate,Business,215757,2078217,360,757,Rural,Education,1
+Applicant_835,39,Female,Single,Graduate,Self-Employed,762933,709297,60,456,Urban,Home,1
+Applicant_836,44,Male,Single,Not Graduate,Self-Employed,501199,2614878,24,628,Rural,Home,0
+Applicant_837,66,Female,Married,Not Graduate,Self-Employed,1348391,1212936,12,872,Rural,Home,1
+Applicant_838,30,Female,Single,Not Graduate,Salaried,1106502,639306,120,875,Semi-Urban,Vehicle,0
+Applicant_839,50,Female,Single,Graduate,Self-Employed,1591746,1495819,360,502,Rural,Business,1
+Applicant_840,51,Female,Married,Not Graduate,Salaried,2458701,3960920,36,405,Rural,Home,1
+Applicant_841,58,Male,Single,Graduate,Self-Employed,2445125,2283969,180,421,Rural,Vehicle,0
+Applicant_842,52,Male,Single,Graduate,Business,926631,242803,240,617,Urban,Business,1
+Applicant_843,18,Female,Married,Graduate,Salaried,209092,1709848,240,481,Urban,Home,0
+Applicant_844,38,Male,Single,Graduate,Salaried,1098746,2962035,12,615,Urban,Education,0
+Applicant_845,65,Female,Single,Graduate,Self-Employed,837191,2503039,180,705,Rural,Personal,1
+Applicant_846,23,Female,Married,Graduate,Self-Employed,2349934,3346581,240,369,Rural,Home,0
+Applicant_847,45,Female,Single,Not Graduate,Salaried,1063435,2025516,60,459,Urban,Personal,0
+Applicant_848,34,Female,Married,Graduate,Business,2070576,4578458,360,539,Urban,Home,0
+Applicant_849,22,Female,Single,Graduate,Business,2119309,4452140,120,822,Rural,Education,1
+Applicant_850,48,Male,Single,Not Graduate,Self-Employed,387580,4377219,360,437,Rural,Personal,1
+Applicant_851,22,Female,Married,Graduate,Business,949032,4440985,60,794,Semi-Urban,Vehicle,0
+Applicant_852,55,Male,Married,Not Graduate,Business,1852992,852491,240,546,Urban,Education,1
+Applicant_853,20,Male,Single,Not Graduate,Self-Employed,727952,827150,60,842,Rural,Personal,1
+Applicant_854,70,Female,Married,Not Graduate,Business,2003948,3367568,360,823,Urban,Personal,1
+Applicant_855,40,Female,Married,Graduate,Self-Employed,344244,3077929,240,542,Urban,Education,0
+Applicant_856,54,Female,Single,Graduate,Salaried,656857,821469,120,635,Urban,Education,1
+Applicant_857,70,Female,Single,Not Graduate,Self-Employed,1292916,2371991,120,721,Semi-Urban,Education,0
+Applicant_858,54,Female,Single,Graduate,Salaried,1840100,1726099,180,493,Rural,Business,1
+Applicant_859,27,Male,Married,Graduate,Salaried,191017,2140651,60,607,Rural,Vehicle,0
+Applicant_860,27,Female,Married,Not Graduate,Business,2051621,3765526,36,805,Urban,Home,0
+Applicant_861,36,Female,Married,Not Graduate,Business,389720,824456,180,580,Rural,Personal,1
+Applicant_862,34,Male,Married,Graduate,Business,2398222,3004233,120,738,Semi-Urban,Home,1
+Applicant_863,38,Male,Single,Not Graduate,Self-Employed,1980493,943155,12,782,Urban,Education,0
+Applicant_864,31,Female,Married,Not Graduate,Business,2312162,577169,240,522,Semi-Urban,Vehicle,0
+Applicant_865,26,Male,Single,Not Graduate,Salaried,1875625,3831876,180,416,Semi-Urban,Vehicle,0
+Applicant_866,63,Female,Married,Graduate,Business,958928,1947465,24,491,Rural,Business,0
+Applicant_867,18,Male,Single,Graduate,Business,2142160,2313567,36,815,Rural,Education,1
+Applicant_868,68,Male,Single,Graduate,Self-Employed,1914872,4715770,240,829,Semi-Urban,Personal,1
+Applicant_869,62,Female,Single,Not Graduate,Self-Employed,1831722,2120569,180,606,Rural,Business,1
+Applicant_870,30,Male,Married,Graduate,Salaried,217493,1366461,120,831,Semi-Urban,Education,0
+Applicant_871,21,Male,Single,Not Graduate,Self-Employed,1330311,197733,360,421,Semi-Urban,Business,1
+Applicant_872,18,Male,Single,Graduate,Business,1775776,4079251,120,891,Urban,Home,1
+Applicant_873,66,Male,Married,Graduate,Self-Employed,2248535,344977,36,453,Semi-Urban,Education,0
+Applicant_874,57,Male,Single,Not Graduate,Salaried,811581,2774006,24,836,Semi-Urban,Personal,1
+Applicant_875,49,Male,Married,Graduate,Business,1866519,1169816,180,751,Rural,Personal,1
+Applicant_876,51,Female,Married,Not Graduate,Salaried,801747,2778338,360,468,Urban,Education,0
+Applicant_877,45,Female,Single,Graduate,Self-Employed,1461258,2356456,180,358,Rural,Business,1
+Applicant_878,48,Male,Single,Graduate,Self-Employed,608886,4021183,60,600,Urban,Vehicle,1
+Applicant_879,25,Female,Married,Not Graduate,Salaried,409171,4022369,12,852,Rural,Education,0
+Applicant_880,56,Female,Single,Not Graduate,Business,347558,4600038,120,849,Semi-Urban,Personal,0
+Applicant_881,43,Female,Married,Not Graduate,Self-Employed,1163061,3276250,180,416,Urban,Home,1
+Applicant_882,51,Male,Married,Graduate,Self-Employed,476412,2520950,180,426,Urban,Personal,1
+Applicant_883,20,Female,Married,Graduate,Business,2384490,2816952,240,704,Urban,Vehicle,0
+Applicant_884,67,Male,Single,Graduate,Self-Employed,1523679,451176,240,698,Urban,Personal,1
+Applicant_885,29,Female,Married,Not Graduate,Salaried,2421530,1121038,180,814,Rural,Vehicle,1
+Applicant_886,18,Male,Single,Not Graduate,Self-Employed,2454406,1093423,24,797,Rural,Education,1
+Applicant_887,61,Male,Single,Not Graduate,Self-Employed,1678118,1902829,12,827,Urban,Personal,1
+Applicant_888,22,Female,Single,Graduate,Business,1980831,2567626,180,697,Urban,Business,0
+Applicant_889,47,Female,Single,Graduate,Salaried,1774362,142889,36,564,Urban,Business,0
+Applicant_890,47,Male,Married,Not Graduate,Business,2248710,4333256,120,562,Rural,Personal,0
+Applicant_891,34,Female,Single,Graduate,Self-Employed,2304349,767884,60,697,Urban,Personal,1
+Applicant_892,65,Female,Married,Not Graduate,Self-Employed,1187705,4659635,240,826,Urban,Home,0
+Applicant_893,64,Female,Married,Graduate,Business,2385927,2848945,36,735,Urban,Personal,0
+Applicant_894,40,Male,Single,Graduate,Business,1026056,4465880,120,659,Rural,Home,1
+Applicant_895,32,Male,Married,Not Graduate,Business,496790,3152923,360,428,Semi-Urban,Home,0
+Applicant_896,54,Female,Married,Graduate,Salaried,2096195,4987985,240,540,Semi-Urban,Home,1
+Applicant_897,38,Female,Single,Graduate,Self-Employed,225712,2645301,24,521,Rural,Home,0
+Applicant_898,31,Female,Married,Not Graduate,Business,513964,915796,240,513,Semi-Urban,Education,1
+Applicant_899,19,Male,Married,Not Graduate,Self-Employed,2402494,3003661,12,891,Urban,Business,1
+Applicant_900,28,Male,Married,Graduate,Salaried,1844092,2449940,12,434,Urban,Home,0
+Applicant_901,68,Female,Married,Not Graduate,Salaried,516497,3187877,120,685,Rural,Business,0
+Applicant_902,56,Female,Single,Graduate,Salaried,667707,4498388,36,602,Rural,Home,1
+Applicant_903,55,Female,Married,Not Graduate,Salaried,272091,179466,60,586,Semi-Urban,Business,0
+Applicant_904,51,Female,Married,Graduate,Self-Employed,1576634,2161740,24,861,Semi-Urban,Personal,1
+Applicant_905,55,Female,Married,Graduate,Salaried,1410478,4031576,120,488,Urban,Personal,1
+Applicant_906,67,Female,Married,Not Graduate,Salaried,1073150,3357657,360,596,Rural,Business,1
+Applicant_907,51,Male,Single,Graduate,Business,2491712,1644575,24,825,Semi-Urban,Home,0
+Applicant_908,35,Female,Married,Graduate,Salaried,715827,4904761,12,688,Semi-Urban,Education,0
+Applicant_909,47,Male,Single,Not Graduate,Business,1112196,1782329,180,758,Urban,Business,1
+Applicant_910,32,Female,Married,Not Graduate,Salaried,2229736,1907084,180,560,Urban,Vehicle,0
+Applicant_911,44,Female,Single,Graduate,Salaried,1504054,1444994,60,412,Urban,Education,0
+Applicant_912,68,Male,Single,Not Graduate,Business,601743,4564057,24,335,Urban,Vehicle,0
+Applicant_913,51,Male,Single,Not Graduate,Salaried,1743482,3880405,120,378,Semi-Urban,Business,0
+Applicant_914,69,Male,Single,Graduate,Self-Employed,1810872,1596557,60,574,Rural,Home,1
+Applicant_915,55,Male,Single,Graduate,Self-Employed,1705068,3135689,240,577,Rural,Vehicle,0
+Applicant_916,50,Female,Married,Not Graduate,Salaried,1590038,4299790,240,611,Urban,Business,1
+Applicant_917,41,Male,Married,Not Graduate,Self-Employed,599924,3250890,360,828,Urban,Education,0
+Applicant_918,32,Female,Married,Not Graduate,Business,1894796,4978951,36,503,Semi-Urban,Home,0
+Applicant_919,47,Male,Single,Graduate,Salaried,2163518,79882,180,316,Urban,Vehicle,0
+Applicant_920,59,Female,Married,Graduate,Salaried,2344452,2725518,120,775,Rural,Business,1
+Applicant_921,68,Female,Single,Graduate,Business,571407,2992318,24,810,Urban,Home,1
+Applicant_922,34,Female,Single,Graduate,Business,987274,1337256,60,509,Rural,Home,0
+Applicant_923,22,Female,Married,Graduate,Business,2315896,4419202,120,798,Urban,Personal,1
+Applicant_924,46,Female,Married,Graduate,Salaried,558226,1448705,60,701,Urban,Home,0
+Applicant_925,21,Female,Single,Graduate,Business,2144078,4867530,60,728,Rural,Business,0
+Applicant_926,27,Male,Single,Not Graduate,Business,2136678,606831,60,377,Semi-Urban,Education,0
+Applicant_927,34,Female,Married,Not Graduate,Self-Employed,2106252,698567,24,867,Semi-Urban,Personal,1
+Applicant_928,27,Male,Married,Graduate,Self-Employed,2254278,4647577,120,379,Urban,Business,1
+Applicant_929,34,Male,Married,Graduate,Salaried,2198852,3438449,12,605,Urban,Business,0
+Applicant_930,37,Female,Married,Graduate,Self-Employed,969622,879347,12,357,Rural,Business,0
+Applicant_931,41,Male,Single,Not Graduate,Self-Employed,2325265,739517,24,829,Rural,Vehicle,1
+Applicant_932,22,Female,Married,Graduate,Business,319861,423519,240,507,Urban,Vehicle,0
+Applicant_933,51,Male,Married,Not Graduate,Business,1260701,3092398,24,810,Rural,Education,1
+Applicant_934,23,Female,Married,Not Graduate,Self-Employed,1458343,2080888,180,434,Semi-Urban,Business,1
+Applicant_935,70,Male,Single,Not Graduate,Self-Employed,870778,1087904,60,821,Semi-Urban,Vehicle,0
+Applicant_936,19,Female,Single,Not Graduate,Self-Employed,358157,4419246,120,880,Rural,Vehicle,0
+Applicant_937,30,Female,Single,Not Graduate,Salaried,1933897,3260557,120,382,Rural,Vehicle,0
+Applicant_938,60,Female,Single,Graduate,Salaried,791709,2917042,36,343,Rural,Education,1
+Applicant_939,60,Female,Married,Graduate,Salaried,1945018,1633452,36,782,Semi-Urban,Education,1
+Applicant_940,65,Male,Single,Not Graduate,Self-Employed,2021903,941712,360,792,Urban,Business,0
+Applicant_941,28,Female,Married,Graduate,Self-Employed,1409959,2093419,12,798,Rural,Personal,1
+Applicant_942,68,Male,Married,Not Graduate,Salaried,924854,322743,36,317,Rural,Business,0
+Applicant_943,64,Male,Married,Not Graduate,Salaried,2348169,384738,36,593,Rural,Vehicle,1
+Applicant_944,40,Male,Married,Graduate,Self-Employed,1843229,4977094,12,447,Urban,Vehicle,0
+Applicant_945,33,Female,Single,Graduate,Business,1838332,4528597,180,771,Rural,Home,1
+Applicant_946,48,Male,Single,Graduate,Salaried,437137,3337008,240,471,Rural,Business,1
+Applicant_947,28,Male,Single,Graduate,Self-Employed,1529651,247170,12,862,Semi-Urban,Vehicle,1
+Applicant_948,33,Male,Married,Graduate,Self-Employed,1284399,4424296,240,830,Rural,Vehicle,1
+Applicant_949,25,Female,Married,Not Graduate,Business,1004464,4815358,360,419,Semi-Urban,Personal,1
+Applicant_950,21,Female,Married,Graduate,Self-Employed,951279,4039174,36,365,Urban,Home,0
+Applicant_951,57,Male,Married,Graduate,Self-Employed,1247383,2624584,120,440,Rural,Business,1
+Applicant_952,21,Female,Married,Graduate,Salaried,843431,2758562,36,745,Rural,Education,0
+Applicant_953,42,Female,Single,Not Graduate,Salaried,757701,2615513,60,805,Semi-Urban,Business,0
+Applicant_954,20,Male,Married,Graduate,Business,1768404,3278939,360,488,Urban,Business,0
+Applicant_955,49,Male,Single,Not Graduate,Business,1985148,3617008,240,457,Urban,Personal,0
+Applicant_956,20,Female,Married,Graduate,Self-Employed,1298824,497095,240,545,Semi-Urban,Business,1
+Applicant_957,44,Male,Married,Graduate,Salaried,432515,3322262,60,332,Urban,Personal,0
+Applicant_958,46,Female,Single,Not Graduate,Business,1339070,2535500,60,660,Urban,Personal,0
+Applicant_959,49,Female,Single,Graduate,Business,789723,3631884,180,629,Urban,Vehicle,1
+Applicant_960,67,Female,Married,Graduate,Business,724075,2751433,24,811,Urban,Education,1
+Applicant_961,68,Female,Married,Not Graduate,Self-Employed,463126,1035979,60,370,Urban,Personal,0
+Applicant_962,36,Female,Married,Graduate,Salaried,2156230,885358,240,612,Urban,Home,1
+Applicant_963,38,Female,Married,Not Graduate,Business,952783,1529995,120,378,Urban,Home,0
+Applicant_964,22,Male,Single,Not Graduate,Salaried,2389375,1842837,240,468,Urban,Education,0
+Applicant_965,35,Male,Married,Not Graduate,Business,1799800,2021472,240,479,Rural,Personal,0
+Applicant_966,45,Female,Single,Not Graduate,Business,1106097,4448884,180,559,Semi-Urban,Education,0
+Applicant_967,59,Female,Married,Not Graduate,Salaried,2163438,4818977,24,785,Urban,Vehicle,0
+Applicant_968,39,Female,Single,Graduate,Salaried,1179647,1129229,24,304,Semi-Urban,Home,0
+Applicant_969,38,Male,Single,Graduate,Salaried,563609,1190441,60,596,Urban,Business,0
+Applicant_970,23,Female,Married,Graduate,Self-Employed,2043082,3673664,360,659,Urban,Home,1
+Applicant_971,18,Male,Single,Not Graduate,Business,1933313,4894405,36,416,Rural,Personal,1
+Applicant_972,22,Female,Married,Not Graduate,Self-Employed,2428885,1244447,240,656,Semi-Urban,Education,1
+Applicant_973,58,Female,Single,Not Graduate,Salaried,1752088,1637916,12,738,Semi-Urban,Home,1
+Applicant_974,29,Male,Married,Not Graduate,Business,1466353,2284268,36,630,Rural,Business,0
+Applicant_975,43,Male,Single,Graduate,Self-Employed,2444719,4464679,36,824,Rural,Business,0
+Applicant_976,63,Female,Married,Graduate,Business,1242279,2653087,24,487,Semi-Urban,Education,0
+Applicant_977,51,Female,Married,Not Graduate,Self-Employed,1150584,3868362,24,580,Urban,Education,0
+Applicant_978,66,Female,Single,Not Graduate,Salaried,1083923,1333596,180,810,Urban,Home,1
+Applicant_979,31,Male,Single,Graduate,Self-Employed,1841342,99892,180,765,Semi-Urban,Personal,1
+Applicant_980,43,Male,Single,Not Graduate,Business,999593,395535,24,414,Urban,Vehicle,0
+Applicant_981,62,Male,Single,Not Graduate,Business,1631508,3451944,120,535,Rural,Business,0
+Applicant_982,44,Male,Married,Not Graduate,Business,1204603,3168113,120,637,Rural,Education,0
+Applicant_983,26,Male,Single,Graduate,Business,2259368,1257935,12,821,Rural,Vehicle,1
+Applicant_984,43,Male,Married,Graduate,Salaried,1559641,833059,24,498,Semi-Urban,Vehicle,1
+Applicant_985,64,Female,Single,Not Graduate,Self-Employed,871898,2272854,60,349,Semi-Urban,Vehicle,0
+Applicant_986,39,Female,Married,Graduate,Salaried,804860,4317831,180,441,Semi-Urban,Personal,0
+Applicant_987,64,Male,Married,Not Graduate,Salaried,1196783,3342239,24,827,Urban,Education,1
+Applicant_988,47,Female,Married,Not Graduate,Salaried,1497933,965108,120,813,Semi-Urban,Business,1
+Applicant_989,60,Female,Married,Graduate,Business,2452447,4927323,24,329,Semi-Urban,Education,0
+Applicant_990,65,Male,Single,Not Graduate,Business,2106663,2434272,120,381,Rural,Home,1
+Applicant_991,34,Female,Single,Not Graduate,Business,965786,3016227,24,330,Urban,Business,0
+Applicant_992,43,Male,Married,Graduate,Self-Employed,1296850,2870377,240,632,Urban,Education,0
+Applicant_993,53,Male,Single,Not Graduate,Business,2106436,1468351,60,476,Rural,Business,0
+Applicant_994,18,Female,Single,Not Graduate,Self-Employed,743889,4967970,360,669,Urban,Home,1
+Applicant_995,25,Male,Married,Not Graduate,Business,2088897,3776713,12,846,Semi-Urban,Business,0
+Applicant_996,66,Male,Single,Graduate,Business,457834,644670,240,834,Urban,Vehicle,1
+Applicant_997,52,Male,Single,Not Graduate,Salaried,1492629,853083,60,405,Rural,Personal,1
+Applicant_998,69,Male,Single,Graduate,Salaried,1570752,230116,120,396,Urban,Home,0
+Applicant_999,32,Male,Married,Not Graduate,Salaried,716350,4258937,180,529,Rural,Business,0
+Applicant_1000,64,Male,Single,Not Graduate,Self-Employed,517530,4323468,180,526,Semi-Urban,Home,0
+Applicant_1001,39,Male,Married,Not Graduate,Self-Employed,1918667,837001,36,670,Semi-Urban,Vehicle,0
+Applicant_1002,31,Male,Single,Not Graduate,Business,1364801,4367729,60,399,Rural,Personal,1
+Applicant_1003,43,Female,Single,Graduate,Self-Employed,808758,345182,24,744,Semi-Urban,Home,0
+Applicant_1004,45,Female,Single,Graduate,Business,1912141,1278736,12,767,Semi-Urban,Vehicle,1
+Applicant_1005,40,Female,Married,Not Graduate,Self-Employed,268887,1302825,24,354,Urban,Vehicle,0
+Applicant_1006,31,Male,Married,Not Graduate,Self-Employed,1015544,2352690,24,494,Semi-Urban,Vehicle,0
+Applicant_1007,41,Male,Single,Not Graduate,Self-Employed,2419164,772153,60,819,Rural,Business,1
+Applicant_1008,19,Female,Married,Not Graduate,Salaried,2074018,3662730,360,723,Semi-Urban,Education,1
+Applicant_1009,62,Female,Single,Not Graduate,Self-Employed,466629,3496010,12,614,Urban,Home,0
+Applicant_1010,43,Female,Married,Not Graduate,Salaried,2120592,2619395,36,427,Rural,Education,0
+Applicant_1011,31,Male,Married,Not Graduate,Salaried,1814461,3382951,240,331,Semi-Urban,Vehicle,1
+Applicant_1012,68,Female,Single,Not Graduate,Self-Employed,2194601,3044324,24,392,Semi-Urban,Education,0
+Applicant_1013,24,Female,Single,Graduate,Business,1996418,361416,12,818,Semi-Urban,Vehicle,1
+Applicant_1014,20,Male,Single,Graduate,Business,938271,187980,36,557,Rural,Vehicle,1
+Applicant_1015,64,Female,Single,Graduate,Business,1926988,2551212,240,519,Urban,Personal,1
+Applicant_1016,40,Male,Married,Not Graduate,Self-Employed,330635,4974191,24,405,Rural,Personal,0
+Applicant_1017,63,Male,Married,Not Graduate,Business,882682,4470605,12,847,Rural,Education,0
+Applicant_1018,60,Male,Married,Not Graduate,Salaried,1200346,874765,240,715,Urban,Home,1
+Applicant_1019,64,Female,Single,Graduate,Business,2066522,957651,60,856,Rural,Education,1
+Applicant_1020,62,Female,Single,Not Graduate,Self-Employed,1509328,1443749,360,608,Rural,Home,1
+Applicant_1021,35,Male,Married,Graduate,Business,432773,1400417,180,665,Semi-Urban,Education,1
+Applicant_1022,55,Female,Single,Not Graduate,Salaried,1014938,1040391,180,820,Rural,Business,1
+Applicant_1023,52,Female,Married,Graduate,Self-Employed,987400,4299367,24,758,Semi-Urban,Business,1
+Applicant_1024,68,Female,Married,Graduate,Business,569821,637069,24,898,Rural,Home,1
+Applicant_1025,32,Female,Married,Graduate,Self-Employed,2490830,3997061,240,669,Semi-Urban,Personal,1
+Applicant_1026,42,Male,Married,Not Graduate,Self-Employed,2457732,3206366,12,630,Semi-Urban,Home,0
+Applicant_1027,54,Female,Married,Graduate,Self-Employed,352903,2365138,180,310,Semi-Urban,Education,0
+Applicant_1028,45,Male,Single,Not Graduate,Business,282951,4465972,24,806,Urban,Vehicle,1
+Applicant_1029,27,Male,Single,Not Graduate,Self-Employed,485745,4759822,36,718,Rural,Business,0
+Applicant_1030,56,Female,Single,Not Graduate,Business,1959892,599666,24,421,Rural,Vehicle,0
+Applicant_1031,34,Male,Married,Not Graduate,Salaried,2349330,4033027,180,534,Rural,Business,0
+Applicant_1032,56,Female,Married,Not Graduate,Business,2493535,1216747,120,630,Urban,Education,1
+Applicant_1033,39,Female,Married,Graduate,Salaried,1388402,3934817,360,842,Semi-Urban,Business,0
+Applicant_1034,43,Male,Married,Not Graduate,Business,2347045,4832969,180,647,Rural,Home,0
+Applicant_1035,61,Male,Single,Not Graduate,Self-Employed,528943,4823283,36,711,Urban,Vehicle,0
+Applicant_1036,42,Male,Single,Not Graduate,Business,693223,3185392,12,523,Urban,Vehicle,1
+Applicant_1037,34,Male,Married,Not Graduate,Self-Employed,1503921,2109417,36,452,Rural,Education,0
+Applicant_1038,30,Female,Married,Not Graduate,Salaried,1100243,4238432,120,511,Semi-Urban,Vehicle,0
+Applicant_1039,37,Female,Married,Graduate,Business,1370283,2458359,120,391,Urban,Education,1
+Applicant_1040,42,Female,Single,Graduate,Self-Employed,1762828,4860374,24,630,Rural,Personal,0
+Applicant_1041,21,Male,Single,Not Graduate,Salaried,601001,1882760,24,766,Semi-Urban,Home,1
+Applicant_1042,27,Male,Single,Graduate,Salaried,192336,2492367,180,853,Urban,Business,1
+Applicant_1043,20,Male,Married,Graduate,Business,1043907,2589065,60,527,Urban,Business,0
+Applicant_1044,58,Female,Married,Not Graduate,Salaried,1649204,4838875,360,493,Rural,Business,1
+Applicant_1045,62,Male,Single,Graduate,Self-Employed,1028182,2206719,36,829,Rural,Personal,1
+Applicant_1046,35,Female,Married,Not Graduate,Salaried,2105656,2076091,180,542,Semi-Urban,Home,0
+Applicant_1047,64,Male,Single,Graduate,Salaried,608670,1240334,60,688,Rural,Vehicle,1
+Applicant_1048,53,Female,Married,Graduate,Self-Employed,1029104,4150681,180,575,Rural,Vehicle,0
+Applicant_1049,64,Female,Single,Graduate,Salaried,469372,3781622,360,749,Semi-Urban,Home,0
+Applicant_1050,39,Male,Married,Not Graduate,Salaried,194429,766079,360,886,Rural,Home,0
+Applicant_1051,51,Male,Single,Graduate,Salaried,1312870,3137686,120,873,Semi-Urban,Business,1
+Applicant_1052,64,Female,Single,Graduate,Salaried,1412663,1004227,24,777,Semi-Urban,Vehicle,1
+Applicant_1053,25,Female,Single,Not Graduate,Self-Employed,1054506,2963461,24,779,Semi-Urban,Home,1
+Applicant_1054,57,Male,Single,Not Graduate,Salaried,1023810,4493769,360,587,Rural,Vehicle,0
+Applicant_1055,66,Male,Single,Graduate,Self-Employed,217310,2371741,180,839,Semi-Urban,Home,1
+Applicant_1056,61,Female,Single,Not Graduate,Salaried,379899,2685466,360,629,Rural,Education,1
+Applicant_1057,36,Male,Married,Graduate,Salaried,608472,4122476,24,769,Semi-Urban,Business,0
+Applicant_1058,59,Female,Married,Graduate,Salaried,387500,4539929,12,833,Rural,Home,1
+Applicant_1059,58,Female,Married,Not Graduate,Salaried,279862,4071340,180,766,Semi-Urban,Personal,0
+Applicant_1060,54,Male,Single,Not Graduate,Self-Employed,1200498,4877976,120,719,Urban,Home,0
+Applicant_1061,23,Male,Single,Not Graduate,Self-Employed,1542148,3448499,240,421,Urban,Education,0
+Applicant_1062,69,Male,Married,Graduate,Self-Employed,547968,108031,180,607,Urban,Personal,1
+Applicant_1063,43,Male,Single,Not Graduate,Business,971841,1968135,180,633,Semi-Urban,Personal,1
+Applicant_1064,51,Male,Single,Graduate,Salaried,1271014,2501550,24,719,Rural,Home,0
+Applicant_1065,62,Female,Single,Not Graduate,Salaried,421482,2131552,120,625,Semi-Urban,Education,0
+Applicant_1066,23,Female,Single,Graduate,Self-Employed,965372,4586672,180,872,Semi-Urban,Personal,1
+Applicant_1067,54,Male,Single,Not Graduate,Business,2241439,2234847,24,549,Semi-Urban,Business,1
+Applicant_1068,50,Male,Married,Graduate,Salaried,892222,1228642,360,394,Semi-Urban,Business,1
+Applicant_1069,70,Male,Married,Not Graduate,Self-Employed,2040966,2691532,36,595,Rural,Vehicle,0
+Applicant_1070,39,Female,Married,Graduate,Salaried,1435950,4161932,120,483,Semi-Urban,Vehicle,0
+Applicant_1071,38,Male,Married,Not Graduate,Salaried,1980266,1680969,60,559,Urban,Education,0
+Applicant_1072,23,Male,Married,Not Graduate,Self-Employed,517766,1784441,12,485,Urban,Personal,0
+Applicant_1073,23,Female,Single,Graduate,Self-Employed,1730531,1302876,60,708,Urban,Business,0
+Applicant_1074,65,Female,Single,Not Graduate,Salaried,261948,4535003,240,368,Semi-Urban,Business,0
+Applicant_1075,21,Male,Single,Graduate,Salaried,1828655,2743374,360,307,Rural,Education,1
+Applicant_1076,47,Male,Single,Graduate,Self-Employed,1795270,3010841,120,564,Rural,Personal,1
+Applicant_1077,28,Male,Married,Not Graduate,Salaried,1269100,2642859,180,783,Rural,Education,0
+Applicant_1078,47,Female,Married,Graduate,Salaried,2431556,1968715,24,670,Semi-Urban,Home,1
+Applicant_1079,48,Male,Married,Not Graduate,Self-Employed,2387312,541513,240,382,Rural,Business,0
+Applicant_1080,41,Male,Single,Not Graduate,Salaried,1375412,2227890,120,510,Urban,Education,0
+Applicant_1081,26,Male,Married,Graduate,Salaried,1911499,4580044,12,612,Rural,Education,1
+Applicant_1082,20,Female,Single,Not Graduate,Business,660891,4374917,120,636,Semi-Urban,Home,1
+Applicant_1083,68,Female,Married,Graduate,Self-Employed,1396018,4317905,240,789,Semi-Urban,Vehicle,1
+Applicant_1084,48,Male,Married,Graduate,Business,748933,3225601,24,702,Rural,Business,0
+Applicant_1085,57,Male,Single,Not Graduate,Business,564903,1790584,60,490,Semi-Urban,Education,0
+Applicant_1086,54,Female,Single,Not Graduate,Business,961608,3267196,36,634,Rural,Business,0
+Applicant_1087,53,Female,Married,Graduate,Salaried,1314077,3916217,60,821,Rural,Vehicle,1
+Applicant_1088,41,Female,Married,Graduate,Salaried,1346026,187405,24,386,Urban,Education,0
+Applicant_1089,48,Female,Single,Not Graduate,Business,1948407,171173,240,878,Semi-Urban,Home,1
+Applicant_1090,23,Female,Married,Not Graduate,Business,1507676,96638,24,361,Urban,Business,1
+Applicant_1091,19,Female,Married,Not Graduate,Business,1111398,1212496,360,686,Semi-Urban,Home,1
+Applicant_1092,37,Female,Single,Not Graduate,Salaried,2256664,2557413,12,445,Rural,Vehicle,0
+Applicant_1093,45,Female,Married,Graduate,Business,1720710,3891829,120,452,Semi-Urban,Vehicle,0
+Applicant_1094,28,Female,Single,Not Graduate,Business,1769573,4201538,360,648,Rural,Business,0
+Applicant_1095,21,Male,Married,Graduate,Self-Employed,2446898,2155039,120,477,Semi-Urban,Vehicle,1
+Applicant_1096,32,Male,Single,Graduate,Self-Employed,1747043,2114798,60,786,Urban,Personal,0
+Applicant_1097,23,Male,Married,Not Graduate,Salaried,280025,2900418,240,546,Urban,Business,0
+Applicant_1098,66,Female,Single,Graduate,Self-Employed,1379728,3169810,36,553,Rural,Personal,1
+Applicant_1099,47,Male,Married,Not Graduate,Self-Employed,1723992,871929,36,799,Urban,Vehicle,0
+Applicant_1100,55,Female,Single,Graduate,Self-Employed,2461636,4960673,12,840,Rural,Business,0
+Applicant_1101,68,Female,Married,Not Graduate,Salaried,2139484,3822217,24,651,Rural,Personal,1
+Applicant_1102,19,Male,Married,Graduate,Self-Employed,370043,2077842,12,811,Rural,Vehicle,1
+Applicant_1103,32,Female,Married,Graduate,Salaried,2185789,784459,120,312,Semi-Urban,Education,0
+Applicant_1104,28,Male,Married,Not Graduate,Business,947128,2437842,180,858,Rural,Education,1
+Applicant_1105,25,Male,Married,Not Graduate,Self-Employed,495104,2356648,180,450,Urban,Home,0
+Applicant_1106,43,Male,Married,Graduate,Salaried,614368,2839850,180,349,Semi-Urban,Education,1
+Applicant_1107,68,Female,Married,Graduate,Self-Employed,2100773,1526075,24,514,Urban,Personal,1
+Applicant_1108,62,Male,Married,Not Graduate,Business,2063145,2753934,12,671,Rural,Education,0
+Applicant_1109,61,Female,Married,Graduate,Salaried,1347498,3667114,360,412,Rural,Business,0
+Applicant_1110,22,Male,Single,Not Graduate,Salaried,696576,358710,240,551,Urban,Business,0
+Applicant_1111,23,Male,Single,Graduate,Salaried,1668204,4591912,60,640,Semi-Urban,Business,0
+Applicant_1112,43,Male,Married,Not Graduate,Business,1534596,3953869,120,352,Urban,Education,0
+Applicant_1113,21,Female,Single,Graduate,Business,1313009,4326295,180,429,Rural,Education,1
+Applicant_1114,36,Female,Married,Not Graduate,Business,2350856,2501976,240,492,Semi-Urban,Home,0
+Applicant_1115,37,Female,Married,Not Graduate,Salaried,711149,3247860,36,890,Rural,Vehicle,0
+Applicant_1116,50,Male,Single,Graduate,Business,418366,2402221,360,356,Rural,Home,1
+Applicant_1117,37,Male,Married,Not Graduate,Self-Employed,504058,4730018,12,396,Urban,Personal,0
+Applicant_1118,66,Female,Married,Graduate,Business,1292464,2830596,120,497,Rural,Business,0
+Applicant_1119,29,Female,Single,Not Graduate,Salaried,1045718,4090015,120,446,Urban,Education,0
+Applicant_1120,64,Female,Single,Not Graduate,Self-Employed,393596,4920807,36,874,Semi-Urban,Vehicle,0
+Applicant_1121,18,Female,Married,Not Graduate,Business,248515,3287355,360,876,Rural,Vehicle,0
+Applicant_1122,43,Female,Single,Graduate,Self-Employed,596740,172772,36,594,Rural,Education,1
+Applicant_1123,31,Female,Single,Not Graduate,Self-Employed,1393013,4127411,36,311,Semi-Urban,Home,0
+Applicant_1124,55,Male,Married,Graduate,Salaried,2073884,1027469,180,632,Urban,Vehicle,1
+Applicant_1125,54,Female,Single,Not Graduate,Self-Employed,1121208,1357589,360,519,Rural,Home,0
+Applicant_1126,28,Male,Single,Graduate,Self-Employed,368929,4046228,180,697,Semi-Urban,Education,1
+Applicant_1127,53,Male,Married,Graduate,Salaried,2240035,1515741,12,641,Rural,Home,1
+Applicant_1128,30,Female,Single,Graduate,Salaried,1844005,756412,36,811,Urban,Business,0
+Applicant_1129,60,Female,Single,Not Graduate,Salaried,2233780,2851329,60,471,Urban,Education,0
+Applicant_1130,20,Male,Married,Graduate,Self-Employed,1593110,341799,120,767,Urban,Education,1
+Applicant_1131,50,Female,Married,Not Graduate,Self-Employed,1587576,238874,360,465,Urban,Vehicle,0
+Applicant_1132,23,Female,Married,Graduate,Self-Employed,2081209,2358436,36,469,Semi-Urban,Vehicle,1
+Applicant_1133,67,Male,Single,Graduate,Salaried,202995,523818,360,863,Rural,Vehicle,1
+Applicant_1134,27,Male,Married,Graduate,Business,1058752,4179014,120,811,Semi-Urban,Business,1
+Applicant_1135,22,Male,Married,Graduate,Self-Employed,1833005,3085865,24,488,Urban,Business,1
+Applicant_1136,40,Female,Single,Not Graduate,Business,2229079,3933424,240,419,Urban,Personal,0
+Applicant_1137,27,Male,Married,Graduate,Salaried,1892355,4487022,24,404,Urban,Education,0
+Applicant_1138,61,Female,Married,Graduate,Self-Employed,621168,767167,36,340,Urban,Vehicle,0
+Applicant_1139,19,Male,Married,Not Graduate,Business,869197,2694526,120,620,Rural,Education,1
+Applicant_1140,30,Male,Married,Graduate,Self-Employed,1932813,3281365,240,634,Urban,Home,1
+Applicant_1141,57,Male,Single,Graduate,Self-Employed,679471,3878295,24,459,Rural,Business,0
+Applicant_1142,19,Female,Married,Graduate,Self-Employed,2060695,4613782,36,563,Urban,Personal,0
+Applicant_1143,37,Female,Married,Graduate,Business,935027,1774833,120,829,Rural,Home,1
+Applicant_1144,18,Male,Single,Not Graduate,Salaried,1265852,637371,36,776,Rural,Education,0
+Applicant_1145,54,Male,Married,Not Graduate,Self-Employed,1787387,3290756,180,651,Urban,Business,1
+Applicant_1146,26,Male,Single,Graduate,Salaried,669858,1963514,120,844,Semi-Urban,Vehicle,1
+Applicant_1147,34,Female,Single,Not Graduate,Salaried,190514,712643,24,509,Semi-Urban,Home,0
+Applicant_1148,26,Male,Single,Not Graduate,Business,2324608,3814040,36,795,Semi-Urban,Business,1
+Applicant_1149,28,Female,Married,Graduate,Business,2284385,3710880,360,681,Semi-Urban,Education,0
+Applicant_1150,32,Male,Single,Not Graduate,Salaried,1491822,257627,24,780,Semi-Urban,Education,1
+Applicant_1151,41,Male,Single,Graduate,Self-Employed,1076977,3696277,36,304,Urban,Home,0
+Applicant_1152,55,Male,Single,Not Graduate,Business,808373,1642210,360,333,Urban,Home,1
+Applicant_1153,52,Male,Married,Not Graduate,Self-Employed,813389,2968634,360,444,Urban,Home,0
+Applicant_1154,47,Male,Married,Not Graduate,Self-Employed,1337260,3934485,12,650,Urban,Personal,0
+Applicant_1155,48,Male,Married,Graduate,Self-Employed,1555520,2041226,360,882,Urban,Vehicle,1
+Applicant_1156,66,Female,Married,Not Graduate,Salaried,2218170,1480360,24,764,Urban,Business,1
+Applicant_1157,22,Male,Married,Graduate,Self-Employed,2143853,879119,24,647,Rural,Education,0
+Applicant_1158,61,Female,Married,Graduate,Salaried,1167886,1947871,60,424,Rural,Education,0
+Applicant_1159,67,Male,Married,Not Graduate,Salaried,307602,4235011,240,570,Urban,Vehicle,0
+Applicant_1160,31,Male,Single,Graduate,Self-Employed,2141328,2540959,180,656,Urban,Home,1
+Applicant_1161,70,Female,Single,Not Graduate,Self-Employed,1530093,1104853,24,826,Rural,Home,1
+Applicant_1162,28,Male,Single,Graduate,Self-Employed,373691,3436243,120,797,Rural,Education,1
+Applicant_1163,26,Female,Single,Graduate,Self-Employed,2474160,1819819,240,452,Urban,Vehicle,0
+Applicant_1164,51,Female,Married,Not Graduate,Salaried,461383,336885,360,352,Rural,Education,0
+Applicant_1165,29,Male,Single,Not Graduate,Self-Employed,1370064,4626168,36,448,Semi-Urban,Home,0
+Applicant_1166,52,Female,Single,Not Graduate,Self-Employed,728694,3495083,12,802,Semi-Urban,Business,1
+Applicant_1167,52,Female,Single,Not Graduate,Salaried,1741023,1585410,120,749,Semi-Urban,Home,1
+Applicant_1168,18,Male,Single,Graduate,Business,2183146,399760,240,518,Rural,Business,0
+Applicant_1169,57,Female,Married,Graduate,Business,659969,1789549,120,576,Urban,Personal,0
+Applicant_1170,39,Male,Married,Graduate,Salaried,2486249,1286664,120,751,Urban,Vehicle,0
+Applicant_1171,46,Male,Married,Not Graduate,Business,862346,4463905,120,727,Urban,Personal,1
+Applicant_1172,25,Male,Single,Graduate,Salaried,1184411,2880434,240,382,Rural,Home,1
+Applicant_1173,28,Male,Married,Not Graduate,Self-Employed,981123,346177,12,517,Rural,Vehicle,0
+Applicant_1174,58,Female,Single,Graduate,Self-Employed,380919,3456433,360,826,Semi-Urban,Home,0
+Applicant_1175,54,Male,Married,Not Graduate,Business,379542,3650937,60,703,Rural,Vehicle,0
+Applicant_1176,31,Male,Married,Graduate,Self-Employed,1900342,62938,180,589,Semi-Urban,Vehicle,0
+Applicant_1177,47,Female,Married,Graduate,Business,1999833,1229418,360,719,Semi-Urban,Home,1
+Applicant_1178,52,Male,Married,Not Graduate,Business,2130500,1044199,24,638,Urban,Home,0
+Applicant_1179,38,Male,Married,Graduate,Self-Employed,1073061,1969398,240,718,Rural,Vehicle,0
+Applicant_1180,54,Female,Single,Not Graduate,Self-Employed,1403045,3664962,120,506,Urban,Vehicle,1
+Applicant_1181,22,Female,Married,Graduate,Business,827601,3295100,360,564,Urban,Home,1
+Applicant_1182,36,Female,Single,Graduate,Self-Employed,2116983,3472578,24,335,Rural,Home,0
+Applicant_1183,31,Female,Single,Not Graduate,Salaried,1584568,1235622,240,672,Rural,Education,1
+Applicant_1184,43,Female,Single,Not Graduate,Self-Employed,940956,4242907,24,787,Semi-Urban,Education,0
+Applicant_1185,21,Female,Single,Graduate,Self-Employed,343543,595501,120,558,Semi-Urban,Education,1
+Applicant_1186,42,Female,Single,Graduate,Salaried,551557,3936101,60,830,Semi-Urban,Personal,1
+Applicant_1187,62,Male,Married,Graduate,Self-Employed,679964,3992571,240,322,Semi-Urban,Vehicle,1
+Applicant_1188,59,Female,Married,Graduate,Self-Employed,2331365,2062236,24,403,Urban,Business,0
+Applicant_1189,42,Female,Married,Graduate,Business,979458,1561602,36,540,Urban,Personal,0
+Applicant_1190,35,Female,Married,Graduate,Self-Employed,185435,2396118,24,552,Rural,Vehicle,0
+Applicant_1191,57,Male,Single,Not Graduate,Self-Employed,319565,4689596,180,441,Semi-Urban,Business,0
+Applicant_1192,25,Male,Married,Not Graduate,Salaried,1100267,3515495,120,750,Semi-Urban,Education,0
+Applicant_1193,56,Female,Married,Not Graduate,Business,2308650,1128290,12,606,Semi-Urban,Business,0
+Applicant_1194,57,Female,Single,Graduate,Business,1067977,739746,24,799,Urban,Home,1
+Applicant_1195,31,Female,Single,Graduate,Business,740113,3567155,60,307,Rural,Home,0
+Applicant_1196,49,Male,Married,Graduate,Self-Employed,1507654,4561496,36,368,Urban,Vehicle,0
+Applicant_1197,68,Male,Married,Not Graduate,Business,1922115,405439,36,874,Rural,Personal,1
+Applicant_1198,55,Female,Single,Not Graduate,Salaried,2319934,4256330,12,367,Rural,Education,0
+Applicant_1199,50,Male,Married,Graduate,Business,627628,1731063,360,707,Urban,Vehicle,0
+Applicant_1200,40,Female,Married,Graduate,Salaried,1289137,3030858,180,817,Urban,Education,1
+Applicant_1201,32,Male,Married,Not Graduate,Business,644535,338988,12,418,Rural,Home,0
+Applicant_1202,50,Male,Married,Not Graduate,Business,1720808,4136679,180,330,Urban,Personal,0
+Applicant_1203,42,Female,Single,Not Graduate,Salaried,1528894,2499711,24,817,Urban,Personal,0
+Applicant_1204,34,Female,Single,Graduate,Business,2137686,4299012,120,782,Rural,Home,1
+Applicant_1205,50,Female,Single,Graduate,Business,236572,2604293,60,506,Rural,Business,0
+Applicant_1206,64,Female,Married,Graduate,Business,2076424,1674438,36,878,Semi-Urban,Personal,1
+Applicant_1207,19,Male,Married,Not Graduate,Self-Employed,2313221,2559180,12,686,Urban,Business,1
+Applicant_1208,31,Male,Married,Not Graduate,Salaried,917550,3906397,60,711,Rural,Education,0
+Applicant_1209,70,Male,Married,Graduate,Business,992802,2057708,180,669,Urban,Personal,0
+Applicant_1210,57,Female,Married,Graduate,Salaried,1978954,1353027,120,652,Urban,Home,0
+Applicant_1211,57,Male,Single,Not Graduate,Salaried,2140350,489844,36,635,Rural,Business,1
+Applicant_1212,68,Female,Married,Graduate,Salaried,962533,337249,36,588,Semi-Urban,Education,0
+Applicant_1213,56,Male,Married,Not Graduate,Business,1109090,4575605,180,439,Rural,Education,0
+Applicant_1214,68,Female,Single,Not Graduate,Business,567902,1447955,120,599,Rural,Personal,0
+Applicant_1215,23,Female,Married,Graduate,Salaried,2151402,820802,36,312,Urban,Personal,1
+Applicant_1216,23,Male,Single,Not Graduate,Self-Employed,2080302,4508795,120,727,Semi-Urban,Vehicle,0
+Applicant_1217,20,Female,Single,Graduate,Salaried,1832332,2897534,36,699,Rural,Vehicle,1
+Applicant_1218,24,Female,Single,Not Graduate,Self-Employed,864659,4029810,24,408,Urban,Personal,0
+Applicant_1219,68,Male,Single,Not Graduate,Salaried,619717,4392486,180,784,Rural,Vehicle,1
+Applicant_1220,25,Female,Single,Graduate,Salaried,892494,3069579,120,655,Urban,Home,1
+Applicant_1221,59,Female,Married,Not Graduate,Salaried,1370897,757161,60,448,Rural,Home,1
+Applicant_1222,69,Female,Single,Graduate,Business,2421105,4700291,360,606,Semi-Urban,Vehicle,1
+Applicant_1223,32,Male,Single,Graduate,Self-Employed,1500307,4369230,24,832,Rural,Personal,1
+Applicant_1224,64,Male,Married,Not Graduate,Self-Employed,1073441,131147,240,359,Urban,Home,1
+Applicant_1225,46,Female,Married,Graduate,Salaried,661127,1642063,60,734,Rural,Education,1
+Applicant_1226,50,Male,Single,Graduate,Business,1105337,4083743,180,320,Semi-Urban,Personal,0
+Applicant_1227,69,Female,Married,Graduate,Business,1739366,2267939,36,681,Semi-Urban,Business,1
+Applicant_1228,47,Female,Married,Graduate,Self-Employed,1275589,4856085,240,544,Semi-Urban,Business,0
+Applicant_1229,56,Female,Single,Graduate,Business,821629,538633,60,372,Semi-Urban,Personal,1
+Applicant_1230,44,Female,Single,Graduate,Self-Employed,1094217,2946355,24,748,Urban,Vehicle,1
+Applicant_1231,53,Female,Married,Not Graduate,Self-Employed,1375402,3321335,240,375,Rural,Home,0
+Applicant_1232,46,Male,Single,Graduate,Self-Employed,811872,3082954,240,889,Semi-Urban,Home,0
+Applicant_1233,55,Female,Single,Not Graduate,Business,258113,217071,120,689,Rural,Personal,1
+Applicant_1234,50,Male,Married,Not Graduate,Self-Employed,2101792,1825823,12,876,Urban,Education,1
+Applicant_1235,54,Male,Single,Graduate,Self-Employed,347809,4700188,60,641,Rural,Vehicle,1
+Applicant_1236,44,Female,Single,Not Graduate,Salaried,1739764,2715880,12,589,Rural,Education,0
+Applicant_1237,50,Female,Single,Not Graduate,Self-Employed,1719219,4800247,180,867,Semi-Urban,Personal,0
+Applicant_1238,21,Male,Single,Graduate,Self-Employed,466268,4811631,60,630,Semi-Urban,Personal,0
+Applicant_1239,39,Male,Single,Graduate,Salaried,575412,2464551,60,558,Urban,Education,0
+Applicant_1240,19,Male,Married,Graduate,Salaried,276651,122219,120,725,Rural,Business,0
+Applicant_1241,27,Female,Married,Not Graduate,Business,1475125,2857501,36,305,Urban,Personal,1
+Applicant_1242,22,Male,Single,Not Graduate,Self-Employed,265395,1896252,24,305,Urban,Vehicle,1
+Applicant_1243,27,Female,Married,Graduate,Business,2049085,3814610,24,490,Urban,Education,0
+Applicant_1244,50,Female,Single,Graduate,Business,545837,2842063,24,447,Semi-Urban,Business,0
+Applicant_1245,55,Female,Single,Not Graduate,Salaried,1313859,4962894,360,704,Semi-Urban,Education,1
+Applicant_1246,30,Male,Single,Not Graduate,Business,1273060,416042,180,557,Rural,Business,1
+Applicant_1247,48,Female,Single,Not Graduate,Self-Employed,368726,2314381,240,778,Rural,Business,1
+Applicant_1248,64,Female,Single,Not Graduate,Salaried,1668332,1387900,36,389,Rural,Vehicle,1
+Applicant_1249,53,Female,Married,Graduate,Self-Employed,394223,915048,12,309,Semi-Urban,Personal,0
+Applicant_1250,62,Female,Married,Not Graduate,Self-Employed,1345975,1326137,24,386,Semi-Urban,Business,0
+Applicant_1251,41,Female,Single,Not Graduate,Salaried,2119893,2709245,360,450,Urban,Personal,0
+Applicant_1252,69,Male,Married,Not Graduate,Self-Employed,2175457,2553821,12,329,Semi-Urban,Vehicle,1
+Applicant_1253,32,Female,Single,Not Graduate,Salaried,1193071,4922367,36,427,Urban,Personal,0
+Applicant_1254,46,Female,Married,Graduate,Self-Employed,1409221,1288669,180,377,Urban,Home,1
+Applicant_1255,25,Male,Single,Graduate,Salaried,878093,2241951,36,720,Semi-Urban,Business,0
+Applicant_1256,22,Female,Married,Not Graduate,Business,1866090,4866977,120,354,Urban,Vehicle,0
+Applicant_1257,46,Male,Single,Not Graduate,Self-Employed,803538,974914,240,779,Urban,Education,1
+Applicant_1258,64,Female,Single,Graduate,Salaried,467906,655750,24,604,Rural,Vehicle,1
+Applicant_1259,21,Male,Married,Graduate,Self-Employed,1918268,229340,180,845,Urban,Business,0
+Applicant_1260,29,Male,Married,Not Graduate,Self-Employed,1364592,4286343,120,404,Semi-Urban,Vehicle,0
+Applicant_1261,62,Female,Single,Not Graduate,Self-Employed,2325977,2904414,24,471,Semi-Urban,Education,0
+Applicant_1262,19,Female,Married,Graduate,Salaried,2291029,1146376,36,798,Urban,Home,1
+Applicant_1263,44,Female,Single,Graduate,Business,2406217,2450057,36,321,Rural,Business,0
+Applicant_1264,48,Male,Married,Graduate,Business,812731,4863218,360,586,Semi-Urban,Business,1
+Applicant_1265,68,Male,Married,Graduate,Business,541756,2846175,60,690,Semi-Urban,Vehicle,0
+Applicant_1266,68,Male,Single,Graduate,Salaried,2394826,3105068,60,448,Rural,Personal,0
+Applicant_1267,53,Female,Married,Graduate,Business,2201363,291324,36,571,Urban,Personal,0
+Applicant_1268,53,Male,Married,Not Graduate,Salaried,697257,4753966,36,598,Semi-Urban,Education,0
+Applicant_1269,43,Male,Single,Graduate,Self-Employed,576474,4672887,12,471,Urban,Home,0
+Applicant_1270,60,Female,Married,Graduate,Self-Employed,1480457,3709248,360,346,Urban,Home,0
+Applicant_1271,44,Male,Single,Graduate,Business,211629,3517766,240,506,Urban,Vehicle,0
+Applicant_1272,22,Male,Single,Graduate,Salaried,1135083,283229,12,752,Urban,Vehicle,1
+Applicant_1273,37,Female,Single,Not Graduate,Self-Employed,1382606,887876,240,694,Semi-Urban,Personal,0
+Applicant_1274,28,Male,Single,Not Graduate,Salaried,1661257,3098925,120,600,Rural,Home,1
+Applicant_1275,27,Female,Single,Graduate,Salaried,2231933,1138894,60,475,Semi-Urban,Home,0
+Applicant_1276,57,Female,Married,Not Graduate,Self-Employed,1698367,2839530,60,409,Rural,Home,1
+Applicant_1277,55,Female,Single,Not Graduate,Salaried,2199712,174078,360,501,Urban,Education,1
+Applicant_1278,23,Female,Single,Not Graduate,Self-Employed,442199,89759,36,467,Rural,Education,1
+Applicant_1279,25,Female,Married,Not Graduate,Self-Employed,1317273,4623483,36,385,Urban,Vehicle,1
+Applicant_1280,40,Male,Married,Not Graduate,Self-Employed,2093207,3000161,120,350,Semi-Urban,Personal,0
+Applicant_1281,64,Male,Married,Not Graduate,Salaried,1384966,4611679,180,411,Semi-Urban,Business,1
+Applicant_1282,43,Female,Single,Graduate,Self-Employed,213734,1082203,180,762,Rural,Personal,1
+Applicant_1283,63,Female,Single,Graduate,Salaried,393299,941111,360,741,Urban,Education,1
+Applicant_1284,60,Male,Single,Graduate,Self-Employed,322728,2432778,180,570,Urban,Education,1
+Applicant_1285,29,Female,Married,Graduate,Self-Employed,851253,4724837,60,876,Rural,Vehicle,1
+Applicant_1286,43,Female,Single,Graduate,Business,1733185,3067721,12,643,Urban,Business,1
+Applicant_1287,30,Female,Married,Not Graduate,Business,1186152,4959358,180,482,Urban,Home,1
+Applicant_1288,57,Male,Single,Graduate,Business,873812,4635941,24,802,Urban,Business,1
+Applicant_1289,35,Male,Married,Graduate,Salaried,1897202,4493131,360,309,Semi-Urban,Business,1
+Applicant_1290,42,Female,Single,Not Graduate,Salaried,1611907,295256,120,793,Semi-Urban,Business,1
+Applicant_1291,50,Female,Single,Not Graduate,Self-Employed,1769804,2168670,180,533,Semi-Urban,Vehicle,0
+Applicant_1292,64,Male,Single,Graduate,Self-Employed,832168,460275,24,597,Urban,Education,1
+Applicant_1293,57,Male,Married,Not Graduate,Self-Employed,1001247,1879210,180,543,Semi-Urban,Home,0
+Applicant_1294,60,Female,Married,Not Graduate,Self-Employed,2326449,644091,12,808,Urban,Business,0
+Applicant_1295,29,Female,Single,Not Graduate,Salaried,2337259,121524,12,650,Urban,Home,1
+Applicant_1296,61,Male,Single,Not Graduate,Self-Employed,472552,1617431,180,566,Rural,Business,0
+Applicant_1297,53,Male,Single,Graduate,Self-Employed,2210290,926004,360,500,Urban,Education,1
+Applicant_1298,65,Male,Married,Not Graduate,Business,1375055,2024760,360,538,Semi-Urban,Home,0
+Applicant_1299,21,Female,Single,Graduate,Self-Employed,1388957,4835613,24,633,Semi-Urban,Personal,0
+Applicant_1300,22,Male,Single,Graduate,Self-Employed,2217998,2882761,120,714,Urban,Education,1
+Applicant_1301,54,Female,Single,Not Graduate,Self-Employed,1321766,2142195,24,783,Semi-Urban,Home,1
+Applicant_1302,25,Male,Single,Not Graduate,Salaried,956644,1810828,120,736,Urban,Business,1
+Applicant_1303,59,Male,Married,Not Graduate,Business,2245167,1220407,180,545,Rural,Business,1
+Applicant_1304,66,Male,Married,Graduate,Self-Employed,704658,818976,120,307,Urban,Education,0
+Applicant_1305,45,Male,Single,Not Graduate,Self-Employed,1604932,4681004,36,451,Urban,Education,0
+Applicant_1306,48,Female,Single,Not Graduate,Business,966918,1293517,60,691,Rural,Business,0
+Applicant_1307,26,Female,Married,Not Graduate,Self-Employed,2038770,1274858,240,510,Semi-Urban,Home,0
+Applicant_1308,68,Male,Married,Not Graduate,Salaried,183196,1942608,60,666,Rural,Personal,0
+Applicant_1309,46,Female,Single,Not Graduate,Self-Employed,1729648,4584945,12,869,Rural,Vehicle,1
+Applicant_1310,31,Male,Married,Graduate,Salaried,2115573,682899,36,385,Urban,Education,1
+Applicant_1311,57,Male,Married,Not Graduate,Salaried,2091357,3333287,60,354,Urban,Business,0
+Applicant_1312,58,Male,Single,Not Graduate,Self-Employed,1650017,4042852,180,745,Rural,Home,0
+Applicant_1313,39,Male,Married,Not Graduate,Business,2195470,2733552,120,603,Semi-Urban,Education,0
+Applicant_1314,28,Female,Married,Graduate,Salaried,1038811,998614,120,431,Rural,Home,1
+Applicant_1315,40,Male,Single,Not Graduate,Business,1344650,3434768,24,720,Semi-Urban,Education,1
+Applicant_1316,18,Male,Single,Graduate,Self-Employed,1847108,2904891,24,684,Rural,Business,0
+Applicant_1317,63,Female,Married,Graduate,Salaried,1961336,3187358,360,497,Rural,Home,1
+Applicant_1318,54,Male,Single,Not Graduate,Self-Employed,804588,4592709,120,346,Semi-Urban,Business,0
+Applicant_1319,38,Male,Married,Not Graduate,Business,2334327,4435500,360,502,Rural,Home,0
+Applicant_1320,43,Male,Single,Not Graduate,Self-Employed,1330127,3941386,180,560,Urban,Education,0
+Applicant_1321,63,Female,Married,Graduate,Self-Employed,985408,1812204,120,323,Rural,Vehicle,0
+Applicant_1322,53,Male,Single,Graduate,Salaried,2394904,4834912,24,639,Urban,Vehicle,0
+Applicant_1323,40,Female,Married,Graduate,Self-Employed,473257,2109636,60,711,Semi-Urban,Personal,0
+Applicant_1324,18,Male,Married,Graduate,Self-Employed,1999456,3430795,360,560,Semi-Urban,Personal,0
+Applicant_1325,68,Male,Married,Graduate,Self-Employed,1768265,3592140,360,585,Urban,Business,1
+Applicant_1326,57,Female,Single,Graduate,Salaried,2158964,4581536,12,812,Rural,Home,1
+Applicant_1327,32,Male,Single,Not Graduate,Business,1444008,3986906,24,385,Urban,Personal,0
+Applicant_1328,38,Male,Married,Not Graduate,Business,2442638,2328569,180,729,Urban,Education,1
+Applicant_1329,64,Female,Married,Graduate,Self-Employed,1562212,4162452,360,880,Semi-Urban,Vehicle,1
+Applicant_1330,26,Female,Single,Not Graduate,Salaried,1439112,393275,60,330,Urban,Home,0
+Applicant_1331,70,Female,Single,Not Graduate,Self-Employed,1305269,1120639,60,739,Rural,Vehicle,1
+Applicant_1332,26,Female,Single,Graduate,Business,2042870,3660680,60,648,Urban,Home,0
+Applicant_1333,27,Female,Single,Graduate,Salaried,2413414,4216932,36,711,Semi-Urban,Personal,0
+Applicant_1334,69,Male,Single,Not Graduate,Business,1823063,1275619,36,827,Rural,Personal,0
+Applicant_1335,70,Female,Single,Graduate,Business,2120374,4378974,240,609,Semi-Urban,Business,1
+Applicant_1336,43,Male,Married,Graduate,Salaried,184331,2157716,60,695,Urban,Home,0
+Applicant_1337,58,Male,Single,Not Graduate,Salaried,1745976,2913564,360,637,Urban,Education,1
+Applicant_1338,52,Male,Married,Graduate,Self-Employed,392854,4996098,180,736,Semi-Urban,Personal,1
+Applicant_1339,69,Female,Single,Not Graduate,Self-Employed,730049,3712667,120,664,Semi-Urban,Business,0
+Applicant_1340,42,Female,Single,Not Graduate,Business,969694,2459021,180,412,Rural,Personal,0
+Applicant_1341,43,Male,Married,Not Graduate,Salaried,1733416,3806150,36,475,Semi-Urban,Vehicle,0
+Applicant_1342,28,Female,Married,Not Graduate,Salaried,960080,2253092,24,448,Semi-Urban,Personal,0
+Applicant_1343,55,Female,Single,Not Graduate,Self-Employed,2461696,2733525,360,477,Urban,Home,1
+Applicant_1344,19,Female,Married,Graduate,Business,1313243,1640726,240,681,Urban,Business,0
+Applicant_1345,24,Female,Married,Graduate,Business,184677,1370985,36,522,Semi-Urban,Home,1
+Applicant_1346,35,Male,Married,Graduate,Self-Employed,384580,4430655,120,558,Semi-Urban,Education,0
+Applicant_1347,44,Male,Married,Graduate,Salaried,310334,1685335,12,488,Urban,Education,1
+Applicant_1348,51,Female,Single,Not Graduate,Self-Employed,543581,3286808,240,605,Rural,Personal,0
+Applicant_1349,44,Male,Married,Not Graduate,Self-Employed,2255996,2620202,36,677,Rural,Business,0
+Applicant_1350,34,Female,Single,Graduate,Self-Employed,1148121,506195,180,642,Rural,Business,1
+Applicant_1351,60,Female,Single,Not Graduate,Self-Employed,2232109,4562276,240,455,Rural,Business,0
+Applicant_1352,61,Male,Single,Graduate,Salaried,1813012,1589998,360,354,Urban,Business,1
+Applicant_1353,68,Male,Single,Graduate,Self-Employed,2061934,3574756,180,741,Semi-Urban,Personal,1
+Applicant_1354,41,Male,Married,Graduate,Salaried,738745,1730871,60,499,Rural,Home,1
+Applicant_1355,42,Female,Married,Not Graduate,Self-Employed,746819,1999428,60,702,Urban,Personal,1
+Applicant_1356,24,Male,Single,Not Graduate,Business,2481487,1797888,60,476,Semi-Urban,Home,0
+Applicant_1357,69,Female,Single,Not Graduate,Salaried,374243,1578362,240,748,Rural,Vehicle,1
+Applicant_1358,23,Male,Single,Not Graduate,Business,1741021,1078520,12,840,Semi-Urban,Vehicle,0
+Applicant_1359,70,Male,Single,Graduate,Self-Employed,437231,3466356,120,600,Rural,Home,1
+Applicant_1360,41,Female,Married,Not Graduate,Self-Employed,797423,1423368,360,606,Semi-Urban,Personal,0
+Applicant_1361,50,Female,Single,Not Graduate,Self-Employed,770642,3751339,240,566,Rural,Education,0
+Applicant_1362,66,Female,Married,Not Graduate,Salaried,817031,931037,24,513,Rural,Personal,0
+Applicant_1363,46,Female,Single,Graduate,Business,2183369,3676307,360,893,Semi-Urban,Education,1
+Applicant_1364,60,Female,Single,Graduate,Salaried,1786756,3451268,180,782,Semi-Urban,Personal,1
+Applicant_1365,39,Female,Single,Not Graduate,Salaried,1430844,304547,180,561,Semi-Urban,Business,0
+Applicant_1366,43,Female,Single,Not Graduate,Self-Employed,1096094,2418403,240,366,Urban,Business,0
+Applicant_1367,45,Female,Married,Not Graduate,Business,275057,1613332,240,873,Urban,Vehicle,0
+Applicant_1368,67,Male,Married,Not Graduate,Self-Employed,1266985,2727221,120,432,Semi-Urban,Vehicle,0
+Applicant_1369,38,Female,Married,Graduate,Salaried,426889,4140602,12,839,Urban,Home,1
+Applicant_1370,66,Female,Single,Not Graduate,Self-Employed,2426609,4700215,240,811,Rural,Education,1
+Applicant_1371,24,Male,Single,Not Graduate,Business,1645088,1386371,60,510,Semi-Urban,Business,0
+Applicant_1372,34,Female,Married,Not Graduate,Self-Employed,2133574,2641661,120,552,Urban,Personal,0
+Applicant_1373,37,Male,Married,Graduate,Business,1055584,73446,24,337,Semi-Urban,Home,1
+Applicant_1374,58,Male,Single,Graduate,Business,1254958,1267756,60,342,Rural,Personal,1
+Applicant_1375,66,Female,Single,Not Graduate,Self-Employed,2353827,2675263,24,704,Rural,Business,1
+Applicant_1376,37,Male,Married,Not Graduate,Salaried,261238,2291678,36,345,Urban,Business,1
+Applicant_1377,39,Female,Single,Not Graduate,Self-Employed,1222536,2806444,24,753,Rural,Business,0
+Applicant_1378,45,Male,Single,Not Graduate,Salaried,1923227,255162,60,604,Semi-Urban,Business,1
+Applicant_1379,57,Male,Married,Not Graduate,Salaried,766470,4710500,36,532,Urban,Personal,0
+Applicant_1380,66,Male,Single,Graduate,Self-Employed,357216,4516958,60,544,Semi-Urban,Home,1
+Applicant_1381,24,Female,Married,Graduate,Salaried,634988,2813049,180,594,Semi-Urban,Business,1
+Applicant_1382,18,Female,Single,Graduate,Salaried,2356512,2253087,60,682,Semi-Urban,Vehicle,1
+Applicant_1383,49,Male,Married,Not Graduate,Self-Employed,303662,3002718,36,457,Rural,Home,0
+Applicant_1384,30,Male,Single,Graduate,Self-Employed,1998352,4745747,24,704,Semi-Urban,Vehicle,0
+Applicant_1385,47,Female,Married,Graduate,Self-Employed,816438,2401130,180,300,Rural,Personal,0
+Applicant_1386,40,Female,Married,Graduate,Salaried,1660175,4913446,12,516,Semi-Urban,Business,1
+Applicant_1387,68,Male,Married,Not Graduate,Business,2009484,426924,12,806,Rural,Home,1
+Applicant_1388,36,Male,Married,Not Graduate,Salaried,1847690,437688,360,880,Rural,Business,0
+Applicant_1389,49,Female,Single,Graduate,Business,2112656,2663556,12,329,Rural,Business,0
+Applicant_1390,47,Female,Single,Not Graduate,Self-Employed,405121,4064398,12,819,Semi-Urban,Home,1
+Applicant_1391,46,Female,Married,Graduate,Business,2149036,2485016,120,574,Semi-Urban,Business,1
+Applicant_1392,66,Female,Single,Graduate,Self-Employed,1002922,1120648,12,791,Rural,Business,0
+Applicant_1393,62,Female,Single,Graduate,Self-Employed,2254722,4325319,36,335,Semi-Urban,Education,0
+Applicant_1394,46,Male,Single,Graduate,Business,1284188,4469379,240,610,Rural,Education,1
+Applicant_1395,47,Female,Single,Not Graduate,Self-Employed,1526879,3940026,12,343,Semi-Urban,Home,0
+Applicant_1396,33,Male,Single,Not Graduate,Business,1111310,4421078,60,454,Rural,Home,0
+Applicant_1397,57,Female,Married,Not Graduate,Self-Employed,2486569,4608708,240,376,Rural,Business,1
+Applicant_1398,36,Male,Married,Not Graduate,Salaried,391463,4643577,12,889,Urban,Vehicle,1
+Applicant_1399,35,Female,Married,Graduate,Salaried,1847788,601556,240,737,Semi-Urban,Home,1
+Applicant_1400,18,Female,Married,Not Graduate,Self-Employed,448602,3895066,24,731,Semi-Urban,Business,0
+Applicant_1401,31,Male,Single,Graduate,Self-Employed,842213,3963982,36,841,Urban,Vehicle,1
+Applicant_1402,68,Male,Single,Not Graduate,Business,1531197,4238136,36,338,Rural,Education,1
+Applicant_1403,64,Female,Married,Not Graduate,Salaried,722608,2593951,360,538,Rural,Home,1
+Applicant_1404,67,Female,Single,Not Graduate,Business,2371306,2750840,240,312,Urban,Business,0
+Applicant_1405,19,Female,Single,Graduate,Self-Employed,273476,4540741,360,421,Urban,Education,0
+Applicant_1406,45,Female,Married,Graduate,Self-Employed,294560,3831597,180,443,Rural,Personal,0
+Applicant_1407,66,Female,Single,Graduate,Business,1100707,4351313,120,754,Semi-Urban,Education,1
+Applicant_1408,67,Male,Married,Graduate,Self-Employed,1529987,1911317,60,667,Urban,Business,1
+Applicant_1409,47,Male,Married,Not Graduate,Salaried,1049241,2956868,240,546,Urban,Vehicle,1
+Applicant_1410,55,Female,Single,Graduate,Business,729656,4108961,36,344,Urban,Personal,1
+Applicant_1411,68,Male,Single,Graduate,Salaried,1674475,4881851,360,674,Urban,Personal,1
+Applicant_1412,21,Male,Married,Not Graduate,Salaried,2277953,3296532,24,590,Urban,Personal,0
+Applicant_1413,18,Male,Married,Not Graduate,Salaried,2006629,4313304,12,506,Urban,Home,0
+Applicant_1414,25,Female,Single,Graduate,Business,1704061,4328483,36,818,Rural,Business,0
+Applicant_1415,46,Male,Married,Not Graduate,Self-Employed,271679,4175339,24,541,Rural,Personal,0
+Applicant_1416,56,Female,Married,Graduate,Salaried,1944239,1950057,12,413,Urban,Education,0
+Applicant_1417,20,Male,Married,Not Graduate,Salaried,1519083,1914273,120,601,Rural,Vehicle,1
+Applicant_1418,49,Female,Single,Graduate,Salaried,1390368,3670434,36,575,Semi-Urban,Business,0
+Applicant_1419,27,Male,Married,Graduate,Self-Employed,1920081,834514,360,395,Semi-Urban,Education,0
+Applicant_1420,27,Female,Single,Graduate,Self-Employed,792236,1122456,36,593,Urban,Home,0
+Applicant_1421,36,Female,Married,Graduate,Business,357476,1969587,240,659,Semi-Urban,Personal,1
+Applicant_1422,63,Male,Single,Graduate,Self-Employed,1379217,3589199,240,587,Semi-Urban,Education,1
+Applicant_1423,51,Female,Married,Not Graduate,Business,2012942,4639022,24,453,Rural,Business,0
+Applicant_1424,50,Female,Single,Graduate,Business,2433962,2872704,360,869,Rural,Education,1
+Applicant_1425,40,Female,Single,Graduate,Business,1104276,2319590,180,722,Rural,Home,0
+Applicant_1426,45,Female,Single,Graduate,Business,1248307,2567793,240,349,Rural,Vehicle,0
+Applicant_1427,49,Female,Married,Graduate,Business,2462321,4689848,60,506,Semi-Urban,Personal,1
+Applicant_1428,67,Female,Married,Graduate,Salaried,2111441,2916792,120,863,Urban,Business,1
+Applicant_1429,24,Female,Married,Not Graduate,Self-Employed,445033,3529566,60,864,Rural,Personal,1
+Applicant_1430,46,Female,Single,Not Graduate,Salaried,713857,3594750,36,512,Semi-Urban,Personal,0
+Applicant_1431,25,Male,Married,Graduate,Business,2102201,4723794,60,365,Rural,Personal,1
+Applicant_1432,18,Male,Single,Not Graduate,Self-Employed,1313768,2203883,12,531,Semi-Urban,Education,1
+Applicant_1433,20,Female,Married,Graduate,Salaried,1315730,2098613,120,619,Rural,Education,0
+Applicant_1434,41,Female,Single,Not Graduate,Salaried,2485694,2396243,60,436,Urban,Vehicle,1
+Applicant_1435,40,Male,Single,Not Graduate,Business,1336649,4315630,12,865,Rural,Home,0
+Applicant_1436,25,Male,Single,Graduate,Salaried,1448470,387850,24,364,Urban,Business,1
+Applicant_1437,64,Male,Married,Not Graduate,Salaried,1804508,3729020,60,813,Rural,Education,1
+Applicant_1438,54,Female,Married,Not Graduate,Salaried,2096749,1543156,120,431,Rural,Personal,0
+Applicant_1439,20,Male,Married,Graduate,Salaried,1022329,538968,12,633,Rural,Home,1
+Applicant_1440,68,Female,Single,Graduate,Salaried,1373582,4298949,60,331,Semi-Urban,Business,1
+Applicant_1441,50,Female,Single,Not Graduate,Business,1713286,1630096,24,797,Semi-Urban,Business,0
+Applicant_1442,45,Male,Married,Not Graduate,Business,1068976,4715730,60,542,Urban,Business,0
+Applicant_1443,64,Female,Married,Not Graduate,Salaried,1771570,1743465,12,491,Urban,Business,0
+Applicant_1444,25,Female,Married,Graduate,Business,354588,4325892,60,441,Semi-Urban,Vehicle,0
+Applicant_1445,51,Female,Single,Not Graduate,Business,1710332,3725929,120,900,Urban,Business,1
+Applicant_1446,52,Female,Single,Not Graduate,Self-Employed,304746,4357997,36,860,Urban,Home,0
+Applicant_1447,49,Male,Single,Not Graduate,Salaried,724719,1716313,360,490,Semi-Urban,Education,1
+Applicant_1448,41,Male,Single,Graduate,Business,1928071,2157719,360,448,Semi-Urban,Home,1
+Applicant_1449,31,Female,Single,Graduate,Business,1213290,1661243,12,898,Semi-Urban,Personal,0
+Applicant_1450,49,Female,Married,Graduate,Salaried,611231,2278553,12,715,Semi-Urban,Vehicle,0
+Applicant_1451,63,Male,Single,Graduate,Self-Employed,935398,2352611,12,819,Rural,Vehicle,1
+Applicant_1452,60,Female,Single,Not Graduate,Salaried,661438,2208184,12,315,Semi-Urban,Personal,1
+Applicant_1453,33,Male,Single,Graduate,Self-Employed,2432201,749438,60,405,Urban,Home,1
+Applicant_1454,21,Female,Single,Not Graduate,Salaried,754120,3741316,120,582,Rural,Home,1
+Applicant_1455,69,Female,Single,Not Graduate,Salaried,2055939,4242896,360,403,Rural,Personal,0
+Applicant_1456,54,Male,Married,Not Graduate,Salaried,1438542,2727049,24,660,Urban,Business,1
+Applicant_1457,38,Male,Single,Not Graduate,Salaried,1300780,2338786,360,334,Rural,Business,0
+Applicant_1458,31,Male,Single,Graduate,Self-Employed,2322936,2761485,120,412,Urban,Education,1
+Applicant_1459,48,Male,Single,Graduate,Self-Employed,1484140,2895157,12,607,Rural,Home,1
+Applicant_1460,65,Female,Married,Graduate,Business,793794,269162,180,352,Rural,Home,1
+Applicant_1461,35,Male,Married,Graduate,Salaried,1968702,4103492,60,380,Urban,Personal,1
+Applicant_1462,24,Female,Married,Graduate,Self-Employed,1771711,2891852,180,668,Urban,Personal,1
+Applicant_1463,27,Male,Single,Not Graduate,Self-Employed,1808853,3363723,60,541,Urban,Business,1
+Applicant_1464,24,Male,Married,Graduate,Self-Employed,2238721,1390522,12,330,Urban,Home,1
+Applicant_1465,50,Female,Single,Graduate,Salaried,2140391,1451051,60,660,Semi-Urban,Home,1
+Applicant_1466,40,Male,Single,Graduate,Business,643144,2603272,12,532,Semi-Urban,Vehicle,1
+Applicant_1467,38,Male,Married,Graduate,Self-Employed,2141921,3320514,120,333,Urban,Education,0
+Applicant_1468,36,Male,Single,Not Graduate,Salaried,1379029,3788163,240,542,Semi-Urban,Education,1
+Applicant_1469,65,Male,Single,Not Graduate,Self-Employed,1079751,596363,36,358,Urban,Business,0
+Applicant_1470,36,Female,Single,Not Graduate,Self-Employed,497817,4230513,60,828,Urban,Home,1
+Applicant_1471,53,Female,Married,Not Graduate,Business,2300100,4064175,12,377,Rural,Vehicle,0
+Applicant_1472,46,Male,Single,Not Graduate,Self-Employed,239072,4374155,180,601,Urban,Home,0
+Applicant_1473,35,Male,Single,Graduate,Self-Employed,1886422,1158198,12,411,Urban,Personal,0
+Applicant_1474,19,Male,Married,Not Graduate,Salaried,2343843,3512087,180,712,Urban,Business,1
+Applicant_1475,18,Female,Single,Not Graduate,Salaried,187086,1958981,360,616,Urban,Education,0
+Applicant_1476,64,Female,Single,Not Graduate,Business,569962,1731518,60,444,Rural,Home,0
+Applicant_1477,22,Female,Married,Graduate,Salaried,772141,3444837,24,317,Urban,Business,0
+Applicant_1478,37,Female,Single,Graduate,Salaried,981680,336172,180,650,Rural,Education,0
+Applicant_1479,28,Male,Single,Not Graduate,Business,2039234,4544463,12,454,Urban,Home,0
+Applicant_1480,59,Male,Single,Graduate,Self-Employed,1122529,611133,60,805,Rural,Vehicle,0
+Applicant_1481,19,Male,Single,Graduate,Business,943210,1699258,12,659,Semi-Urban,Business,0
+Applicant_1482,20,Female,Single,Not Graduate,Salaried,1767138,4419535,24,631,Rural,Home,0
+Applicant_1483,40,Male,Married,Graduate,Business,2266172,4209962,36,827,Rural,Education,1
+Applicant_1484,29,Female,Married,Graduate,Self-Employed,1545265,4531678,240,311,Urban,Education,0
+Applicant_1485,37,Female,Married,Graduate,Business,295981,1715418,240,374,Rural,Vehicle,1
+Applicant_1486,22,Male,Married,Not Graduate,Salaried,2443457,3244990,24,511,Rural,Business,0
+Applicant_1487,54,Male,Single,Not Graduate,Salaried,196304,3154857,120,582,Urban,Business,1
+Applicant_1488,55,Male,Single,Not Graduate,Business,1502014,4286026,60,494,Semi-Urban,Home,0
+Applicant_1489,47,Female,Single,Graduate,Self-Employed,468569,745519,24,329,Semi-Urban,Education,1
+Applicant_1490,26,Female,Single,Not Graduate,Business,904071,290740,36,308,Semi-Urban,Education,0
+Applicant_1491,51,Male,Single,Graduate,Self-Employed,582641,3296536,12,608,Rural,Vehicle,0
+Applicant_1492,70,Male,Married,Graduate,Self-Employed,797752,4499720,60,744,Urban,Vehicle,1
+Applicant_1493,61,Female,Married,Graduate,Business,1142494,1360704,360,609,Semi-Urban,Business,1
+Applicant_1494,52,Male,Single,Not Graduate,Self-Employed,1695538,2917492,180,725,Semi-Urban,Education,0
+Applicant_1495,69,Female,Single,Not Graduate,Salaried,2083303,3037008,24,890,Semi-Urban,Home,1
+Applicant_1496,39,Female,Single,Not Graduate,Business,835362,3683803,360,390,Semi-Urban,Personal,0
+Applicant_1497,61,Male,Married,Not Graduate,Self-Employed,2372848,3427300,360,755,Urban,Home,0
+Applicant_1498,41,Male,Single,Graduate,Salaried,850608,1719163,36,743,Semi-Urban,Vehicle,0
+Applicant_1499,34,Male,Single,Not Graduate,Business,1824173,2837186,360,378,Rural,Home,1
+Applicant_1500,27,Male,Single,Graduate,Salaried,1149224,3358769,24,774,Rural,Education,1
+Applicant_1501,47,Female,Married,Not Graduate,Salaried,247421,1637361,120,402,Urban,Business,0
+Applicant_1502,63,Female,Single,Not Graduate,Salaried,416436,2003923,240,755,Semi-Urban,Personal,1
+Applicant_1503,40,Female,Married,Not Graduate,Self-Employed,1703659,307471,240,613,Semi-Urban,Business,1
+Applicant_1504,49,Male,Married,Graduate,Business,1531332,2239171,60,546,Rural,Personal,0
+Applicant_1505,34,Female,Married,Graduate,Business,1766314,1813190,12,533,Urban,Personal,0
+Applicant_1506,67,Male,Married,Graduate,Self-Employed,1238067,1207593,36,893,Rural,Education,1
+Applicant_1507,68,Male,Married,Graduate,Business,2394178,905817,24,534,Urban,Education,1
+Applicant_1508,34,Male,Married,Graduate,Salaried,254804,3300881,60,686,Urban,Vehicle,1
+Applicant_1509,31,Male,Single,Not Graduate,Business,942803,608114,24,337,Urban,Vehicle,0
+Applicant_1510,26,Male,Single,Graduate,Self-Employed,2152871,4878626,60,460,Rural,Personal,0
+Applicant_1511,57,Male,Single,Graduate,Salaried,2120483,1707106,240,761,Urban,Vehicle,1
+Applicant_1512,19,Female,Married,Graduate,Self-Employed,667335,2008074,360,748,Rural,Education,1
+Applicant_1513,62,Male,Single,Graduate,Salaried,1213061,1672964,120,416,Rural,Vehicle,0
+Applicant_1514,42,Female,Married,Not Graduate,Salaried,1441402,408349,24,540,Semi-Urban,Personal,0
+Applicant_1515,56,Female,Married,Graduate,Business,1533940,1111385,120,325,Rural,Business,1
+Applicant_1516,26,Male,Married,Not Graduate,Salaried,2151027,1209702,180,861,Rural,Home,1
+Applicant_1517,39,Male,Single,Not Graduate,Self-Employed,1546851,402465,180,597,Semi-Urban,Vehicle,0
+Applicant_1518,60,Male,Married,Not Graduate,Business,2306028,838525,360,453,Semi-Urban,Education,0
+Applicant_1519,63,Female,Married,Graduate,Self-Employed,1903907,4813090,240,767,Semi-Urban,Business,1
+Applicant_1520,21,Male,Single,Not Graduate,Salaried,1483343,1663849,36,348,Urban,Education,0
+Applicant_1521,43,Female,Single,Graduate,Self-Employed,2089503,3146750,120,345,Urban,Vehicle,1
+Applicant_1522,46,Male,Married,Graduate,Self-Employed,1256837,4262022,60,584,Semi-Urban,Personal,1
+Applicant_1523,62,Male,Married,Graduate,Salaried,1703163,4594066,36,381,Urban,Home,0
+Applicant_1524,51,Female,Single,Graduate,Business,1717746,1962886,24,343,Semi-Urban,Home,0
+Applicant_1525,40,Female,Single,Graduate,Self-Employed,1809040,4815257,24,572,Urban,Business,0
+Applicant_1526,54,Male,Single,Not Graduate,Salaried,2419564,868706,60,693,Rural,Home,0
+Applicant_1527,28,Female,Married,Not Graduate,Business,1696925,4124651,12,894,Urban,Personal,1
+Applicant_1528,23,Female,Single,Graduate,Business,2171637,2293227,360,357,Urban,Education,1
+Applicant_1529,35,Female,Single,Not Graduate,Business,2088281,1784802,12,864,Rural,Personal,0
+Applicant_1530,38,Female,Single,Graduate,Self-Employed,1078760,499110,360,300,Semi-Urban,Business,0
+Applicant_1531,59,Female,Married,Not Graduate,Self-Employed,852636,3711068,24,515,Urban,Business,0
+Applicant_1532,53,Male,Single,Not Graduate,Self-Employed,564083,3856762,360,616,Urban,Home,0
+Applicant_1533,58,Male,Single,Not Graduate,Business,711598,1824474,240,527,Rural,Personal,1
+Applicant_1534,55,Female,Single,Not Graduate,Self-Employed,1593664,3550975,240,772,Rural,Education,0
+Applicant_1535,51,Male,Single,Not Graduate,Salaried,1894327,3262174,60,783,Rural,Personal,1
+Applicant_1536,34,Male,Single,Graduate,Self-Employed,2458845,603360,12,586,Rural,Education,0
+Applicant_1537,54,Female,Married,Graduate,Self-Employed,846252,4278021,120,810,Semi-Urban,Education,1
+Applicant_1538,42,Male,Married,Not Graduate,Business,2449839,4462721,24,877,Urban,Personal,0
+Applicant_1539,55,Female,Married,Graduate,Self-Employed,783359,2526498,180,757,Urban,Vehicle,1
+Applicant_1540,29,Female,Single,Not Graduate,Salaried,876362,434533,120,394,Urban,Personal,0
+Applicant_1541,40,Male,Married,Graduate,Business,2254887,4353829,60,792,Urban,Education,1
+Applicant_1542,70,Female,Married,Not Graduate,Salaried,1613331,3652294,180,449,Semi-Urban,Business,1
+Applicant_1543,59,Female,Married,Not Graduate,Business,1299234,1311668,120,322,Urban,Business,0
+Applicant_1544,39,Female,Single,Not Graduate,Business,1762716,3200374,12,514,Semi-Urban,Home,0
+Applicant_1545,38,Female,Single,Graduate,Self-Employed,447531,2449009,360,698,Semi-Urban,Business,1
+Applicant_1546,44,Female,Married,Graduate,Salaried,2112303,1428656,240,709,Rural,Vehicle,0
+Applicant_1547,48,Male,Married,Not Graduate,Business,2246494,1273979,12,430,Rural,Education,0
+Applicant_1548,23,Male,Single,Not Graduate,Self-Employed,606941,4528633,180,447,Urban,Personal,0
+Applicant_1549,44,Female,Single,Graduate,Business,835920,396407,360,680,Semi-Urban,Personal,1
+Applicant_1550,57,Female,Married,Graduate,Business,566354,626395,360,408,Rural,Vehicle,0
+Applicant_1551,51,Male,Single,Graduate,Business,1492032,819153,360,851,Semi-Urban,Business,1
+Applicant_1552,29,Female,Married,Graduate,Business,1115709,1558346,36,420,Rural,Education,1
+Applicant_1553,62,Male,Single,Graduate,Business,2157675,853995,240,594,Semi-Urban,Business,1
+Applicant_1554,70,Female,Married,Not Graduate,Business,2364718,327845,24,419,Urban,Home,0
+Applicant_1555,24,Female,Married,Graduate,Self-Employed,1463326,1298720,180,755,Urban,Business,1
+Applicant_1556,27,Female,Single,Not Graduate,Business,2274589,2886934,60,829,Semi-Urban,Home,1
+Applicant_1557,62,Female,Married,Not Graduate,Salaried,2265469,2066211,24,468,Rural,Personal,1
+Applicant_1558,34,Female,Married,Graduate,Self-Employed,1526365,4929074,120,442,Rural,Education,0
+Applicant_1559,43,Female,Married,Graduate,Salaried,1316078,2246432,240,336,Urban,Home,1
+Applicant_1560,38,Female,Single,Not Graduate,Business,666598,764075,60,560,Urban,Business,0
+Applicant_1561,45,Male,Single,Graduate,Salaried,529454,1084472,60,530,Urban,Business,0
+Applicant_1562,63,Male,Single,Not Graduate,Business,2048521,1137241,12,553,Rural,Personal,0
+Applicant_1563,19,Male,Married,Graduate,Business,713037,2425253,120,628,Rural,Vehicle,1
+Applicant_1564,60,Female,Single,Graduate,Self-Employed,764933,3112783,12,596,Urban,Vehicle,0
+Applicant_1565,18,Female,Married,Graduate,Self-Employed,393933,4028168,12,309,Semi-Urban,Business,0
+Applicant_1566,68,Female,Married,Not Graduate,Business,1281751,3979301,360,745,Rural,Vehicle,1
+Applicant_1567,70,Female,Single,Graduate,Self-Employed,1181720,738235,240,529,Urban,Education,0
+Applicant_1568,53,Female,Single,Not Graduate,Salaried,2425547,2260980,36,835,Semi-Urban,Vehicle,1
+Applicant_1569,68,Female,Married,Graduate,Self-Employed,2327914,1189391,12,377,Rural,Education,0
+Applicant_1570,43,Female,Married,Not Graduate,Self-Employed,2234300,1039269,24,724,Semi-Urban,Business,0
+Applicant_1571,46,Male,Single,Graduate,Salaried,607709,4020471,60,492,Semi-Urban,Business,1
+Applicant_1572,38,Female,Single,Not Graduate,Self-Employed,435539,4276660,240,700,Rural,Business,0
+Applicant_1573,28,Male,Single,Not Graduate,Business,1930866,1010875,12,408,Urban,Personal,0
+Applicant_1574,57,Male,Married,Not Graduate,Salaried,2218803,1919883,180,562,Semi-Urban,Vehicle,0
+Applicant_1575,28,Female,Married,Not Graduate,Business,1982272,1863985,24,628,Urban,Home,1
+Applicant_1576,53,Female,Married,Not Graduate,Salaried,1261159,321609,120,662,Rural,Home,1
+Applicant_1577,66,Male,Married,Not Graduate,Business,833080,3917183,60,677,Semi-Urban,Business,1
+Applicant_1578,56,Male,Married,Graduate,Business,2357096,3531716,240,640,Semi-Urban,Vehicle,1
+Applicant_1579,57,Female,Single,Not Graduate,Self-Employed,2215030,2343474,180,558,Semi-Urban,Education,0
+Applicant_1580,52,Female,Single,Not Graduate,Business,2130852,1971897,240,634,Semi-Urban,Home,0
+Applicant_1581,51,Male,Married,Not Graduate,Self-Employed,1220444,3735266,240,384,Semi-Urban,Business,1
+Applicant_1582,64,Female,Married,Graduate,Salaried,192120,227696,180,821,Rural,Home,0
+Applicant_1583,41,Female,Single,Graduate,Business,804135,1639291,120,870,Semi-Urban,Home,1
+Applicant_1584,39,Female,Single,Graduate,Business,802863,476492,180,607,Rural,Home,0
+Applicant_1585,22,Male,Single,Not Graduate,Salaried,724748,3005227,24,561,Urban,Business,0
+Applicant_1586,50,Male,Single,Graduate,Salaried,2092124,2357236,360,751,Rural,Business,1
+Applicant_1587,53,Male,Married,Graduate,Business,2233902,1233087,240,550,Semi-Urban,Personal,0
+Applicant_1588,64,Female,Single,Not Graduate,Salaried,731616,3274400,120,623,Urban,Personal,1
+Applicant_1589,37,Female,Married,Not Graduate,Self-Employed,2401186,4717223,240,528,Rural,Personal,1
+Applicant_1590,36,Male,Single,Graduate,Salaried,1774469,513723,180,895,Rural,Home,1
+Applicant_1591,52,Male,Single,Not Graduate,Salaried,2125909,2166811,120,596,Rural,Vehicle,1
+Applicant_1592,69,Male,Single,Not Graduate,Business,1014030,736763,120,536,Semi-Urban,Business,1
+Applicant_1593,60,Female,Married,Not Graduate,Self-Employed,371848,1525378,12,516,Semi-Urban,Personal,1
+Applicant_1594,34,Male,Married,Not Graduate,Salaried,2087266,3699175,12,545,Rural,Vehicle,0
+Applicant_1595,62,Male,Single,Graduate,Self-Employed,2446598,2195943,360,747,Rural,Personal,0
+Applicant_1596,60,Female,Married,Not Graduate,Self-Employed,1956238,4640585,12,618,Urban,Personal,0
+Applicant_1597,51,Female,Married,Graduate,Self-Employed,242784,3919883,180,731,Semi-Urban,Vehicle,0
+Applicant_1598,26,Female,Single,Graduate,Business,1113432,3704538,60,703,Semi-Urban,Personal,0
+Applicant_1599,43,Male,Single,Graduate,Salaried,1249850,1373020,24,336,Urban,Home,0
+Applicant_1600,19,Female,Married,Graduate,Business,1882858,2704810,180,875,Rural,Home,1
+Applicant_1601,70,Female,Married,Not Graduate,Salaried,1000848,4969495,240,641,Rural,Home,0
+Applicant_1602,26,Male,Married,Not Graduate,Salaried,2494372,551503,12,688,Urban,Education,0
+Applicant_1603,26,Female,Single,Not Graduate,Business,896358,2117911,120,333,Rural,Personal,1
+Applicant_1604,57,Male,Single,Graduate,Self-Employed,423768,4527375,180,338,Rural,Education,0
+Applicant_1605,34,Male,Married,Graduate,Self-Employed,2175127,3754595,120,878,Urban,Business,1
+Applicant_1606,18,Female,Single,Graduate,Salaried,1921070,4747927,360,508,Urban,Vehicle,0
+Applicant_1607,42,Female,Single,Not Graduate,Business,1688834,1894040,240,451,Urban,Business,0
+Applicant_1608,60,Female,Married,Graduate,Self-Employed,1215108,914845,120,664,Rural,Education,1
+Applicant_1609,57,Female,Married,Not Graduate,Self-Employed,323435,2056811,120,498,Urban,Home,0
+Applicant_1610,59,Female,Single,Not Graduate,Salaried,658365,3184593,360,900,Rural,Personal,1
+Applicant_1611,42,Female,Single,Not Graduate,Salaried,1142067,1484636,36,378,Semi-Urban,Personal,1
+Applicant_1612,56,Male,Married,Not Graduate,Business,2254242,3958308,60,776,Semi-Urban,Home,1
+Applicant_1613,52,Male,Single,Graduate,Salaried,1218457,1957310,24,733,Urban,Personal,1
+Applicant_1614,20,Female,Single,Not Graduate,Self-Employed,1799110,755314,24,331,Rural,Vehicle,0
+Applicant_1615,67,Male,Married,Graduate,Self-Employed,1108665,3444070,12,386,Rural,Vehicle,1
+Applicant_1616,54,Female,Married,Not Graduate,Self-Employed,674209,3939453,36,850,Rural,Vehicle,0
+Applicant_1617,61,Male,Single,Graduate,Self-Employed,793398,922189,180,692,Urban,Business,1
+Applicant_1618,61,Male,Single,Graduate,Business,1714230,3614046,360,543,Rural,Home,0
+Applicant_1619,68,Male,Single,Not Graduate,Business,1943796,4007874,180,531,Rural,Vehicle,1
+Applicant_1620,47,Female,Married,Not Graduate,Salaried,1436847,3628687,24,879,Rural,Education,0
+Applicant_1621,55,Male,Single,Not Graduate,Salaried,775976,1232200,60,491,Semi-Urban,Vehicle,0
+Applicant_1622,51,Female,Single,Graduate,Salaried,1031980,4825219,120,839,Rural,Business,0
+Applicant_1623,29,Male,Married,Not Graduate,Business,1946299,3897075,240,569,Semi-Urban,Education,0
+Applicant_1624,36,Male,Married,Not Graduate,Self-Employed,453306,1440530,12,376,Rural,Home,0
+Applicant_1625,54,Male,Single,Graduate,Salaried,1842656,1143956,60,466,Rural,Home,0
+Applicant_1626,61,Male,Married,Not Graduate,Self-Employed,879793,2307474,24,583,Rural,Vehicle,0
+Applicant_1627,66,Male,Married,Graduate,Salaried,1698642,3698338,36,388,Semi-Urban,Education,0
+Applicant_1628,34,Female,Single,Not Graduate,Salaried,1294764,1481041,12,843,Rural,Education,0
+Applicant_1629,27,Female,Married,Graduate,Salaried,1414599,322667,360,455,Urban,Vehicle,0
+Applicant_1630,66,Male,Married,Graduate,Salaried,2096726,3503402,24,549,Rural,Vehicle,0
+Applicant_1631,64,Male,Single,Not Graduate,Salaried,942476,4782361,180,394,Semi-Urban,Personal,1
+Applicant_1632,29,Male,Married,Graduate,Self-Employed,740846,2079122,12,316,Semi-Urban,Personal,0
+Applicant_1633,33,Male,Single,Not Graduate,Salaried,308938,162035,360,416,Urban,Vehicle,0
+Applicant_1634,41,Female,Single,Not Graduate,Self-Employed,1375307,1274293,24,632,Urban,Business,0
+Applicant_1635,36,Male,Married,Graduate,Business,1035656,3951848,180,821,Urban,Personal,1
+Applicant_1636,25,Female,Married,Not Graduate,Salaried,646441,1440502,240,379,Semi-Urban,Vehicle,0
+Applicant_1637,48,Male,Married,Graduate,Self-Employed,1861405,390526,180,731,Rural,Education,1
+Applicant_1638,38,Female,Single,Graduate,Business,664716,1266733,120,502,Rural,Personal,0
+Applicant_1639,34,Male,Married,Graduate,Business,1972363,915144,360,415,Urban,Business,1
+Applicant_1640,40,Male,Single,Graduate,Business,818922,3838659,360,519,Urban,Home,0
+Applicant_1641,54,Female,Married,Graduate,Self-Employed,957867,1468137,36,552,Rural,Education,0
+Applicant_1642,33,Male,Married,Graduate,Salaried,1548465,2357306,360,468,Urban,Business,0
+Applicant_1643,23,Male,Married,Graduate,Salaried,1856779,4110416,120,615,Rural,Business,1
+Applicant_1644,25,Male,Single,Graduate,Self-Employed,1742607,3945972,24,671,Rural,Business,1
+Applicant_1645,42,Female,Married,Not Graduate,Salaried,2494067,1029532,240,882,Rural,Education,1
+Applicant_1646,35,Male,Married,Not Graduate,Self-Employed,1882424,572797,60,455,Rural,Business,0
+Applicant_1647,42,Male,Single,Graduate,Salaried,1365560,4165336,240,312,Semi-Urban,Home,1
+Applicant_1648,29,Female,Single,Not Graduate,Business,2495583,1041120,240,807,Rural,Personal,1
+Applicant_1649,32,Female,Married,Not Graduate,Salaried,1940968,3547172,360,764,Urban,Education,1
+Applicant_1650,43,Female,Married,Not Graduate,Self-Employed,1126301,3194158,240,519,Urban,Business,0
+Applicant_1651,58,Male,Married,Not Graduate,Self-Employed,841809,960906,360,314,Urban,Vehicle,0
+Applicant_1652,62,Male,Single,Not Graduate,Business,312797,464399,120,416,Urban,Personal,1
+Applicant_1653,43,Male,Single,Not Graduate,Self-Employed,1047838,2056518,60,630,Semi-Urban,Education,1
+Applicant_1654,64,Female,Single,Graduate,Salaried,1237880,4499113,180,355,Rural,Vehicle,0
+Applicant_1655,49,Male,Single,Not Graduate,Salaried,305555,779672,360,650,Rural,Vehicle,1
+Applicant_1656,27,Male,Married,Not Graduate,Business,1751853,498781,24,431,Urban,Business,0
+Applicant_1657,33,Female,Single,Not Graduate,Self-Employed,648224,4685563,36,525,Urban,Education,1
+Applicant_1658,24,Female,Single,Not Graduate,Business,1487066,2211513,60,607,Urban,Business,1
+Applicant_1659,34,Female,Single,Graduate,Salaried,1566311,2057091,24,774,Rural,Home,0
+Applicant_1660,40,Female,Married,Graduate,Business,1585764,1197417,360,521,Semi-Urban,Vehicle,1
+Applicant_1661,43,Female,Married,Graduate,Self-Employed,965890,2851516,60,472,Semi-Urban,Home,1
+Applicant_1662,38,Male,Single,Graduate,Business,1891382,1344876,360,639,Semi-Urban,Business,1
+Applicant_1663,39,Female,Single,Not Graduate,Self-Employed,1610024,210786,120,805,Semi-Urban,Personal,1
+Applicant_1664,24,Male,Married,Graduate,Self-Employed,1102229,4785790,24,456,Urban,Vehicle,1
+Applicant_1665,31,Male,Married,Graduate,Salaried,792495,4573399,120,450,Rural,Personal,1
+Applicant_1666,32,Female,Married,Graduate,Salaried,378017,2125414,12,477,Urban,Education,0
+Applicant_1667,70,Female,Married,Graduate,Salaried,1244941,1364530,24,832,Semi-Urban,Vehicle,1
+Applicant_1668,24,Female,Married,Not Graduate,Self-Employed,1032224,960175,60,411,Urban,Home,0
+Applicant_1669,26,Male,Married,Graduate,Business,851064,4978784,12,437,Semi-Urban,Personal,1
+Applicant_1670,68,Female,Married,Not Graduate,Self-Employed,2438126,171701,120,532,Rural,Education,0
+Applicant_1671,65,Female,Married,Graduate,Salaried,1622987,2639433,120,631,Semi-Urban,Vehicle,0
+Applicant_1672,25,Female,Single,Not Graduate,Salaried,430319,3991631,60,841,Urban,Education,1
+Applicant_1673,67,Female,Single,Not Graduate,Business,1019949,1114641,12,606,Rural,Home,1
+Applicant_1674,40,Female,Single,Graduate,Salaried,214012,1483043,240,460,Semi-Urban,Vehicle,1
+Applicant_1675,46,Male,Single,Graduate,Salaried,846775,3961278,180,701,Semi-Urban,Education,1
+Applicant_1676,35,Male,Single,Graduate,Salaried,1774550,298924,36,889,Rural,Business,0
+Applicant_1677,48,Male,Single,Graduate,Business,687730,2850860,60,577,Urban,Vehicle,0
+Applicant_1678,47,Female,Married,Not Graduate,Self-Employed,1912679,2140923,120,619,Rural,Vehicle,0
+Applicant_1679,69,Female,Married,Not Graduate,Salaried,2309313,1990711,24,832,Urban,Vehicle,1
+Applicant_1680,56,Female,Single,Graduate,Business,634529,4788821,12,796,Semi-Urban,Vehicle,0
+Applicant_1681,52,Male,Single,Graduate,Salaried,1493122,1413307,360,662,Semi-Urban,Business,1
+Applicant_1682,35,Female,Married,Not Graduate,Business,1291766,1873334,180,671,Rural,Home,1
+Applicant_1683,59,Female,Married,Graduate,Salaried,719203,4789693,36,335,Semi-Urban,Business,0
+Applicant_1684,56,Female,Married,Not Graduate,Business,1491629,3760407,24,602,Rural,Business,0
+Applicant_1685,34,Male,Single,Graduate,Salaried,1080542,3268451,12,737,Semi-Urban,Education,1
+Applicant_1686,31,Female,Married,Not Graduate,Self-Employed,214112,3422021,180,331,Semi-Urban,Personal,0
+Applicant_1687,48,Male,Single,Not Graduate,Salaried,1315166,240477,60,485,Urban,Personal,0
+Applicant_1688,41,Female,Single,Not Graduate,Business,1870336,1264596,360,473,Rural,Education,0
+Applicant_1689,52,Male,Married,Not Graduate,Salaried,474768,1985272,180,865,Rural,Business,1
+Applicant_1690,61,Male,Married,Not Graduate,Self-Employed,241264,4544369,60,549,Semi-Urban,Education,0
+Applicant_1691,62,Male,Single,Graduate,Salaried,1080198,2617375,360,578,Urban,Vehicle,1
+Applicant_1692,51,Female,Married,Not Graduate,Business,2147775,4965782,360,301,Urban,Education,1
+Applicant_1693,20,Female,Married,Graduate,Business,823790,229354,240,493,Rural,Education,0
+Applicant_1694,54,Male,Single,Not Graduate,Self-Employed,623148,2467741,12,465,Rural,Vehicle,0
+Applicant_1695,60,Male,Married,Not Graduate,Business,1398284,4980731,360,409,Semi-Urban,Personal,1
+Applicant_1696,57,Female,Single,Graduate,Salaried,1988570,1442928,180,679,Rural,Vehicle,0
+Applicant_1697,43,Female,Single,Graduate,Salaried,1368878,1467003,360,882,Semi-Urban,Home,1
+Applicant_1698,40,Male,Married,Graduate,Salaried,2128058,2232931,36,584,Urban,Education,1
+Applicant_1699,61,Female,Single,Graduate,Business,674523,1101636,180,720,Rural,Education,1
+Applicant_1700,56,Female,Single,Not Graduate,Salaried,1778515,3835887,12,412,Urban,Personal,0
+Applicant_1701,32,Female,Married,Graduate,Salaried,802207,2692159,24,527,Urban,Business,0
+Applicant_1702,66,Female,Married,Not Graduate,Salaried,891232,2063122,24,770,Semi-Urban,Vehicle,0
+Applicant_1703,21,Male,Married,Graduate,Self-Employed,822064,2132214,180,827,Urban,Business,1
+Applicant_1704,46,Female,Single,Graduate,Business,1045630,1613159,180,795,Semi-Urban,Home,1
+Applicant_1705,39,Female,Single,Not Graduate,Business,1373387,2697765,60,330,Semi-Urban,Vehicle,1
+Applicant_1706,42,Male,Married,Not Graduate,Business,310697,3087253,12,461,Urban,Home,0
+Applicant_1707,30,Male,Single,Graduate,Self-Employed,2165500,1034943,60,677,Urban,Home,0
+Applicant_1708,35,Female,Married,Not Graduate,Business,1489989,405431,36,745,Semi-Urban,Home,0
+Applicant_1709,50,Female,Married,Not Graduate,Self-Employed,348678,65141,240,726,Semi-Urban,Vehicle,1
+Applicant_1710,33,Female,Single,Not Graduate,Self-Employed,611856,4574361,24,803,Urban,Vehicle,1
+Applicant_1711,62,Female,Married,Not Graduate,Business,1796999,2967199,360,826,Semi-Urban,Personal,1
+Applicant_1712,59,Male,Single,Not Graduate,Salaried,1265643,2865263,360,831,Semi-Urban,Education,1
+Applicant_1713,61,Male,Single,Not Graduate,Salaried,1155924,3832700,120,881,Rural,Business,0
+Applicant_1714,19,Male,Married,Not Graduate,Business,983789,4533900,120,819,Rural,Business,1
+Applicant_1715,52,Female,Single,Not Graduate,Business,350923,3611669,12,333,Rural,Home,1
+Applicant_1716,59,Female,Married,Graduate,Self-Employed,480406,624679,360,789,Rural,Vehicle,1
+Applicant_1717,51,Female,Single,Not Graduate,Business,697961,1743152,12,722,Rural,Vehicle,1
+Applicant_1718,47,Female,Single,Graduate,Self-Employed,1215598,4387074,120,767,Semi-Urban,Home,1
+Applicant_1719,30,Male,Single,Not Graduate,Business,343944,2387099,12,323,Semi-Urban,Education,0
+Applicant_1720,30,Male,Married,Not Graduate,Salaried,1710523,4855303,24,515,Rural,Business,0
+Applicant_1721,35,Female,Single,Not Graduate,Salaried,741700,1994741,36,354,Urban,Personal,0
+Applicant_1722,49,Male,Married,Not Graduate,Business,1538454,2900065,36,325,Rural,Education,0
+Applicant_1723,49,Female,Single,Graduate,Self-Employed,1250804,934094,360,580,Urban,Vehicle,1
+Applicant_1724,52,Female,Single,Graduate,Salaried,2397779,2714812,60,626,Semi-Urban,Home,1
+Applicant_1725,56,Male,Married,Not Graduate,Self-Employed,2283627,3764150,24,485,Urban,Business,0
+Applicant_1726,63,Female,Married,Graduate,Business,1898664,874255,240,794,Semi-Urban,Home,1
+Applicant_1727,69,Female,Married,Not Graduate,Business,421382,4839750,12,311,Urban,Vehicle,0
+Applicant_1728,46,Male,Married,Not Graduate,Salaried,995977,1082564,12,733,Semi-Urban,Home,1
+Applicant_1729,66,Female,Married,Graduate,Business,1196254,1231597,360,507,Semi-Urban,Business,0
+Applicant_1730,46,Female,Single,Graduate,Salaried,1982348,623684,240,432,Rural,Home,0
+Applicant_1731,70,Male,Single,Not Graduate,Self-Employed,1945692,1469056,60,638,Semi-Urban,Business,1
+Applicant_1732,61,Female,Married,Not Graduate,Salaried,610037,3227640,60,495,Rural,Home,0
+Applicant_1733,33,Male,Single,Graduate,Salaried,1906681,563676,12,561,Rural,Home,0
+Applicant_1734,61,Female,Single,Not Graduate,Self-Employed,297408,540913,12,581,Rural,Business,0
+Applicant_1735,64,Male,Single,Graduate,Salaried,816431,2425804,240,668,Urban,Home,1
+Applicant_1736,27,Male,Married,Not Graduate,Salaried,2170933,2780689,360,402,Urban,Education,0
+Applicant_1737,47,Male,Single,Not Graduate,Business,979288,190689,24,482,Semi-Urban,Personal,0
+Applicant_1738,42,Female,Single,Graduate,Self-Employed,1416541,1335801,240,722,Rural,Education,1
+Applicant_1739,56,Male,Single,Graduate,Salaried,2216721,4120161,60,308,Rural,Personal,0
+Applicant_1740,37,Male,Married,Graduate,Self-Employed,1820913,283725,240,856,Semi-Urban,Education,1
+Applicant_1741,22,Male,Single,Not Graduate,Self-Employed,2073190,1208175,240,543,Rural,Personal,1
+Applicant_1742,18,Male,Single,Not Graduate,Salaried,2148881,3279449,240,866,Semi-Urban,Home,1
+Applicant_1743,47,Male,Married,Not Graduate,Business,1963367,874356,24,692,Rural,Business,1
+Applicant_1744,66,Female,Married,Not Graduate,Self-Employed,1923685,860672,180,826,Urban,Business,1
+Applicant_1745,20,Female,Single,Graduate,Salaried,497798,2418524,12,336,Semi-Urban,Vehicle,0
+Applicant_1746,62,Female,Single,Not Graduate,Self-Employed,1431222,1630296,120,477,Semi-Urban,Personal,1
+Applicant_1747,31,Female,Married,Not Graduate,Business,670783,1555367,360,371,Urban,Vehicle,0
+Applicant_1748,47,Female,Married,Not Graduate,Business,1021813,1847511,240,651,Semi-Urban,Vehicle,0
+Applicant_1749,67,Female,Married,Graduate,Business,1287177,696052,360,448,Urban,Personal,0
+Applicant_1750,21,Female,Married,Not Graduate,Salaried,966796,211298,120,404,Rural,Business,0
+Applicant_1751,35,Male,Married,Not Graduate,Salaried,1394216,2351374,180,520,Urban,Personal,0
+Applicant_1752,54,Female,Married,Graduate,Business,644710,371243,12,673,Urban,Home,1
+Applicant_1753,42,Male,Married,Not Graduate,Salaried,1498156,4068920,60,817,Semi-Urban,Vehicle,1
+Applicant_1754,65,Male,Single,Not Graduate,Business,2172834,4786605,120,559,Rural,Vehicle,0
+Applicant_1755,18,Female,Married,Graduate,Salaried,1291871,2131530,360,598,Urban,Personal,0
+Applicant_1756,70,Male,Married,Not Graduate,Business,1634430,3038793,360,341,Rural,Vehicle,0
+Applicant_1757,63,Male,Single,Not Graduate,Self-Employed,901075,3127165,360,791,Urban,Business,1
+Applicant_1758,32,Male,Married,Not Graduate,Business,2346561,1725125,60,738,Semi-Urban,Vehicle,1
+Applicant_1759,26,Male,Married,Graduate,Business,1180610,4507005,120,346,Urban,Personal,1
+Applicant_1760,32,Female,Single,Not Graduate,Salaried,701998,4143898,360,384,Urban,Business,0
+Applicant_1761,66,Female,Married,Not Graduate,Salaried,1507877,2850212,60,357,Rural,Business,1
+Applicant_1762,41,Female,Single,Graduate,Salaried,2464319,180878,240,508,Urban,Vehicle,1
+Applicant_1763,21,Female,Single,Graduate,Salaried,2079955,4793170,360,547,Semi-Urban,Personal,0
+Applicant_1764,29,Female,Single,Not Graduate,Salaried,1708914,3794795,120,510,Semi-Urban,Vehicle,0
+Applicant_1765,54,Female,Single,Not Graduate,Salaried,2085888,2812108,60,338,Urban,Home,0
+Applicant_1766,54,Female,Married,Not Graduate,Self-Employed,184507,1942508,180,551,Urban,Home,0
+Applicant_1767,60,Female,Single,Not Graduate,Business,2118142,2743974,24,712,Rural,Business,0
+Applicant_1768,23,Female,Single,Graduate,Business,1272564,2943713,60,745,Rural,Vehicle,1
+Applicant_1769,56,Female,Married,Not Graduate,Business,852225,4700914,24,351,Semi-Urban,Home,0
+Applicant_1770,63,Male,Single,Graduate,Self-Employed,1620334,3393473,24,673,Rural,Education,1
+Applicant_1771,41,Female,Single,Graduate,Business,2304365,1997012,12,825,Urban,Home,1
+Applicant_1772,28,Male,Single,Not Graduate,Self-Employed,577693,3447094,240,455,Semi-Urban,Vehicle,1
+Applicant_1773,30,Male,Single,Not Graduate,Self-Employed,2152613,3584666,180,841,Rural,Vehicle,1
+Applicant_1774,51,Male,Married,Graduate,Self-Employed,1884801,4921482,24,389,Semi-Urban,Home,1
+Applicant_1775,42,Male,Single,Graduate,Business,1397745,2059326,36,650,Urban,Vehicle,1
+Applicant_1776,24,Female,Married,Not Graduate,Self-Employed,1524091,4243513,240,368,Rural,Vehicle,0
+Applicant_1777,69,Male,Married,Graduate,Business,584470,3775614,24,462,Urban,Education,1
+Applicant_1778,21,Female,Single,Not Graduate,Business,315090,2280878,60,541,Urban,Business,0
+Applicant_1779,25,Female,Single,Not Graduate,Salaried,971624,4371613,24,794,Semi-Urban,Vehicle,0
+Applicant_1780,37,Male,Single,Graduate,Salaried,1074586,4934592,60,682,Semi-Urban,Personal,0
+Applicant_1781,46,Female,Single,Graduate,Self-Employed,904276,3750568,360,351,Semi-Urban,Business,1
+Applicant_1782,70,Male,Married,Not Graduate,Self-Employed,1781207,4226672,60,362,Rural,Business,1
+Applicant_1783,68,Male,Married,Graduate,Business,1035738,453552,36,808,Rural,Personal,1
+Applicant_1784,62,Female,Married,Not Graduate,Self-Employed,1234405,3239291,24,591,Semi-Urban,Home,0
+Applicant_1785,63,Female,Single,Not Graduate,Self-Employed,1787245,1116937,24,390,Rural,Education,1
+Applicant_1786,27,Male,Married,Not Graduate,Business,2489305,1173045,120,723,Rural,Vehicle,1
+Applicant_1787,60,Female,Single,Graduate,Self-Employed,2189386,1619157,240,664,Semi-Urban,Home,0
+Applicant_1788,51,Female,Single,Not Graduate,Self-Employed,664427,3706299,120,449,Urban,Personal,0
+Applicant_1789,43,Female,Single,Not Graduate,Business,1974834,4794408,12,570,Rural,Education,1
+Applicant_1790,58,Male,Single,Not Graduate,Business,704436,1880286,60,880,Rural,Education,0
+Applicant_1791,66,Male,Single,Not Graduate,Salaried,777202,3866707,36,415,Urban,Education,0
+Applicant_1792,20,Female,Married,Not Graduate,Business,1733687,284295,120,815,Urban,Personal,1
+Applicant_1793,23,Female,Married,Not Graduate,Salaried,2201913,4861071,24,886,Urban,Home,0
+Applicant_1794,22,Female,Single,Not Graduate,Self-Employed,2220987,4271123,12,540,Semi-Urban,Vehicle,0
+Applicant_1795,22,Female,Married,Not Graduate,Business,1289229,4124973,36,329,Urban,Education,0
+Applicant_1796,64,Female,Single,Not Graduate,Business,372593,3580202,180,442,Semi-Urban,Education,0
+Applicant_1797,40,Male,Single,Not Graduate,Business,1521795,58798,24,625,Urban,Home,1
+Applicant_1798,66,Female,Single,Not Graduate,Self-Employed,2176777,4924807,24,315,Urban,Education,0
+Applicant_1799,26,Male,Married,Graduate,Salaried,2269884,3950275,360,410,Semi-Urban,Education,1
+Applicant_1800,52,Female,Single,Not Graduate,Self-Employed,1152048,3872270,180,406,Semi-Urban,Personal,0
+Applicant_1801,37,Male,Single,Not Graduate,Self-Employed,189795,4778007,60,678,Urban,Business,0
+Applicant_1802,66,Female,Married,Not Graduate,Business,1817419,2027165,60,461,Urban,Home,1
+Applicant_1803,59,Male,Married,Graduate,Salaried,1691546,3603952,120,582,Urban,Home,0
+Applicant_1804,52,Female,Married,Not Graduate,Self-Employed,807395,3807654,120,568,Rural,Home,0
+Applicant_1805,67,Male,Single,Graduate,Business,2157752,3653019,24,783,Urban,Personal,1
+Applicant_1806,35,Male,Single,Not Graduate,Self-Employed,1676030,2089436,240,372,Semi-Urban,Personal,1
+Applicant_1807,34,Male,Married,Not Graduate,Self-Employed,191009,2781645,24,496,Rural,Vehicle,0
+Applicant_1808,41,Male,Single,Graduate,Business,358168,4260563,120,542,Semi-Urban,Personal,0
+Applicant_1809,20,Male,Married,Not Graduate,Business,1903480,1239297,180,897,Rural,Home,1
+Applicant_1810,49,Male,Married,Graduate,Salaried,2171367,1063295,120,558,Rural,Vehicle,0
+Applicant_1811,52,Female,Single,Graduate,Self-Employed,1555330,3367837,24,448,Semi-Urban,Business,0
+Applicant_1812,55,Male,Single,Not Graduate,Business,510328,1141723,36,689,Rural,Education,0
+Applicant_1813,30,Female,Married,Not Graduate,Business,394709,4318584,24,715,Semi-Urban,Education,1
+Applicant_1814,64,Female,Married,Not Graduate,Salaried,1039375,418921,36,725,Urban,Vehicle,0
+Applicant_1815,42,Female,Married,Not Graduate,Salaried,1180294,1720705,36,516,Rural,Business,0
+Applicant_1816,26,Female,Married,Graduate,Business,1644003,1747590,24,385,Semi-Urban,Education,0
+Applicant_1817,21,Female,Single,Graduate,Salaried,1126984,2223367,240,515,Rural,Vehicle,0
+Applicant_1818,31,Male,Married,Not Graduate,Business,2465362,1456085,240,722,Semi-Urban,Personal,0
+Applicant_1819,54,Male,Married,Graduate,Self-Employed,2072901,3468857,12,619,Urban,Home,1
+Applicant_1820,51,Male,Married,Graduate,Salaried,357265,2676301,120,417,Urban,Business,0
+Applicant_1821,28,Female,Single,Not Graduate,Self-Employed,1027790,2079662,240,714,Rural,Education,0
+Applicant_1822,58,Male,Single,Graduate,Self-Employed,1487981,1805864,60,898,Rural,Home,1
+Applicant_1823,20,Male,Married,Graduate,Self-Employed,370128,346508,24,339,Semi-Urban,Vehicle,0
+Applicant_1824,45,Male,Single,Not Graduate,Business,1870792,4588847,36,460,Semi-Urban,Education,1
+Applicant_1825,46,Male,Single,Graduate,Self-Employed,1811570,1588827,24,836,Rural,Home,0
+Applicant_1826,26,Male,Single,Not Graduate,Self-Employed,2155556,1871936,120,719,Semi-Urban,Personal,1
+Applicant_1827,20,Female,Married,Graduate,Self-Employed,759294,2661212,180,394,Semi-Urban,Business,1
+Applicant_1828,42,Male,Married,Not Graduate,Business,1840102,2371554,240,741,Semi-Urban,Vehicle,0
+Applicant_1829,51,Female,Single,Graduate,Self-Employed,1691710,4811515,240,857,Rural,Education,1
+Applicant_1830,29,Female,Married,Graduate,Self-Employed,1947091,3382696,240,765,Urban,Personal,1
+Applicant_1831,59,Female,Married,Not Graduate,Salaried,1012230,4746158,36,587,Urban,Business,0
+Applicant_1832,26,Female,Single,Not Graduate,Business,1305847,2837352,60,711,Semi-Urban,Business,1
+Applicant_1833,32,Female,Single,Not Graduate,Self-Employed,996609,1431880,360,699,Rural,Personal,0
+Applicant_1834,57,Male,Married,Not Graduate,Salaried,570166,3426042,60,827,Semi-Urban,Education,0
+Applicant_1835,42,Male,Single,Graduate,Business,1572935,2548544,240,317,Urban,Business,1
+Applicant_1836,22,Male,Married,Graduate,Business,1835464,345673,60,435,Semi-Urban,Vehicle,1
+Applicant_1837,28,Female,Married,Graduate,Business,1586819,2815453,180,763,Urban,Home,0
+Applicant_1838,51,Male,Single,Not Graduate,Business,1544170,575957,240,547,Rural,Vehicle,0
+Applicant_1839,41,Male,Married,Graduate,Business,1058835,1839718,12,300,Semi-Urban,Business,0
+Applicant_1840,32,Female,Married,Graduate,Business,803578,3775802,36,680,Rural,Home,1
+Applicant_1841,55,Female,Single,Not Graduate,Self-Employed,1073964,4950747,180,808,Semi-Urban,Personal,1
+Applicant_1842,25,Female,Single,Not Graduate,Self-Employed,2408588,4153308,360,759,Semi-Urban,Home,1
+Applicant_1843,22,Female,Single,Graduate,Self-Employed,1023353,3740339,36,804,Semi-Urban,Home,0
+Applicant_1844,65,Male,Married,Not Graduate,Self-Employed,1465979,2377654,360,775,Semi-Urban,Home,1
+Applicant_1845,43,Female,Single,Graduate,Salaried,1785399,4217973,240,856,Semi-Urban,Business,0
+Applicant_1846,35,Female,Single,Graduate,Self-Employed,488444,351951,180,331,Rural,Education,0
+Applicant_1847,23,Male,Single,Not Graduate,Business,2293257,4634753,240,417,Rural,Business,0
+Applicant_1848,54,Male,Single,Graduate,Self-Employed,783760,4233293,360,483,Urban,Education,0
+Applicant_1849,65,Female,Married,Not Graduate,Self-Employed,877389,362499,360,490,Semi-Urban,Personal,0
+Applicant_1850,30,Male,Married,Not Graduate,Business,1899799,545655,180,373,Urban,Personal,0
+Applicant_1851,45,Female,Single,Graduate,Self-Employed,2355249,1736279,240,402,Rural,Personal,1
+Applicant_1852,22,Female,Married,Graduate,Self-Employed,441674,4157964,12,885,Urban,Personal,0
+Applicant_1853,30,Male,Single,Graduate,Self-Employed,2418671,4515159,36,719,Rural,Personal,0
+Applicant_1854,34,Male,Single,Not Graduate,Salaried,226940,2603447,180,772,Semi-Urban,Vehicle,1
+Applicant_1855,67,Female,Married,Graduate,Self-Employed,913307,3784049,12,413,Urban,Business,0
+Applicant_1856,57,Female,Married,Not Graduate,Business,2362153,1320242,24,678,Urban,Education,1
+Applicant_1857,62,Female,Single,Not Graduate,Business,1236504,3137399,240,612,Urban,Personal,0
+Applicant_1858,49,Male,Single,Graduate,Self-Employed,2394669,2340860,120,629,Urban,Vehicle,1
+Applicant_1859,46,Female,Married,Not Graduate,Self-Employed,2134702,2861318,180,638,Semi-Urban,Vehicle,0
+Applicant_1860,68,Female,Single,Graduate,Self-Employed,1635105,1239042,60,537,Rural,Vehicle,0
+Applicant_1861,20,Female,Married,Graduate,Business,574775,1223077,12,472,Rural,Business,0
+Applicant_1862,57,Female,Single,Graduate,Business,1279469,4861102,12,378,Semi-Urban,Personal,0
+Applicant_1863,51,Female,Single,Graduate,Salaried,1505887,3289436,180,763,Rural,Vehicle,0
+Applicant_1864,57,Male,Married,Graduate,Salaried,1367171,1080649,360,800,Urban,Vehicle,1
+Applicant_1865,44,Female,Married,Graduate,Salaried,601655,3431331,12,861,Semi-Urban,Personal,0
+Applicant_1866,30,Female,Married,Graduate,Business,1607098,3077936,24,584,Rural,Business,0
+Applicant_1867,62,Female,Married,Not Graduate,Salaried,1309636,4804895,12,522,Semi-Urban,Vehicle,1
+Applicant_1868,50,Female,Married,Graduate,Self-Employed,979717,601741,120,892,Semi-Urban,Education,1
+Applicant_1869,23,Male,Married,Not Graduate,Self-Employed,1632765,945318,120,565,Rural,Home,0
+Applicant_1870,41,Male,Married,Not Graduate,Business,2181854,773809,360,672,Rural,Home,1
+Applicant_1871,36,Male,Single,Not Graduate,Salaried,1101806,1622102,240,532,Semi-Urban,Home,0
+Applicant_1872,33,Female,Single,Graduate,Self-Employed,951136,206837,240,535,Semi-Urban,Business,0
+Applicant_1873,57,Female,Single,Not Graduate,Business,971043,569676,360,613,Rural,Vehicle,1
+Applicant_1874,45,Male,Married,Not Graduate,Salaried,1373728,1845651,60,679,Semi-Urban,Home,1
+Applicant_1875,50,Male,Married,Graduate,Self-Employed,1047050,1660921,24,862,Rural,Home,1
+Applicant_1876,65,Male,Married,Graduate,Salaried,2298026,4513593,120,719,Semi-Urban,Personal,1
+Applicant_1877,58,Female,Single,Not Graduate,Business,1684329,4023883,360,351,Semi-Urban,Vehicle,0
+Applicant_1878,30,Female,Married,Graduate,Salaried,1957850,2744670,180,808,Semi-Urban,Vehicle,1
+Applicant_1879,60,Male,Married,Graduate,Business,715888,1206714,36,504,Rural,Personal,1
+Applicant_1880,62,Male,Single,Graduate,Salaried,919860,4211460,36,556,Urban,Vehicle,0
+Applicant_1881,42,Male,Married,Graduate,Self-Employed,798636,786664,36,484,Rural,Education,1
+Applicant_1882,70,Female,Single,Not Graduate,Business,2382888,3918784,240,444,Semi-Urban,Business,0
+Applicant_1883,59,Female,Single,Graduate,Business,2039722,554788,180,313,Urban,Personal,1
+Applicant_1884,53,Female,Married,Graduate,Business,315797,1556440,12,545,Urban,Home,0
+Applicant_1885,44,Male,Married,Graduate,Salaried,1904620,4461045,180,486,Semi-Urban,Vehicle,1
+Applicant_1886,55,Male,Married,Not Graduate,Salaried,1155415,1527482,12,636,Rural,Education,0
+Applicant_1887,24,Female,Single,Not Graduate,Self-Employed,815861,2890918,36,558,Urban,Education,0
+Applicant_1888,22,Male,Single,Graduate,Business,538062,2991507,60,339,Urban,Business,0
+Applicant_1889,60,Female,Single,Graduate,Business,2302609,3363372,60,900,Rural,Education,1
+Applicant_1890,62,Male,Married,Not Graduate,Salaried,2257645,1283678,360,717,Rural,Vehicle,1
+Applicant_1891,68,Male,Married,Graduate,Salaried,1581471,1175664,12,650,Urban,Vehicle,1
+Applicant_1892,48,Male,Married,Graduate,Self-Employed,2340046,2137403,36,308,Rural,Education,0
+Applicant_1893,40,Male,Married,Not Graduate,Self-Employed,765593,2717107,180,649,Urban,Vehicle,1
+Applicant_1894,59,Female,Single,Graduate,Salaried,1896548,3775563,60,383,Semi-Urban,Vehicle,0
+Applicant_1895,27,Male,Single,Graduate,Business,938201,3430635,12,832,Rural,Home,1
+Applicant_1896,49,Female,Single,Not Graduate,Self-Employed,389699,3009532,360,657,Urban,Personal,0
+Applicant_1897,60,Female,Single,Not Graduate,Salaried,1198143,4200122,180,677,Rural,Vehicle,1
+Applicant_1898,70,Female,Married,Graduate,Salaried,2067145,1156136,36,471,Rural,Vehicle,0
+Applicant_1899,47,Male,Married,Not Graduate,Business,2277711,951495,24,324,Urban,Business,1
+Applicant_1900,56,Female,Married,Graduate,Salaried,2081257,3170847,36,692,Semi-Urban,Personal,0
+Applicant_1901,48,Female,Single,Graduate,Salaried,217361,2361753,240,402,Urban,Personal,0
+Applicant_1902,35,Female,Single,Graduate,Self-Employed,1941856,3027802,36,535,Rural,Personal,1
+Applicant_1903,53,Male,Married,Not Graduate,Salaried,180037,2523758,360,709,Urban,Education,0
+Applicant_1904,19,Male,Married,Not Graduate,Salaried,483564,2080603,180,848,Rural,Home,1
+Applicant_1905,31,Female,Single,Graduate,Self-Employed,801531,3380014,360,631,Urban,Home,0
+Applicant_1906,30,Male,Married,Graduate,Business,2237632,4524445,180,831,Semi-Urban,Business,0
+Applicant_1907,46,Female,Single,Not Graduate,Business,833668,3199407,120,328,Semi-Urban,Personal,0
+Applicant_1908,29,Female,Single,Not Graduate,Self-Employed,883645,3760324,120,842,Semi-Urban,Personal,1
+Applicant_1909,56,Male,Single,Not Graduate,Self-Employed,897368,1032912,180,318,Semi-Urban,Vehicle,0
+Applicant_1910,19,Female,Married,Graduate,Business,1485927,2594306,180,447,Urban,Education,0
+Applicant_1911,49,Male,Married,Not Graduate,Business,965838,579983,24,770,Semi-Urban,Education,1
+Applicant_1912,30,Male,Single,Not Graduate,Business,773975,2373964,24,790,Urban,Business,0
+Applicant_1913,63,Female,Married,Graduate,Business,1038379,632787,36,582,Rural,Home,1
+Applicant_1914,44,Male,Single,Graduate,Business,2462373,73382,360,412,Rural,Personal,1
+Applicant_1915,66,Male,Single,Graduate,Self-Employed,1032224,4961887,240,754,Rural,Business,1
+Applicant_1916,58,Female,Single,Not Graduate,Salaried,1404322,3853454,360,629,Semi-Urban,Education,1
+Applicant_1917,34,Female,Single,Graduate,Business,1541968,2599684,60,554,Semi-Urban,Education,0
+Applicant_1918,57,Male,Married,Graduate,Business,880731,4990560,360,898,Semi-Urban,Education,1
+Applicant_1919,48,Male,Single,Graduate,Salaried,1982218,3833847,240,698,Rural,Personal,1
+Applicant_1920,51,Female,Single,Graduate,Salaried,1921233,2208988,24,807,Rural,Personal,0
+Applicant_1921,41,Male,Married,Not Graduate,Salaried,739031,1392643,36,765,Rural,Personal,0
+Applicant_1922,62,Male,Single,Graduate,Salaried,2476976,1353609,240,706,Rural,Vehicle,0
+Applicant_1923,52,Male,Single,Not Graduate,Salaried,1429699,1980719,360,397,Urban,Home,1
+Applicant_1924,65,Male,Married,Not Graduate,Salaried,2299228,961345,12,589,Urban,Education,0
+Applicant_1925,23,Male,Married,Not Graduate,Self-Employed,421424,3478811,120,455,Semi-Urban,Education,0
+Applicant_1926,36,Male,Married,Graduate,Salaried,386384,1342348,240,461,Semi-Urban,Vehicle,1
+Applicant_1927,47,Male,Single,Not Graduate,Salaried,324938,1117376,60,396,Rural,Education,1
+Applicant_1928,24,Female,Married,Graduate,Self-Employed,2440529,2203592,36,676,Urban,Education,0
+Applicant_1929,27,Female,Married,Graduate,Salaried,1159907,2563614,240,866,Urban,Personal,1
+Applicant_1930,58,Female,Single,Graduate,Business,393968,4896113,180,749,Semi-Urban,Personal,0
+Applicant_1931,49,Female,Single,Not Graduate,Business,568388,2593173,360,416,Urban,Home,0
+Applicant_1932,51,Female,Single,Graduate,Salaried,474957,3194720,12,805,Semi-Urban,Education,0
+Applicant_1933,45,Male,Single,Graduate,Self-Employed,2081737,3841343,120,488,Rural,Business,1
+Applicant_1934,32,Male,Single,Graduate,Business,1158190,1672512,12,775,Rural,Education,0
+Applicant_1935,47,Male,Married,Not Graduate,Self-Employed,970944,500067,36,622,Semi-Urban,Education,1
+Applicant_1936,54,Male,Married,Not Graduate,Business,1644458,405642,360,895,Rural,Home,1
+Applicant_1937,46,Female,Married,Not Graduate,Salaried,1376278,3976176,24,479,Rural,Business,0
+Applicant_1938,39,Male,Single,Graduate,Self-Employed,2395059,1747152,120,480,Urban,Education,0
+Applicant_1939,21,Male,Single,Not Graduate,Self-Employed,2482743,1209149,360,586,Urban,Business,0
+Applicant_1940,37,Female,Single,Graduate,Self-Employed,573852,170730,12,774,Urban,Personal,0
+Applicant_1941,49,Male,Married,Graduate,Business,1165461,4131093,24,561,Urban,Personal,0
+Applicant_1942,53,Male,Married,Not Graduate,Business,1817455,1162762,60,822,Urban,Business,1
+Applicant_1943,67,Female,Single,Graduate,Business,1696608,1889968,36,461,Semi-Urban,Education,1
+Applicant_1944,21,Male,Married,Not Graduate,Salaried,1986423,4263085,36,786,Semi-Urban,Business,0
+Applicant_1945,44,Male,Single,Graduate,Business,2130408,3226854,120,480,Urban,Business,0
+Applicant_1946,34,Male,Married,Not Graduate,Salaried,807915,1336793,12,768,Rural,Personal,0
+Applicant_1947,29,Male,Married,Graduate,Self-Employed,1356957,4660098,60,320,Rural,Business,0
+Applicant_1948,39,Male,Married,Graduate,Self-Employed,1586427,1991042,180,574,Semi-Urban,Vehicle,0
+Applicant_1949,34,Female,Single,Graduate,Salaried,2025786,2701222,120,559,Semi-Urban,Vehicle,0
+Applicant_1950,27,Female,Married,Graduate,Business,2148188,1417107,360,632,Semi-Urban,Personal,0
+Applicant_1951,18,Female,Married,Graduate,Salaried,216382,3868067,180,765,Rural,Education,1
+Applicant_1952,39,Female,Single,Not Graduate,Self-Employed,1042219,311161,120,415,Semi-Urban,Education,1
+Applicant_1953,43,Female,Married,Graduate,Self-Employed,1251917,4768648,12,712,Rural,Personal,0
+Applicant_1954,35,Female,Single,Not Graduate,Salaried,1898303,3907469,60,836,Semi-Urban,Education,0
+Applicant_1955,67,Male,Single,Not Graduate,Business,1454856,3901526,12,556,Rural,Home,0
+Applicant_1956,31,Female,Single,Not Graduate,Business,1815407,385983,36,467,Semi-Urban,Vehicle,1
+Applicant_1957,64,Female,Single,Graduate,Salaried,663075,2127382,180,832,Semi-Urban,Home,1
+Applicant_1958,46,Male,Single,Graduate,Salaried,1957310,2516993,24,897,Rural,Home,0
+Applicant_1959,29,Male,Married,Graduate,Business,507370,1165059,240,314,Semi-Urban,Home,0
+Applicant_1960,53,Female,Single,Not Graduate,Self-Employed,1437427,449769,360,349,Urban,Personal,1
+Applicant_1961,52,Male,Single,Graduate,Salaried,2344533,2704965,36,603,Rural,Home,1
+Applicant_1962,69,Female,Single,Graduate,Business,1013142,1142924,36,786,Semi-Urban,Business,1
+Applicant_1963,29,Male,Single,Not Graduate,Business,458910,4970851,180,715,Rural,Education,0
+Applicant_1964,24,Female,Married,Not Graduate,Self-Employed,282416,4513721,360,604,Semi-Urban,Personal,1
+Applicant_1965,46,Male,Single,Not Graduate,Self-Employed,1277034,3522108,120,495,Urban,Business,0
+Applicant_1966,28,Male,Married,Not Graduate,Self-Employed,1022653,4975233,36,687,Semi-Urban,Business,1
+Applicant_1967,50,Female,Single,Not Graduate,Self-Employed,2016517,184607,240,754,Semi-Urban,Vehicle,0
+Applicant_1968,23,Female,Married,Not Graduate,Self-Employed,531637,4131909,60,609,Urban,Vehicle,0
+Applicant_1969,64,Female,Single,Graduate,Salaried,1083282,1836960,36,426,Rural,Business,0
+Applicant_1970,32,Female,Single,Not Graduate,Business,357946,3396953,60,474,Semi-Urban,Vehicle,0
+Applicant_1971,49,Female,Married,Graduate,Salaried,1123652,1206928,12,433,Semi-Urban,Education,0
+Applicant_1972,68,Male,Single,Graduate,Salaried,1260109,3291695,360,365,Urban,Education,0
+Applicant_1973,28,Female,Married,Graduate,Salaried,1074576,262628,120,692,Rural,Vehicle,0
+Applicant_1974,40,Female,Single,Not Graduate,Salaried,1044899,4356193,60,664,Rural,Home,1
+Applicant_1975,43,Male,Married,Graduate,Salaried,443503,4225553,36,578,Urban,Business,1
+Applicant_1976,51,Male,Single,Not Graduate,Self-Employed,2396271,4506367,120,662,Urban,Education,1
+Applicant_1977,63,Female,Single,Not Graduate,Self-Employed,2498292,4555771,240,470,Semi-Urban,Vehicle,0
+Applicant_1978,51,Male,Married,Graduate,Business,2206393,3156754,120,350,Urban,Vehicle,0
+Applicant_1979,46,Male,Single,Not Graduate,Salaried,511922,3241833,60,627,Urban,Education,0
+Applicant_1980,21,Female,Single,Graduate,Business,1474416,4377261,360,891,Urban,Education,1
+Applicant_1981,34,Male,Single,Graduate,Self-Employed,2165196,3122475,60,444,Rural,Home,0
+Applicant_1982,52,Male,Single,Not Graduate,Self-Employed,1740121,4821873,24,573,Urban,Vehicle,0
+Applicant_1983,30,Female,Single,Graduate,Self-Employed,1863959,3262425,24,454,Semi-Urban,Vehicle,0
+Applicant_1984,58,Female,Single,Graduate,Salaried,623035,4703871,120,807,Semi-Urban,Personal,0
+Applicant_1985,56,Male,Married,Graduate,Salaried,2215115,1135110,180,662,Semi-Urban,Home,0
+Applicant_1986,32,Male,Married,Not Graduate,Self-Employed,2059466,1191610,360,624,Urban,Education,1
+Applicant_1987,46,Female,Married,Graduate,Business,1090657,2434333,180,597,Rural,Education,0
+Applicant_1988,46,Male,Single,Not Graduate,Business,1186247,4673527,24,793,Urban,Business,1
+Applicant_1989,28,Male,Married,Not Graduate,Self-Employed,869317,1609284,36,845,Urban,Education,1
+Applicant_1990,69,Male,Single,Graduate,Business,538332,1024687,12,603,Semi-Urban,Vehicle,0
+Applicant_1991,49,Female,Single,Graduate,Self-Employed,931240,874726,120,766,Urban,Education,1
+Applicant_1992,19,Male,Single,Not Graduate,Business,301292,3127165,12,538,Rural,Vehicle,0
+Applicant_1993,64,Male,Single,Not Graduate,Self-Employed,270570,54694,24,816,Semi-Urban,Vehicle,1
+Applicant_1994,31,Female,Married,Graduate,Business,1175791,4209074,60,475,Rural,Home,1
+Applicant_1995,37,Male,Single,Graduate,Salaried,2400943,2729590,240,709,Rural,Education,0
+Applicant_1996,39,Male,Married,Not Graduate,Self-Employed,1721121,3787486,120,663,Rural,Home,1
+Applicant_1997,28,Female,Single,Not Graduate,Self-Employed,2140299,4790148,24,322,Urban,Vehicle,0
+Applicant_1998,44,Female,Married,Not Graduate,Business,1064807,724267,360,617,Urban,Education,0
+Applicant_1999,20,Female,Married,Not Graduate,Self-Employed,2268140,2919839,36,824,Urban,Education,1
